@@ -99,7 +99,7 @@ Acumulado (método novo): dicas indicadas 7, certas 3 (43%), 2 canceladas (as du
 - 30/11 — AUTOCRÍTICA DA SEMANA (23 a 29/11):
   - Dicas reais: 1 indicada (Suns, perdeu) e 1 cancelada na conferência (Bears, teria perdido). Placar total 3 de 7 (43%); prometo 68% em média. Erro da semana: o Suns, quebrei minha própria regra de 14/11 (desconto de 2º jogo seguido depois de prorrogação). A conferência de 1 h antes salvou de novo.
   - Treinos: 1 ganho e 4 perdidos (Grizzlies 23/11 ganhou; Pistons x Magic mais pontos, Flames +1.5, Wizards +3.5, Grizzlies +4.5 perderam). Os 4 perdidos vieram da diferença do modelo do app, não da minha conta de pontos; o modelo do app exagera azarão e time desfalcado.
-  - Bots: Chico +$36 na semana (7 de 9), o único positivo, com combos de 2 favoritos muito fortes. Arnaldo −$186 (2 de 10), 7 derrotas seguidas antes de parar: vencedores de 60-70% com folga pequena (2-3 pontos) não bastam. Herman −$90 (0 de 9): azarão de valor pelo modelo do app perde, mesmo erro dos treinos.
+  - Bots: Chico +$36 na semana (9 de 11), o único positivo, com combos de 2 favoritos muito fortes. Arnaldo −$186 (2 de 9), 7 derrotas seguidas antes de parar: vencedores de 60-70% com folga pequena (2-3 pontos) não bastam. Herman −$90 (0 de 9): azarão de valor pelo modelo do app perde, mesmo erro dos treinos.
   - Thiago: aposta simples no Bills ganhou ($10 → $15). Sigo vendo simples com motivo > combos.
   - Mudanças (abaixo em Regras atuais): treino só com a minha conta de pontos; Arnaldo só aposta vencedor com o modelo 5+ pontos acima do preço.
 
