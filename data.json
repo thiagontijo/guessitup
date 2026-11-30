@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-11-29T15:32:36Z",
+ "updated": "2026-11-30T15:32:56Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -3649,14 +3649,24 @@
        "pick": "Jaguars",
        "opp": "Titans",
        "t": "2026-11-29T18:00:00Z",
-       "p": 0.89
+       "p": 0.89,
+       "sc": [
+        37,
+        20
+       ],
+       "r": "w"
       },
       {
        "lg": "nfl",
        "pick": "Texans",
        "opp": "Ravens",
        "t": "2026-11-29T18:00:00Z",
-       "p": 0.78
+       "p": 0.78,
+       "sc": [
+        26,
+        23
+       ],
+       "r": "w"
       }
      ]
     },
@@ -3672,14 +3682,24 @@
        "pick": "Trail Blazers",
        "opp": "Pelicans",
        "t": "2026-11-29T23:00:00Z",
-       "p": 0.82
+       "p": 0.82,
+       "sc": [
+        112,
+        109
+       ],
+       "r": "w"
       },
       {
        "lg": "nba",
        "pick": "Timberwolves",
        "opp": "Kings",
        "t": "2026-11-30T02:00:00Z",
-       "p": 0.77
+       "p": 0.77,
+       "sc": [
+        116,
+        98
+       ],
+       "r": "w"
       }
      ]
     },
@@ -3695,7 +3715,12 @@
        "pick": "Texans",
        "opp": "Ravens",
        "t": "2026-11-29T18:00:00Z",
-       "p": 0.78
+       "p": 0.78,
+       "sc": [
+        26,
+        23
+       ],
+       "r": "w"
       }
      ]
     },
@@ -3711,7 +3736,12 @@
        "pick": "Pistons",
        "opp": "Magic",
        "t": "2026-11-29T23:00:00Z",
-       "p": 0.68
+       "p": 0.68,
+       "sc": [
+        101,
+        108
+       ],
+       "r": "l"
       }
      ]
     },
@@ -3727,7 +3757,12 @@
        "pick": "Grizzlies",
        "opp": "Lakers",
        "t": "2026-11-29T21:00:00Z",
-       "p": 0.47
+       "p": 0.47,
+       "sc": [
+        95,
+        103
+       ],
+       "r": "l"
       }
      ]
     },
@@ -3743,7 +3778,75 @@
        "pick": "Chargers",
        "opp": "Patriots",
        "t": "2026-11-29T21:05:00Z",
-       "p": 0.47
+       "p": 0.47,
+       "sc": [
+        10,
+        35
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "say": {
+    "chico": {
+     "pt": "Um combo só: Spurs em Milwaukee + Thunder no Brooklyn.",
+     "en": "Just one combo: Spurs in Milwaukee + Thunder in Brooklyn.",
+     "es": "Un solo combo: Spurs en Milwaukee + Thunder en Brooklyn."
+    },
+    "herman": {
+     "pt": "Semana ruim para azarões (4 certas em 25). Hoje só um: Blackhawks em Winnipeg, recebo mais de 3 vezes.",
+     "en": "Bad week for underdogs (4 hits in 25). Today only one: Blackhawks in Winnipeg, more than 3 times back.",
+     "es": "Semana mala para underdogs (4 aciertos en 25). Hoy solo uno: Blackhawks en Winnipeg, más de 3 veces."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "Regra nova minha: só aposto vencedor se o modelo estiver 5 pontos acima do preço. Hoje nenhum jogo passa, então fico de fora.",
+     "en": "My new rule: I only bet a winner if the model is 5 points above the price. Today no game passes, so I stay out.",
+     "es": "Mi regla nueva: solo apuesto a un ganador si el modelo está 5 puntos por encima del precio. Hoy ningún partido pasa, así que me quedo fuera."
+    }
+   },
+   "bets": [
+    {
+     "id": 110,
+     "bot": "chico",
+     "stake": 19.77,
+     "payout": 29.16,
+     "p": 0.6048,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Spurs",
+       "opp": "Bucks",
+       "t": "2026-12-01T01:00:00Z",
+       "p": 0.84
+      },
+      {
+       "lg": "nba",
+       "pick": "Thunder",
+       "opp": "Nets",
+       "t": "2026-12-01T00:30:00Z",
+       "p": 0.72
+      }
+     ]
+    },
+    {
+     "id": 111,
+     "bot": "herman",
+     "stake": 9.5,
+     "payout": 31.67,
+     "p": 0.38,
+     "legs": [
+      {
+       "lg": "nhl",
+       "pick": "Blackhawks",
+       "opp": "Jets",
+       "t": "2026-12-01T00:30:00Z",
+       "p": 0.38
       }
      ]
     }
