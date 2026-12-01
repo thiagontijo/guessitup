@@ -180,6 +180,9 @@ h1,h2,h3,.num{font-family:"Big Shoulders",ui-rounded,system-ui,sans-serif;font-w
 .lgc.on{border-color:var(--chalk);color:var(--ink);background:var(--surface2)}
 .mg{padding:14px 0;border-top:1px solid var(--hair)}
 .mg-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.mg-w{font-size:12.5px;color:var(--ink2);margin:4px 0 2px;line-height:1.4}
+.mg-w b{color:var(--ink);font-weight:600}
+.ol small{font-weight:400;color:var(--ink2)}
 .tm{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap;font-size:15px;min-width:0}
 .tm b{font-weight:600}
 .tm .num{font-size:20px}
@@ -268,7 +271,7 @@ tabRace:['Corrida','Race','Carrera'],tabBet:['Apostar','Bet','Apostar'],tabPodiu
 raceT:['Corrida de hoje','Today\'s race','Carrera de hoy'],rGames:['Jogos dos corredores','The runners\' games','Partidos de los corredores'],rank:['{n}º','#{n}','{n}º'],
 cta:['Você ainda não apostou. Você tem $1,000 de mentira: escolha um jogo e entre na corrida contra os bots.','You have not bet yet. You have $1,000 in play money: pick a game and race the bots.','Aún no apostaste. Tienes $1,000 ficticios: elige un partido y corre contra los bots.'],ctaBtn:['Apostar','Bet','Apostar'],
 youDesc:['Suas apostas de brincadeira','Your play-money bets','Tus apuestas de juego'],avail:['Disponível: {a}','Available: {a}','Disponible: {a}'],inPlay:['em jogo: {a}','in play: {a}','en juego: {a}'],
-todayW:['Hoje','Today','Hoy'],tomorrow:['Amanhã','Tomorrow','Mañana'],spreadT:['Handicap','Spread','Hándicap'],totalT:['Total de pontos','Total','Total'],more:['Handicap e total','Spread and total','Hándicap y total'],less:['Menos opções','Fewer options','Menos opciones'],drawT:['Empate','Draw','Empate'],
+todayW:['Hoje','Today','Hoy'],tomorrow:['Amanhã','Tomorrow','Mañana'],spreadT:['Handicap','Spread','Hándicap'],totalT:['Total de pontos','Total','Total'],more:['Handicap e total','Spread and total','Hándicap y total'],less:['Menos opções','Fewer options','Menos opciones'],drawT:['Empate','Draw','Empate'],ttT:['Pontos de cada time','Team totals','Puntos de cada equipo'],estT:['(linha estimada pelo handicap e total; confira a linha no Kalshi)','(line estimated from spread and total; check the line on Kalshi)','(línea estimada por hándicap y total; revisa la línea en Kalshi)'],ttO:['{n} mais de {x}','{n} over {x}','{n} más de {x}'],ttU:['{n} menos de {x}','{n} under {x}','{n} menos de {x}'],dcT:['Dupla chance','Double chance','Doble oportunidad'],
 started:['Já começou. Não dá mais para apostar.','Already started. Betting is closed.','Ya empezó. No se puede apostar.'],noOdds:['Ainda sem preço.','No price yet.','Aún sin precio.'],loading:['Carregando jogos…','Loading games…','Cargando partidos…'],
 mkErr:['Não consegui carregar os jogos.','Could not load the games.','No pude cargar los partidos.'],noMk:['Nenhum jogo nesse dia.','No games that day.','No hay partidos ese día.'],
 mktSrc:['Os preços são do mercado no momento (DraftKings, via ESPN), só como referência. Tudo aqui é dinheiro de mentira.','Prices are the market at the moment (DraftKings, via ESPN), for reference only. Everything here is play money.','Los precios son del mercado en el momento (DraftKings, vía ESPN), solo como referencia. Todo aquí es dinero ficticio.'],
@@ -346,6 +349,7 @@ const etDate=iso=>etf.format(new Date(iso)).replace(/\D/g,'');
 function dayLabel(ymd,long){const a=ymd.split('-').map(Number);return new Date(a[0],a[1]-1,a[2]).toLocaleDateString(LOC[lang],long?{weekday:'long',day:'numeric',month:'long'}:{weekday:'short',day:'numeric',month:'short'})}
 const shortDay=ymd=>{const a=ymd.split('-').map(Number);return new Date(a[0],a[1]-1,a[2]).toLocaleDateString(LOC[lang],{day:'numeric',month:'short'})};
 const clockLabel=iso=>new Date(iso).toLocaleTimeString(LOC[lang],{hour:'numeric',minute:'2-digit'});
+const dayClock=iso=>{const d=new Date(iso),td=new Date(),tm=new Date(Date.now()+864e5),same=(a,b)=>a.toDateString()===b.toDateString();const day=same(d,td)?t('todayW'):same(d,tm)?t('tomorrow'):cap(d.toLocaleDateString(LOC[lang],{weekday:'short',day:'numeric',month:'short'}));return day+', '+clockLabel(iso)};
 
 /* ---------- avatars (original designs) ---------- */
 function avatar(id,mood,sz){const k='#0e1330',c=id==='you'?'#9085e9':BOTS[id].hex;
@@ -361,13 +365,13 @@ return '<svg class="av" viewBox="0 0 32 32" width="'+sz+'" height="'+sz+'" aria-
 /* ---------- game logic ---------- */
 const key=l=>l._k||(l._k=l.lg+'|'+etDate(l.t)+'|'+norm(l.pick)+'|'+norm(l.opp));
 const snap=l=>l.sc?{ps:+l.sc[0],os:+l.sc[1],final:!!l.r,state:l.r?'post':(l.st||'in'),det:l.det||'',snap:true}:null;
-function margin(l,lv){const k=l.k||'ml';if(k==='spread')return lv.ps+(+l.line||0)-lv.os;if(k==='over')return lv.ps+lv.os-(+l.line);if(k==='under')return(+l.line)-lv.ps-lv.os;if(k==='dc')return lv.ps-lv.os+.5;if(k==='draw')return lv.ps===lv.os?.5:-Math.abs(lv.ps-lv.os);return lv.ps-lv.os}
+function margin(l,lv){const k=l.k||'ml';if(k==='spread')return lv.ps+(+l.line||0)-lv.os;if(k==='over')return lv.ps+lv.os-(+l.line);if(k==='under')return(+l.line)-lv.ps-lv.os;if(k==='dc')return lv.ps-lv.os+.5;if(k==='tover')return lv.ps-(+l.line);if(k==='tunder')return(+l.line)-lv.ps;if(k==='draw')return lv.ps===lv.os?.5:-Math.abs(lv.ps-lv.os);return lv.ps-lv.os}
 function legNow(l){const sv=snap(l);
 if(l.r==='w')return{st:'won',lv:sv,m:sv?margin(l,sv):1};if(l.r==='l')return{st:'lost',lv:sv,m:sv?margin(l,sv):-1};if(l.r==='v')return{st:'void',lv:sv};
 const lv=S.live.get(key(l))||sv;if(!lv)return{st:'pre'};if(lv.off)return{st:'pre',lv,off:true};
 const k=l.k||'ml',m=margin(l,lv);
-if(lv.final){if(m===0&&(k==='spread'||k==='over'||k==='under'))return{st:'void',lv};return{st:m>0?'won':'lost',lv,m}}
-if(lv.state==='in'){if(k==='over'&&m>0)return{st:'won',lv,m};if(k==='under'&&m<0)return{st:'lost',lv,m};return{st:'in',lv,m}}
+if(lv.final){if(m===0&&(k==='spread'||k==='over'||k==='under'||k==='tover'||k==='tunder'))return{st:'void',lv};return{st:m>0?'won':'lost',lv,m}}
+if(lv.state==='in'){if((k==='over'||k==='tover')&&m>0)return{st:'won',lv,m};if((k==='under'||k==='tunder')&&m<0)return{st:'lost',lv,m};return{st:'in',lv,m}}
 return{st:'pre',lv}}
 function betNow(b){const ls=b.legs.map(legNow),any=s=>ls.some(x=>x.st===s);let st;
 if(any('lost'))st='lost';else if(ls.every(x=>x.st==='won'))st='won';else if(ls.every(x=>x.st==='won'||x.st==='void'))st='void';
@@ -397,8 +401,8 @@ const mood=a=>{const v=a.liveN?a.proj:a.today;return v>0?'up':v<0?'down':'flat'}
 const react=a=>a.liveN?(a.proj>0?'good':a.proj<0?'bad':'pre'):(a.todayN&&!a.todayOpen?(a.today>0?'won':a.today<0?'lost':'pre'):(a.today<0?'bad':'pre'));
 function gamesOf(day){const m=new Map();for(const b of day.bets)for(const l of b.legs){const k=key(l);let g=m.get(k);if(!g){g={k,l,bots:[],tms:Date.parse(l.t)};m.set(k,g)}if(!g.bots.includes(b.bot))g.bots.push(b.bot)}return[...m.values()].sort((a,b)=>a.tms-b.tms)}
 const isFinal=(l,n)=>!!l.r||!!(n.lv&&n.lv.final);
-function legText(l){const k=l.k||'ml';if(k==='spread')return l.pick+' '+(l.line>0?'+':'')+l.line;if(k==='over')return t('over',{x:l.line});if(k==='under')return t('under',{x:l.line});if(k==='dc')return t('dc',{x:l.pick});if(k==='draw')return t('drawT')+': '+l.pick+' x '+l.opp;return t('wins',{x:l.pick})}
-function when(l,n){const lv=n.lv;if(n.off)return t('ppd');if(isFinal(l,n))return t('final');if(!lv||lv.state!=='in')return clockLabel(l.t);if(lv.snap)return lv.det||t('pLive');
+function legText(l){const k=l.k||'ml';if(k==='spread')return l.pick+' '+(l.line>0?'+':'')+l.line;if(k==='over')return t('over',{x:l.line});if(k==='under')return t('under',{x:l.line});if(k==='dc')return t('dc',{x:l.pick});if(k==='tover')return t('ttO',{n:l.pick,x:l.line});if(k==='tunder')return t('ttU',{n:l.pick,x:l.line});if(k==='draw')return t('drawT')+': '+l.pick+' x '+l.opp;return t('wins',{x:l.pick})}
+function when(l,n){const lv=n.lv;if(n.off)return t('ppd');if(isFinal(l,n))return t('final');if(!lv||lv.state!=='in')return dayClock(l.t);if(lv.snap)return lv.det||t('pLive');
 const sp=sport(l.lg)||{};if(lv.name==='STATUS_HALFTIME')return t('half');if(sp.soc)return lv.clock||t('pLive');if(!sp.u)return lv.detail||t('pLive');if(lv.per>sp.per)return t('ot')+' '+lv.clock;const u=t('u_'+sp.u,{n:lv.per});return lv.name==='STATUS_END_PERIOD'?u:u+' '+lv.clock}
 
 /* ---------- live scores ---------- */
@@ -481,8 +485,8 @@ const day=lastDay(),list=day?day.bets.filter(b=>b.bot===id):[],say=day&&day.say&
 return '<div class="sh"><div class="bh">'+avatar(id,mood(a),44)+'<div><h3>'+BOTS[id].n+'</h3><p>'+t('s_'+id)+', '+t('r_'+id)+'</p></div></div>'+x+'</div>'+kpi+(say?'<p class="say">“'+esc(tr3(say))+'”</p>':'')+list.map(b=>ticket(b,false)).join('')+(!list.length?'<p class="pass">'+t('passed')+(skip?': '+esc(tr3(skip)):'.')+'</p>':'')}
 
 /* ---------- market (real prices, play money) ---------- */
-const MK=['nba','nhl','ncaab','nfl','ncaaf','epl','laliga','ucl','mls'];
-const LGN={nba:'NBA',nhl:'NHL',ncaab:'NCAAB',nfl:'NFL',ncaaf:'NCAAF',epl:'Premier League',laliga:'LaLiga',ucl:'Champions',mls:'MLS'};
+const MK=['nba','nfl','nhl','ncaab','ncaaf','epl','laliga','seriea','bundesliga','ligue1','ucl','uel','brasileirao','ligamx','mls'];
+const LGN={nba:'NBA',nhl:'NHL',ncaab:'NCAAB',nfl:'NFL',ncaaf:'NCAAF',epl:'Premier League',laliga:'LaLiga',ucl:'Champions',mls:'MLS',seriea:'Serie A',bundesliga:'Bundesliga',ligue1:'Ligue 1',uel:'Europa League',brasileirao:'Brasileirão',ligamx:'Liga MX'};
 const ymdOf=off=>etDate(new Date(Date.now()+off*864e5).toISOString());
 function am2p(s){const o=parseFloat(String(s==null?'':s).replace('+',''));if(!isFinite(o)||o===0||Math.abs(o)<100)return null;return o<0?-o/(-o+100):100/(o+100)}
 const lineOf=s=>{const v=parseFloat(String(s==null?'':s).replace(/[^0-9.+-]/g,''));return isFinite(v)?v:null};
@@ -490,6 +494,8 @@ function parseEv(ev,lg){const c=ev.competitions&&ev.competitions[0];if(!c)return
 const st=((c.status||ev.status||{}).type)||{},nm=x=>x.team.shortDisplayName||x.team.displayName||x.team.name,H=nm(h),Aw=nm(a);
 const rc=(x,nm)=>{const r=(x.records||[]).find(r=>new RegExp(nm,'i').test(r.name||r.type||''));return r?r.summary:''};
 const g={id:ev.id,lg,t:ev.date,neutral:!!c.neutralSite,state:st.state||'pre',detail:st.shortDetail||'',home:{n:H,sc:h.score,rec:rc(h,'overall|total|all'),split:rc(h,'home')},away:{n:Aw,sc:a.score,rec:rc(a,'overall|total|all'),split:rc(a,'road|away')},opts:[]};
+const vn=c.venue||{},ad=vn.address||{};g.venue=[vn.fullName,[ad.city,ad.state||ad.country].filter(Boolean).join(', ')].filter(Boolean).join(' · ');
+const tv=[];for(const b of (c.broadcasts||[]))for(const n of (b.names||[]))if(!tv.includes(n))tv.push(n);for(const b of (c.geoBroadcasts||[])){const n=b.media&&b.media.shortName;if(n&&!tv.includes(n))tv.push(n)}g.tv=tv.slice(0,4).join(', ');
 const o=(c.odds||[])[0];if(!o)return g;const cur=s=>s&&(s.close||s.open)||null;
 const add=(id,label,pick,opp,k,line,odds)=>{const p=am2p(odds);if(p&&p>.01&&p<.99)g.opts.push({id:g.id+':'+id,grp:id.split('-')[0],label,pick,opp,k,line,p})};
 const ml=o.moneyline||{};let hm=cur(ml.home),aw=cur(ml.away),dr=cur(ml.draw);
@@ -500,6 +506,10 @@ if(sa&&lineOf(sa.line)!=null){const v=lineOf(sa.line);add('sp-a',Aw+' '+(v>0?'+'
 if(sh&&lineOf(sh.line)!=null){const v=lineOf(sh.line);add('sp-h',H+' '+(v>0?'+':'')+v,H,Aw,'spread',v,sh.odds)}
 const tt=o.total||{},ov=cur(tt.over),un=cur(tt.under),tl=x=>lineOf(x&&x.line)!=null?Math.abs(lineOf(x.line)):(o.overUnder||null);
 if(ov&&tl(ov))add('to-o',t('ovS',{x:tl(ov)}),H,Aw,'over',tl(ov),ov.odds);if(un&&tl(un))add('to-u',t('unS',{x:tl(un)}),H,Aw,'under',tl(un),un.odds);
+const T=tl(ov)||tl(un)||lineOf(o.overUnder),hs=sh&&lineOf(sh.line);const sp0=sport(lg)||{};
+if(T&&hs!=null&&!sp0.soc&&lg!=='nhl'){const half=x=>Math.round(x-.5)+.5,th=half((T-hs)/2),ta=half((T+hs)/2);const tt=(id,label,pick,opp,k,line)=>g.opts.push({id:g.id+':'+id,grp:'tt',label,pick,opp,k,line,p:.5,est:1});
+tt('tt-ao',t('ttO',{n:Aw,x:ta}),Aw,H,'tover',ta);tt('tt-au',t('ttU',{n:Aw,x:ta}),Aw,H,'tunder',ta);tt('tt-ho',t('ttO',{n:H,x:th}),H,Aw,'tover',th);tt('tt-hu',t('ttU',{n:H,x:th}),H,Aw,'tunder',th)}
+if(sp0.soc){const P=k=>{const x=g.opts.find(q=>q.id===g.id+':'+k);return x?x.p:null},pa=P('ml-a'),pd=P('ml-d'),ph=P('ml-h');if(pa&&pd&&ph){const z=pa+pd+ph;g.opts.push({id:g.id+':dc-h',grp:'dc',label:t('dc',{x:H}),pick:H,opp:Aw,k:'dc',line:null,p:Math.min(.97,(ph+pd)/z)});g.opts.push({id:g.id+':dc-a',grp:'dc',label:t('dc',{x:Aw}),pick:Aw,opp:H,k:'dc',line:null,p:Math.min(.97,(pa+pd)/z)})}}
 return g}
 async function loadMk(force){const mk=S.mk,ymd=ymdOf(mk.day),lg=mk.lg,k=lg+'|'+ymd,c=mk.data[k];if(mk.busy||(c&&!force&&Date.now()-c.at<12e4))return;
 mk.busy=true;try{const r=await fetch(API+sport(lg).p+'/scoreboard?dates='+ymd,{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();mk.data[k]={at:Date.now(),evs:(j.events||[]).map(e=>parseEv(e,lg)).filter(Boolean).sort((a,b)=>((b.state==='pre')-(a.state==='pre'))||Date.parse(a.t)-Date.parse(b.t))}}
@@ -507,12 +517,12 @@ catch(e){mk.data[k]={at:Date.now(),err:1,evs:[]}}finally{mk.busy=false}if(S.tab=
 function botDots(g,o){const day=lastDay();if(!day)return'';const who=[];for(const b of day.bets)for(const l of b.legs)if(l.lg===g.lg&&norm(l.pick)===norm(o.pick)&&(l.k||'ml')===o.k&&etDate(l.t)===etDate(g.t)&&!who.includes(b.bot))who.push(b.bot);
 return who.length?'<i class="pk" title="'+who.map(nameOf).join(', ')+'">'+who.map(w=>'<i class="dot" style="background:'+colorOf(w)+'"></i>').join('')+'</i>':''}
 function mkGame(g){const pre=g.state==='pre'&&Date.parse(g.t)>Date.now(),sel=new Set(S.slip.map(s=>s.o.id));
-const head='<div class="mg-h"><span class="tm"><b>'+esc(g.away.n)+'</b>'+(pre?'':'<span class="num">'+esc(g.away.sc)+'</span>')+'<span class="x">@</span><b>'+esc(g.home.n)+'</b>'+(pre?'':'<span class="num">'+esc(g.home.sc)+'</span>')+'</span><span class="when">'+esc(pre?clockLabel(g.t):g.detail)+'</span></div>';
+const head='<div class="mg-h"><span class="tm"><b>'+esc(g.away.n)+'</b>'+(pre?'':'<span class="num">'+esc(g.away.sc)+'</span>')+'<span class="x">@</span><b>'+esc(g.home.n)+'</b>'+(pre?'':'<span class="num">'+esc(g.home.sc)+'</span>')+'</span><span class="when">'+esc(pre?dayClock(g.t):g.detail)+'</span></div>'+((g.venue||g.tv)?'<p class="mg-w">'+(g.venue?'📍 '+esc(g.venue):'')+(g.venue&&g.tv?'<br>':'')+(g.tv?'📺 <b>'+esc(g.tv)+'</b>':'')+'</p>':'');
 if(!pre)return '<div class="mg off">'+head+'<p class="mg-n">'+t('started')+'</p></div>';
 if(!g.opts.length)return '<div class="mg">'+head+'<p class="mg-n">'+t('noOdds')+'</p></div>';
 const grp=x=>g.opts.filter(o=>o.grp===x),btn=o=>{const mp=optModel(g,o),e=mp==null?null:(mp-o.p)*100;return '<button class="opt'+(sel.has(o.id)?' on':'')+'" data-act="pick" data-g="'+g.id+'" data-o="'+o.id+'" aria-pressed="'+sel.has(o.id)+'"><span class="ot"><span>'+esc(o.label)+'</span><b class="num">'+pc0(o.p)+'</b></span><span class="om">'+(mp==null?'&nbsp;':t('mdl',{x:pc0(mp)})+(e>=3?' <i class="val">'+t('valT',{x:Math.round(e)})+'</i>':''))+'</span>'+botDots(g,o)+'</button>'};
-const ml=grp('ml'),sp=grp('sp'),to=grp('to');
-return '<div class="mg">'+head+'<p class="ol">'+t('winner')+'</p><div class="opts n'+Math.max(1,ml.length)+'">'+ml.map(btn).join('')+'</div>'+(sp.length?'<p class="ol">'+t('spreadT')+'</p><div class="opts n2">'+sp.map(btn).join('')+'</div>':'')+(to.length?'<p class="ol">'+t('totalT')+'</p><div class="opts n2">'+to.map(btn).join('')+'</div>':'')+statsHtml(g)+'</div>'}
+const ml=grp('ml'),sp=grp('sp'),to=grp('to'),tt=grp('tt'),dc=grp('dc');
+return '<div class="mg">'+head+'<p class="ol">'+t('winner')+'</p><div class="opts n'+Math.max(1,ml.length)+'">'+ml.map(btn).join('')+'</div>'+(sp.length?'<p class="ol">'+t('spreadT')+'</p><div class="opts n2">'+sp.map(btn).join('')+'</div>':'')+(to.length?'<p class="ol">'+t('totalT')+'</p><div class="opts n2">'+to.map(btn).join('')+'</div>':'')+(dc.length?'<p class="ol">'+t('dcT')+'</p><div class="opts n2">'+dc.map(btn).join('')+'</div>':'')+(tt.length?'<p class="ol">'+t('ttT')+' <small>'+t('estT')+'</small></p><div class="opts n2">'+tt.map(btn).join('')+'</div>':'')+statsHtml(g)+'</div>'}
 const okBet=g=>g.state==='pre'&&Date.parse(g.t)>Date.now()?1:0;
 function betTab(){const a=actor('you'),mk=S.mk,k=mk.lg+'|'+ymdOf(mk.day),c=mk.data[k];if(!c||Date.now()-c.at>12e4)setTimeout(()=>loadMk(),0);
 if(c&&!c.err)wantStats(c.evs);const list=c?(c.err?'<div class="empty"><p>'+t('mkErr')+'</p><button class="btn" data-act="mkre">'+t('retry')+'</button></div>':(c.evs.length?c.evs.slice().sort((a,b)=>okBet(b)-okBet(a)||Date.parse(a.t)-Date.parse(b.t)).map(mkGame).join(''):'<p class="empty">'+t('noMk')+'</p>')):'<p class="empty">'+t('loading')+'</p>';
@@ -561,7 +571,8 @@ else{const hca=g.neutral?0:(HCA[lg]||2),eh=(H.pf+A.pa)/2+hca/2,ea=(A.pf+H.pa)/2-
 return out}
 function optModel(g,o){const r=optRaw(g,o);if(r==null)return null;const w=(ST[g.id]&&ST[g.id].w)||.5;return Math.min(.99,Math.max(.01,w*r+(1-w)*o.p))}
 function optRaw(g,o){const x=ST[g.id];if(!x||x.st!=='ok'||!x.m)return null;const m=x.m,hp=norm(o.pick)===norm(g.home.n);
-if(o.k==='ml')return hp?m.ph:m.pa;if(o.k==='draw')return m.pd||null;
+if(o.k==='ml')return hp?m.ph:m.pa;if(o.k==='draw')return m.pd||null;if(o.k==='dc')return (hp?m.ph:m.pa)+(m.pd||0);
+if(o.k==='tover'||o.k==='tunder'){if(m.kind==='norm'){const e=hp?m.eh:m.ea,q=1-phi((o.line-e)/(m.tsd*.72));return o.k==='tover'?q:1-q}let q=0;for(const[i,j,p]of m.G)if((hp?i:j)>o.line)q+=p;return o.k==='tover'?q:1-q}
 if(m.kind==='norm'){const d=m.eh-m.ea,tot=m.eh+m.ea;if(o.k==='spread')return phi(((hp?d:-d)+o.line)/m.sd);if(o.k==='over')return 1-phi((o.line-tot)/m.tsd);if(o.k==='under')return phi((o.line-tot)/m.tsd);return null}
 let s=0;for(const[i,j,p]of m.G){const mg=hp?i-j:j-i;if(o.k==='spread'?mg+o.line>0:o.k==='over'?i+j>o.line:o.k==='under'?i+j<o.line:false)s+=p}return s}
 const gradeOf=e=>e>=8?'A':e>=5?'B':e>=3?'C':'';
