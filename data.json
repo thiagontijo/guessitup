@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-01T15:32:48Z",
+ "updated": "2026-12-02T15:32:41Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -3901,14 +3901,24 @@
        "pick": "UCLA",
        "opp": "Oregon",
        "t": "2026-12-02T03:00:00Z",
-       "p": 0.87
+       "p": 0.87,
+       "sc": [
+        88,
+        73
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaab",
        "pick": "Indiana",
        "opp": "Rutgers",
        "t": "2026-12-02T01:00:00Z",
-       "p": 0.85
+       "p": 0.85,
+       "sc": [
+        77,
+        61
+       ],
+       "r": "w"
       }
      ]
     },
@@ -3924,14 +3934,24 @@
        "pick": "LSU",
        "opp": "Wake Forest",
        "t": "2026-12-02T02:00:00Z",
-       "p": 0.82
+       "p": 0.82,
+       "sc": [
+        84,
+        80
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaab",
        "pick": "Missouri",
        "opp": "Pitt",
        "t": "2026-12-02T00:00:00Z",
-       "p": 0.76
+       "p": 0.76,
+       "sc": [
+        61,
+        74
+       ],
+       "r": "l"
       }
      ]
     },
@@ -3947,42 +3967,174 @@
        "pick": "UCLA",
        "opp": "Oregon",
        "t": "2026-12-02T03:00:00Z",
-       "p": 0.87
+       "p": 0.87,
+       "sc": [
+        88,
+        73
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaab",
        "pick": "Indiana",
        "opp": "Rutgers",
        "t": "2026-12-02T01:00:00Z",
-       "p": 0.85
+       "p": 0.85,
+       "sc": [
+        77,
+        61
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaab",
        "pick": "LSU",
        "opp": "Wake Forest",
        "t": "2026-12-02T02:00:00Z",
-       "p": 0.82
+       "p": 0.82,
+       "sc": [
+        84,
+        80
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaab",
        "pick": "Missouri",
        "opp": "Pitt",
        "t": "2026-12-02T00:00:00Z",
-       "p": 0.76
+       "p": 0.76,
+       "sc": [
+        61,
+        74
+       ],
+       "r": "l"
       },
       {
        "lg": "nba",
        "pick": "Knicks",
        "opp": "Bulls",
        "t": "2026-12-02T01:00:00Z",
-       "p": 0.7
+       "p": 0.7,
+       "sc": [
+        117,
+        123
+       ],
+       "r": "l"
       },
       {
        "lg": "nhl",
        "pick": "Capitals",
        "opp": "Canucks",
        "t": "2026-12-02T00:00:00Z",
-       "p": 0.7
+       "p": 0.7,
+       "sc": [
+        3,
+        0
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "say": {
+    "chico": {
+     "pt": "Thunder + Celtics em casa, e USC + Virginia no college.",
+     "en": "Thunder + Celtics at home, and USC + Virginia in college.",
+     "es": "Thunder + Celtics en casa, y USC + Virginia en college."
+    },
+    "herman": {
+     "pt": "Na Premier League o mando quase sumiu e o empate cresceu. Vou nos azarões da casa: Brentford contra o Arsenal e Hull contra o Forest.",
+     "en": "In the Premier League home edge almost vanished and draws grew. I go with home underdogs: Brentford against Arsenal and Hull against Forest.",
+     "es": "En la Premier la ventaja de local casi desapareció. Voy con locales underdogs: Brentford contra Arsenal y Hull contra Forest."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "De novo nenhum vencedor com 5 pontos de folga. Prefiro parado do que perdendo.",
+     "en": "Again no winner with a 5-point edge. I prefer standing still to losing.",
+     "es": "Otra vez ningún ganador con 5 puntos de ventaja. Prefiero quieto que perdiendo."
+    }
+   },
+   "bets": [
+    {
+     "id": 115,
+     "bot": "chico",
+     "stake": 19.1,
+     "payout": 25.81,
+     "p": 0.6972,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Thunder",
+       "opp": "Nets",
+       "t": "2026-12-03T01:00:00Z",
+       "p": 0.83
+      },
+      {
+       "lg": "nba",
+       "pick": "Celtics",
+       "opp": "Hornets",
+       "t": "2026-12-03T00:30:00Z",
+       "p": 0.84
+      }
+     ]
+    },
+    {
+     "id": 116,
+     "bot": "chico",
+     "stake": 19.1,
+     "payout": 22.58,
+     "p": 0.8188,
+     "legs": [
+      {
+       "lg": "ncaab",
+       "pick": "USC",
+       "opp": "Washington",
+       "t": "2026-12-03T03:30:00Z",
+       "p": 0.92
+      },
+      {
+       "lg": "ncaab",
+       "pick": "Virginia",
+       "opp": "Kentucky",
+       "t": "2026-12-03T00:15:00Z",
+       "p": 0.89
+      }
+     ]
+    },
+    {
+     "id": 117,
+     "bot": "herman",
+     "stake": 9.63,
+     "payout": 35.67,
+     "p": 0.37,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Brentford",
+       "opp": "Arsenal",
+       "t": "2026-12-02T20:15:00Z",
+       "p": 0.37
+      }
+     ]
+    },
+    {
+     "id": 118,
+     "bot": "herman",
+     "stake": 9.63,
+     "payout": 38.52,
+     "p": 0.36,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Hull",
+       "opp": "Nottm Forest",
+       "t": "2026-12-02T19:30:00Z",
+       "p": 0.36
       }
      ]
     }
