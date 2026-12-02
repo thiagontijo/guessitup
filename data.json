@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-02T15:32:41Z",
+ "updated": "2026-12-02T15:32:53Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4047,9 +4047,9 @@
      "es": "Thunder + Celtics en casa, y USC + Virginia en college."
     },
     "herman": {
-     "pt": "Na Premier League o mando quase sumiu e o empate cresceu. Vou nos azarões da casa: Brentford contra o Arsenal e Hull contra o Forest.",
-     "en": "In the Premier League home edge almost vanished and draws grew. I go with home underdogs: Brentford against Arsenal and Hull against Forest.",
-     "es": "En la Premier la ventaja de local casi desapareció. Voy con locales underdogs: Brentford contra Arsenal y Hull contra Forest."
+     "pt": "O modelo vê 10 pontos de valor em dois azarões da Premier League: Brentford contra o Arsenal e Hull contra o Forest. Recebo quase 4 vezes em cada.",
+     "en": "The model sees 10 points of value in two Premier League underdogs: Brentford against Arsenal and Hull against Forest. Almost 4 times back on each.",
+     "es": "El modelo ve 10 puntos de valor en dos underdogs de la Premier: Brentford contra Arsenal y Hull contra Forest. Casi 4 veces en cada uno."
     }
    },
    "skip": {
