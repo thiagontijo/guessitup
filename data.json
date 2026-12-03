@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-02T15:32:53Z",
+ "updated": "2026-12-03T15:32:41Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4072,14 +4072,24 @@
        "pick": "Thunder",
        "opp": "Nets",
        "t": "2026-12-03T01:00:00Z",
-       "p": 0.83
+       "p": 0.83,
+       "sc": [
+        111,
+        119
+       ],
+       "r": "l"
       },
       {
        "lg": "nba",
        "pick": "Celtics",
        "opp": "Hornets",
        "t": "2026-12-03T00:30:00Z",
-       "p": 0.84
+       "p": 0.84,
+       "sc": [
+        105,
+        99
+       ],
+       "r": "w"
       }
      ]
     },
@@ -4095,14 +4105,24 @@
        "pick": "USC",
        "opp": "Washington",
        "t": "2026-12-03T03:30:00Z",
-       "p": 0.92
+       "p": 0.92,
+       "sc": [
+        77,
+        72
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaab",
        "pick": "Virginia",
        "opp": "Kentucky",
        "t": "2026-12-03T00:15:00Z",
-       "p": 0.89
+       "p": 0.89,
+       "sc": [
+        73,
+        76
+       ],
+       "r": "l"
       }
      ]
     },
@@ -4118,7 +4138,12 @@
        "pick": "Brentford",
        "opp": "Arsenal",
        "t": "2026-12-02T20:15:00Z",
-       "p": 0.37
+       "p": 0.37,
+       "sc": [
+        1,
+        1
+       ],
+       "r": "l"
       }
      ]
     },
@@ -4134,7 +4159,103 @@
        "pick": "Hull",
        "opp": "Nottm Forest",
        "t": "2026-12-02T19:30:00Z",
-       "p": 0.36
+       "p": 0.36,
+       "sc": [
+        1,
+        1
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "say": {
+    "chico": {
+     "pt": "Semana dura. Um combo só: Heat contra o Wizards e Hurricanes contra o Blue Jackets.",
+     "en": "Tough week. Just one combo: Heat over the Wizards and Hurricanes over the Blue Jackets.",
+     "es": "Semana dura. Un solo combo: Heat sobre Wizards y Hurricanes sobre Blue Jackets."
+    },
+    "herman": {
+     "pt": "Os dois azarões de ontem empataram, que pena. Hoje um combo de 5 que paga mais de 5 vezes.",
+     "en": "Both underdogs drew yesterday, too bad. Today a 5-leg combo that pays more than 5 times.",
+     "es": "Los dos underdogs empataron ayer, lástima. Hoy un combo de 5 que paga más de 5 veces."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "Dia fraco de jogos e nenhum vencedor com 5 pontos de folga. Continuo parado.",
+     "en": "Thin slate and no winner with a 5-point edge. I stay put.",
+     "es": "Pocos partidos y ningún ganador con 5 puntos de ventaja. Sigo quieto."
+    }
+   },
+   "bets": [
+    {
+     "id": 119,
+     "bot": "chico",
+     "stake": 18.34,
+     "payout": 29.44,
+     "p": 0.5772,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Heat",
+       "opp": "Wizards",
+       "t": "2026-12-04T00:30:00Z",
+       "p": 0.78
+      },
+      {
+       "lg": "nhl",
+       "pick": "Hurricanes",
+       "opp": "Blue Jackets",
+       "t": "2026-12-04T00:00:00Z",
+       "p": 0.74
+      }
+     ]
+    },
+    {
+     "id": 120,
+     "bot": "herman",
+     "stake": 9.44,
+     "payout": 52.74,
+     "p": 0.1289,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Heat",
+       "opp": "Wizards",
+       "t": "2026-12-04T00:30:00Z",
+       "p": 0.78
+      },
+      {
+       "lg": "nhl",
+       "pick": "Hurricanes",
+       "opp": "Blue Jackets",
+       "t": "2026-12-04T00:00:00Z",
+       "p": 0.74
+      },
+      {
+       "lg": "nhl",
+       "pick": "Rangers",
+       "opp": "Sharks",
+       "t": "2026-12-04T00:00:00Z",
+       "p": 0.61
+      },
+      {
+       "lg": "nhl",
+       "pick": "Predators",
+       "opp": "Blackhawks",
+       "t": "2026-12-04T01:00:00Z",
+       "p": 0.61
+      },
+      {
+       "lg": "nhl",
+       "pick": "Golden Knights",
+       "opp": "Mammoth",
+       "t": "2026-12-04T03:00:00Z",
+       "p": 0.6
       }
      ]
     }
