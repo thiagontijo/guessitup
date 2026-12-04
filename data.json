@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-03T15:32:41Z",
+ "updated": "2026-12-04T15:34:01Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4204,14 +4204,24 @@
        "pick": "Heat",
        "opp": "Wizards",
        "t": "2026-12-04T00:30:00Z",
-       "p": 0.78
+       "p": 0.78,
+       "sc": [
+        125,
+        121
+       ],
+       "r": "w"
       },
       {
        "lg": "nhl",
        "pick": "Hurricanes",
        "opp": "Blue Jackets",
        "t": "2026-12-04T00:00:00Z",
-       "p": 0.74
+       "p": 0.74,
+       "sc": [
+        2,
+        3
+       ],
+       "r": "l"
       }
      ]
     },
@@ -4227,35 +4237,123 @@
        "pick": "Heat",
        "opp": "Wizards",
        "t": "2026-12-04T00:30:00Z",
-       "p": 0.78
+       "p": 0.78,
+       "sc": [
+        125,
+        121
+       ],
+       "r": "w"
       },
       {
        "lg": "nhl",
        "pick": "Hurricanes",
        "opp": "Blue Jackets",
        "t": "2026-12-04T00:00:00Z",
-       "p": 0.74
+       "p": 0.74,
+       "sc": [
+        2,
+        3
+       ],
+       "r": "l"
       },
       {
        "lg": "nhl",
        "pick": "Rangers",
        "opp": "Sharks",
        "t": "2026-12-04T00:00:00Z",
-       "p": 0.61
+       "p": 0.61,
+       "sc": [
+        10,
+        3
+       ],
+       "r": "w"
       },
       {
        "lg": "nhl",
        "pick": "Predators",
        "opp": "Blackhawks",
        "t": "2026-12-04T01:00:00Z",
-       "p": 0.61
+       "p": 0.61,
+       "sc": [
+        6,
+        0
+       ],
+       "r": "w"
       },
       {
        "lg": "nhl",
        "pick": "Golden Knights",
        "opp": "Mammoth",
        "t": "2026-12-04T03:00:00Z",
-       "p": 0.6
+       "p": 0.6,
+       "sc": [
+        6,
+        1
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "say": {
+    "chico": {
+     "pt": "Duas finais de conferência com favoritos claros: Liberty em casa e Boise em casa. Nada de linha, só quem ganha.",
+     "en": "Two conference title games with clear home favorites: Liberty and Boise. No lines, just winners.",
+     "es": "Dos finales de conferencia con favoritos claros en casa: Liberty y Boise. Sin líneas, solo ganadores."
+    },
+    "herman": {
+     "pt": "Toulouse em casa contra o PSG paga 7 vezes. Meu modelo dá 21%, o app cobra como se fosse 14%. É zebra com valor.",
+     "en": "Toulouse at home vs PSG pays 7x. My model says 21%, the app prices it like 14%. Value underdog.",
+     "es": "Toulouse en casa contra el PSG paga 7 veces. Mi modelo da 21%, la app lo cobra como 14%. Sorpresa con valor."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "Nenhum vencedor de 60% com o meu modelo 5 pontos acima do preço. Os handicaps que sobram são de time fraco contra time forte, e esse erro eu já paguei. Fico de fora.",
+     "en": "No 60% winner with my model 5 points above the price. The spreads left are weak teams vs strong ones, a mistake I already paid for. I sit out.",
+     "es": "Ningún ganador de 60% con mi modelo 5 puntos sobre el precio. Los hándicaps que quedan son de equipo débil contra fuerte, y ese error ya lo pagué. Me quedo fuera."
+    }
+   },
+   "bets": [
+    {
+     "id": 121,
+     "bot": "chico",
+     "stake": 17.97,
+     "payout": 24.33,
+     "p": 0.6966,
+     "legs": [
+      {
+       "lg": "ncaaf",
+       "pick": "Liberty",
+       "opp": "Jax State",
+       "t": "2026-12-04T23:00:00Z",
+       "p": 0.81
+      },
+      {
+       "lg": "ncaaf",
+       "pick": "Boise St",
+       "opp": "San Diego St",
+       "t": "2026-12-05T01:00:00Z",
+       "p": 0.86
+      }
+     ]
+    },
+    {
+     "id": 122,
+     "bot": "herman",
+     "stake": 9.34,
+     "payout": 66.71,
+     "p": 0.21,
+     "legs": [
+      {
+       "lg": "ligue1",
+       "pick": "Toulouse",
+       "opp": "PSG",
+       "t": "2026-12-04T19:45:00Z",
+       "p": 0.21
       }
      ]
     }
