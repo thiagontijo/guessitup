@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-04T15:34:01Z",
+ "updated": "2026-12-05T15:33:38Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4330,14 +4330,24 @@
        "pick": "Liberty",
        "opp": "Jax State",
        "t": "2026-12-04T23:00:00Z",
-       "p": 0.81
+       "p": 0.81,
+       "sc": [
+        17,
+        20
+       ],
+       "r": "l"
       },
       {
        "lg": "ncaaf",
        "pick": "Boise St",
        "opp": "San Diego St",
        "t": "2026-12-05T01:00:00Z",
-       "p": 0.86
+       "p": 0.86,
+       "sc": [
+        28,
+        17
+       ],
+       "r": "w"
       }
      ]
     },
@@ -4353,7 +4363,75 @@
        "pick": "Toulouse",
        "opp": "PSG",
        "t": "2026-12-04T19:45:00Z",
-       "p": 0.21
+       "p": 0.21,
+       "sc": [
+        0,
+        2
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "say": {
+    "chico": {
+     "pt": "Duas finais grandes com favoritos fortes: Georgia na SEC e Indiana no Big Ten. Ontem o Liberty me derrubou, mas o método é o mesmo: só quem ganha.",
+     "en": "Two big title games with strong favorites: Georgia in the SEC and Indiana in the Big Ten. Liberty burned me yesterday, but the method stays: winners only.",
+     "es": "Dos finales grandes con favoritos fuertes: Georgia en la SEC e Indiana en el Big Ten. Ayer Liberty me tumbó, pero el método sigue: solo ganadores."
+    },
+    "herman": {
+     "pt": "Brentford em casa contra o City: meu modelo dá 40%, o app cobra 31%. Na Premier deste ano o favorito tropeça muito.",
+     "en": "Brentford at home vs City: my model says 40%, the app prices 31%. Favorites stumble a lot in this year's Premier League.",
+     "es": "Brentford en casa contra el City: mi modelo da 40%, la app cobra 31%. En la Premier de este año el favorito tropieza mucho."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "De novo nenhum favorito com o meu modelo 5 pontos acima do preço. O Panthers chega perto, mas fica abaixo dos 60%. Paciência, fico de fora.",
+     "en": "Again no favorite with my model 5 points above the price. Panthers come close but stay under 60%. Patience, I sit out.",
+     "es": "Otra vez ningún favorito con mi modelo 5 puntos sobre el precio. Panthers se acerca pero queda bajo 60%. Paciencia, me quedo fuera."
+    }
+   },
+   "bets": [
+    {
+     "id": 123,
+     "bot": "chico",
+     "stake": 17.61,
+     "payout": 25.95,
+     "p": 0.6225,
+     "legs": [
+      {
+       "lg": "ncaaf",
+       "pick": "Georgia",
+       "opp": "Texas",
+       "t": "2026-12-05T21:00:00Z",
+       "p": 0.75
+      },
+      {
+       "lg": "ncaaf",
+       "pick": "Indiana",
+       "opp": "UCLA",
+       "t": "2026-12-06T01:00:00Z",
+       "p": 0.83
+      }
+     ]
+    },
+    {
+     "id": 124,
+     "bot": "herman",
+     "stake": 9.25,
+     "payout": 29.84,
+     "p": 0.4,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Brentford",
+       "opp": "Man City",
+       "t": "2026-12-05T20:00:00Z",
+       "p": 0.4
       }
      ]
     }
