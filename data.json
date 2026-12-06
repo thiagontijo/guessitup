@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-05T15:33:38Z",
+ "updated": "2026-12-06T15:33:14Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4408,14 +4408,24 @@
        "pick": "Georgia",
        "opp": "Texas",
        "t": "2026-12-05T21:00:00Z",
-       "p": 0.75
+       "p": 0.75,
+       "sc": [
+        34,
+        17
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaaf",
        "pick": "Indiana",
        "opp": "UCLA",
        "t": "2026-12-06T01:00:00Z",
-       "p": 0.83
+       "p": 0.83,
+       "sc": [
+        31,
+        21
+       ],
+       "r": "w"
       }
      ]
     },
@@ -4431,7 +4441,75 @@
        "pick": "Brentford",
        "opp": "Man City",
        "t": "2026-12-05T20:00:00Z",
-       "p": 0.4
+       "p": 0.4,
+       "sc": [
+        1,
+        1
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "say": {
+    "chico": {
+     "pt": "Bills em Foxborough e Knicks em casa contra o Wizards. Dois favoritos fortes, só quem ganha. Ontem Georgia e Indiana me deram a primeira vitória da semana.",
+     "en": "Bills in Foxborough and Knicks at home vs Washington. Two strong favorites, winners only. Georgia and Indiana gave me my first win of the week yesterday.",
+     "es": "Bills en Foxborough y Knicks en casa contra Washington. Dos favoritos fuertes, solo ganadores. Ayer Georgia e Indiana me dieron la primera victoria de la semana."
+    },
+    "herman": {
+     "pt": "Jaguars em Chicago: meu modelo dá 48%, o app cobra 41%. O ataque deles vem fazendo 33 por jogo. Zebra com valor.",
+     "en": "Jaguars in Chicago: my model says 48%, the app prices 41%. Their offense is scoring 33 a game. Value underdog.",
+     "es": "Jaguars en Chicago: mi modelo da 48%, la app cobra 41%. Su ataque anota 33 por partido. Sorpresa con valor."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "Domingo cheio e mesmo assim nenhum favorito com o meu modelo 5 pontos acima do preço. O Commanders chega a 1 ponto. Fico de fora.",
+     "en": "Packed Sunday and still no favorite with my model 5 points above the price. Washington is only 1 point over. I sit out.",
+     "es": "Domingo lleno y aun así ningún favorito con mi modelo 5 puntos sobre el precio. Washington queda a 1 punto. Me quedo fuera."
+    }
+   },
+   "bets": [
+    {
+     "id": 125,
+     "bot": "chico",
+     "stake": 17.78,
+     "payout": 26.44,
+     "p": 0.648,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Bills",
+       "opp": "Patriots",
+       "t": "2026-12-06T21:25:00Z",
+       "p": 0.81
+      },
+      {
+       "lg": "nba",
+       "pick": "Knicks",
+       "opp": "Wizards",
+       "t": "2026-12-06T23:00:00Z",
+       "p": 0.8
+      }
+     ]
+    },
+    {
+     "id": 126,
+     "bot": "herman",
+     "stake": 9.15,
+     "payout": 22.32,
+     "p": 0.48,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Jaguars",
+       "opp": "Bears",
+       "t": "2026-12-06T18:00:00Z",
+       "p": 0.48
       }
      ]
     }
