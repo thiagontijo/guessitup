@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-06T15:33:14Z",
+ "updated": "2026-12-07T15:34:27Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4486,14 +4486,24 @@
        "pick": "Bills",
        "opp": "Patriots",
        "t": "2026-12-06T21:25:00Z",
-       "p": 0.81
+       "p": 0.81,
+       "sc": [
+        24,
+        26
+       ],
+       "r": "l"
       },
       {
        "lg": "nba",
        "pick": "Knicks",
        "opp": "Wizards",
        "t": "2026-12-06T23:00:00Z",
-       "p": 0.8
+       "p": 0.8,
+       "sc": [
+        112,
+        115
+       ],
+       "r": "l"
       }
      ]
     },
@@ -4509,11 +4519,38 @@
        "pick": "Jaguars",
        "opp": "Bears",
        "t": "2026-12-06T18:00:00Z",
-       "p": 0.48
+       "p": 0.48,
+       "sc": [
+        9,
+        27
+       ],
+       "r": "l"
       }
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "say": {},
+   "skip": {
+    "chico": {
+     "pt": "Regra nova da autocrítica: só aposto se o meu modelo não estiver mais de 2 pontos abaixo do preço. Hoje Capitals e Ole Miss estão caros no app. Perdi 7 de 9 na semana pagando caro por favorito; hoje fico de fora.",
+     "en": "New rule from the weekly review: I only bet if my model is no more than 2 points below the price. Capitals and Ole Miss are overpriced today. I lost 7 of 9 this week paying too much for favorites; I sit out.",
+     "es": "Regla nueva de la autocrítica: solo apuesto si mi modelo no está más de 2 puntos por debajo del precio. Hoy Capitals y Ole Miss están caros. Perdí 7 de 9 esta semana pagando caro por favoritos; me quedo fuera."
+    },
+    "arnaldo": {
+     "pt": "Nenhum favorito de 60% com o meu modelo 5 pontos acima do preço. Uma semana inteira parado, mas sem perder nada.",
+     "en": "No 60% favorite with my model 5 points above the price. A full week idle, but I lost nothing.",
+     "es": "Ningún favorito de 60% con mi modelo 5 puntos sobre el precio. Una semana entera parado, pero sin perder nada."
+    },
+    "herman": {
+     "pt": "Nenhum azarão com o meu modelo 5 pontos acima do preço; o Cowboys chega a 4. Fiz 1 de 8 na semana, então hoje eu espero.",
+     "en": "No underdog with my model 5 points above the price; Dallas gets to 4. I went 1 of 8 this week, so today I wait.",
+     "es": "Ningún tapado con mi modelo 5 puntos sobre el precio; Dallas llega a 4. Hice 1 de 8 en la semana, hoy espero."
+    }
+   },
+   "bets": []
   }
  ]
 }
