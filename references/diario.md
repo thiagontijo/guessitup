@@ -129,7 +129,7 @@ Acumulado (método novo): dicas indicadas 9 (8 fechadas), certas 4 de 8 (50%), 2
   - Dicas reais: 1 indicada, 1 certa (Hornets 02/12). Acumulado 4 de 8. A regra dura (folga 8) segura quase tudo: 1 dica em 7 dias.
   - Treinos: 2 de 5 (Raptors e Wake ganharam; Heat menos, San Diego St mais e Jaguars mais perderam). Os 2 "mais pontos" perdidos tinham tempo ruim e média inflada por adversário fraco. Virou regra.
   - Bots: Chico 2 de 9 (−$117), a pior semana dele: três favoritos de combo caíram (Liberty, Bills, Knicks) e ele vinha pagando mais do que o modelo dava. Virou regra. Herman 1 de 8 (−$44), em observação até 13/12 (5 de 33 no total). Arnaldo parado os 7 dias pela regra dos 5 pontos ($0): segura, mas se seguir parado até 13/12, revisar a regra.
-  - Você (acompanhando com $100): −$1.105 na semana, −$2.227 no total.
+  - Você (acompanhando com $100): −$1.090 na semana, −$2.227 no total.
 
 ## Estudo
 - 14/11 — Back-to-back. Em 20 mil jogos, o time no 2º jogo seguido arremessa pior, pega menos rebote ofensivo e joga mais devagar; efeito pequeno (0,5-2%) mas real (Economist Writing Every Day / Aicardi). O efeito maior é no visitante: cerca de 3 pontos por 100 posses a menos no ataque fora de casa com pouco descanso (Grantland, Ezekowitz). Mandante em back-to-back quase não perde. Uso: descontar ~3 pontos do visitante em back-to-back; mandante, ~0-1.
