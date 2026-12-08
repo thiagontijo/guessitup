@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-07T15:34:27Z",
+ "updated": "2026-12-08T15:33:15Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4551,6 +4551,69 @@
     }
    },
    "bets": []
+  },
+  {
+   "date": "2026-12-08",
+   "say": {
+    "chico": {
+     "pt": "Pela regra nova, só aposto quando o preço é justo: Houston e Illinois estão no preço do meu modelo. Dois favoritos fortes do college.",
+     "en": "Under my new rule I only bet when the price is fair: Houston and Illinois match my model. Two strong college favorites.",
+     "es": "Con mi regla nueva solo apuesto si el precio es justo: Houston e Illinois coinciden con mi modelo. Dos favoritos fuertes del college."
+    },
+    "herman": {
+     "pt": "Grizzlies em casa contra o Spurs: meu modelo dá 32%, o app cobra 26%. Pagam quase 4 vezes.",
+     "en": "Grizzlies at home vs San Antonio: my model says 32%, the app prices 26%. Nearly 4x payout.",
+     "es": "Grizzlies en casa contra San Antonio: mi modelo da 32%, la app cobra 26%. Paga casi 4 veces."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "Nenhum favorito de 60% com o meu modelo 5 pontos acima do preço, nem na Champions. Fico de fora.",
+     "en": "No 60% favorite with my model 5 points above the price, not even in the Champions League. I sit out.",
+     "es": "Ningún favorito de 60% con mi modelo 5 puntos sobre el precio, ni en la Champions. Me quedo fuera."
+    }
+   },
+   "bets": [
+    {
+     "id": 127,
+     "bot": "chico",
+     "stake": 17.42,
+     "payout": 23.01,
+     "p": 0.7482,
+     "legs": [
+      {
+       "lg": "ncaab",
+       "pick": "Houston",
+       "opp": "Alabama",
+       "t": "2026-12-08T23:30:00Z",
+       "p": 0.86
+      },
+      {
+       "lg": "ncaab",
+       "pick": "Illinois",
+       "opp": "Minnesota",
+       "t": "2026-12-09T00:00:00Z",
+       "p": 0.87
+      }
+     ]
+    },
+    {
+     "id": 128,
+     "bot": "herman",
+     "stake": 9.06,
+     "payout": 34.85,
+     "p": 0.32,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Grizzlies",
+       "opp": "Spurs",
+       "t": "2026-12-09T02:30:00Z",
+       "p": 0.32
+      }
+     ]
+    }
+   ]
   }
  ]
 }
