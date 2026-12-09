@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-08T15:33:15Z",
+ "updated": "2026-12-09T16:22:37Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4586,14 +4586,24 @@
        "pick": "Houston",
        "opp": "Alabama",
        "t": "2026-12-08T23:30:00Z",
-       "p": 0.86
+       "p": 0.86,
+       "sc": [
+        84,
+        78
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaab",
        "pick": "Illinois",
        "opp": "Minnesota",
        "t": "2026-12-09T00:00:00Z",
-       "p": 0.87
+       "p": 0.87,
+       "sc": [
+        91,
+        77
+       ],
+       "r": "w"
       }
      ]
     },
@@ -4609,7 +4619,52 @@
        "pick": "Grizzlies",
        "opp": "Spurs",
        "t": "2026-12-09T02:30:00Z",
-       "p": 0.32
+       "p": 0.32,
+       "sc": [
+        91,
+        109
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "say": {
+    "chico": {
+     "pt": "Devils em casa contra o Red Wings: meu modelo dá 71% e o app cobra 69%. Preço justo, aposta simples.",
+     "en": "Devils at home vs Detroit: my model says 71%, the app prices 69%. Fair price, single bet.",
+     "es": "Devils en casa contra Detroit: mi modelo da 71% y la app cobra 69%. Precio justo, apuesta simple."
+    }
+   },
+   "skip": {
+    "herman": {
+     "pt": "O Bodo/Glimt aparece com valor (45% contra 38%), mas a fama deles vem de casa, no gelo e na grama sintética. Hoje jogam fora, em Lens. Meu modelo está enganado pelo estádio deles; passo.",
+     "en": "Bodo/Glimt shows value (45% vs 38%), but their reputation is built at home on Arctic turf. Today they play away at Lens. My model is fooled by their stadium; I pass.",
+     "es": "Bodo/Glimt aparece con valor (45% contra 38%), pero su fama viene de casa, en el hielo y el césped artificial. Hoy juegan fuera, en Lens. Mi modelo está engañado por su estadio; paso."
+    },
+    "arnaldo": {
+     "pt": "Nenhum favorito de 60% com o meu modelo 5 pontos acima do preço. Fico de fora.",
+     "en": "No 60% favorite with my model 5 points above the price. I sit out.",
+     "es": "Ningún favorito de 60% con mi modelo 5 puntos sobre el precio. Me quedo fuera."
+    }
+   },
+   "bets": [
+    {
+     "id": 129,
+     "bot": "chico",
+     "stake": 17.54,
+     "payout": 25.42,
+     "p": 0.71,
+     "legs": [
+      {
+       "lg": "nhl",
+       "pick": "Devils",
+       "opp": "Red Wings",
+       "t": "2026-12-10T00:00:00Z",
+       "p": 0.71
       }
      ]
     }
