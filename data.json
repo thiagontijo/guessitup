@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-09T16:22:37Z",
+ "updated": "2026-12-10T15:33:04Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4664,7 +4664,59 @@
        "pick": "Devils",
        "opp": "Red Wings",
        "t": "2026-12-10T00:00:00Z",
-       "p": 0.71
+       "p": 0.71,
+       "sc": [
+        7,
+        1
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "say": {
+    "chico": {
+     "pt": "Magic em casa e Timberwolves em Sacramento, os dois no preço do meu modelo. Duas vitórias seguidas com a regra nova; sigo nela.",
+     "en": "Magic at home and Timberwolves in Sacramento, both priced at my model. Two straight wins under the new rule; I stick with it.",
+     "es": "Magic en casa y Timberwolves en Sacramento, ambos al precio de mi modelo. Dos victorias seguidas con la regla nueva; sigo con ella."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "Nenhum favorito de 60% com o meu modelo 5 pontos acima do preço, mesmo com 13 jogos de NBA. Fico de fora.",
+     "en": "No 60% favorite with my model 5 points above the price, even with 13 NBA games. I sit out.",
+     "es": "Ningún favorito de 60% con mi modelo 5 puntos sobre el precio, ni con 13 partidos de NBA. Me quedo fuera."
+    },
+    "herman": {
+     "pt": "Ontem acertei em passar: o Bodo/Glimt levou 4 a 0 em Lens. Hoje nenhum azarão tem 5 pontos de valor; o Patriots perdeu o Drake Maye e eu não aposto em jogo com lesão nova.",
+     "en": "I was right to pass yesterday: Bodo/Glimt lost 4-0 at Lens. Today no underdog has 5 points of value; New England lost Drake Maye and I avoid games with fresh injuries.",
+     "es": "Ayer acerté al pasar: Bodo/Glimt perdió 4-0 en Lens. Hoy ningún tapado tiene 5 puntos de valor; Patriots perdió a Drake Maye y evito partidos con lesión nueva."
+    }
+   },
+   "bets": [
+    {
+     "id": 130,
+     "bot": "chico",
+     "stake": 17.69,
+     "payout": 29.1,
+     "p": 0.592,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Magic",
+       "opp": "Bulls",
+       "t": "2026-12-11T00:00:00Z",
+       "p": 0.74
+      },
+      {
+       "lg": "nba",
+       "pick": "Timberwolves",
+       "opp": "Kings",
+       "t": "2026-12-11T03:00:00Z",
+       "p": 0.8
       }
      ]
     }
