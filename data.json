@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-10T15:33:04Z",
+ "updated": "2026-12-11T15:33:01Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4709,18 +4709,50 @@
        "pick": "Magic",
        "opp": "Bulls",
        "t": "2026-12-11T00:00:00Z",
-       "p": 0.74
+       "p": 0.74,
+       "sc": [
+        101,
+        106
+       ],
+       "r": "l"
       },
       {
        "lg": "nba",
        "pick": "Timberwolves",
        "opp": "Kings",
        "t": "2026-12-11T03:00:00Z",
-       "p": 0.8
+       "p": 0.8,
+       "sc": [
+        106,
+        109
+       ],
+       "r": "l"
       }
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "say": {},
+   "skip": {
+    "chico": {
+     "pt": "Ontem Magic e Timberwolves caíram juntos. Hoje o único favorito de 70% é o Hurricanes, mas o app cobra 80% e meu modelo dá 75%. Caro demais; fico de fora.",
+     "en": "Magic and Timberwolves both fell yesterday. Today the only 70% favorite is Carolina, but the app charges 80% and my model says 75%. Too expensive; I sit out.",
+     "es": "Ayer Magic y Timberwolves cayeron juntos. Hoy el único favorito de 70% es Carolina, pero la app cobra 80% y mi modelo da 75%. Muy caro; me quedo fuera."
+    },
+    "arnaldo": {
+     "pt": "Dia curto e nenhum favorito com o meu modelo 5 pontos acima do preço. Fico de fora.",
+     "en": "Short slate and no favorite with my model 5 points above the price. I sit out.",
+     "es": "Día corto y ningún favorito con mi modelo 5 puntos sobre el precio. Me quedo fuera."
+    },
+    "herman": {
+     "pt": "O melhor azarão é o Flames, com 4 pontos de valor. Minha regra pede mais de 5. Espero.",
+     "en": "The best underdog is Calgary with 4 points of value. My rule needs more than 5. I wait.",
+     "es": "El mejor tapado es Calgary con 4 puntos de valor. Mi regla pide más de 5. Espero."
+    }
+   },
+   "bets": []
   }
  ]
 }
