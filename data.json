@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-11T15:33:01Z",
+ "updated": "2026-12-12T15:31:59Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4753,6 +4753,46 @@
     }
    },
    "bets": []
+  },
+  {
+   "date": "2026-12-12",
+   "say": {
+    "chico": {
+     "pt": "Grizzlies em casa contra um Bucks sem Kuzma e sem Myles Turner. Meu modelo dá 78%, o mesmo preço do app. Aposta simples.",
+     "en": "Grizzlies at home vs a Milwaukee without Kuzma and Myles Turner. My model says 78%, same as the app price. Single bet.",
+     "es": "Grizzlies en casa contra un Milwaukee sin Kuzma ni Myles Turner. Mi modelo da 78%, igual al precio de la app. Apuesta simple."
+    }
+   },
+   "skip": {
+    "herman": {
+     "pt": "O Jazz aparece com 9 pontos de valor contra o Nuggets, mas joga sem o Jaren Jackson Jr., e meu modelo não enxerga isso. Lesão nova, eu passo.",
+     "en": "Utah shows 9 points of value vs Denver, but plays without Jaren Jackson Jr., and my model cannot see that. Fresh injury, I pass.",
+     "es": "Utah muestra 9 puntos de valor contra Denver, pero juega sin Jaren Jackson Jr., y mi modelo no lo ve. Lesión nueva, paso."
+    },
+    "arnaldo": {
+     "pt": "Sábado cheio e de novo nenhum favorito com o meu modelo 5 pontos acima do preço. Amanhã tem revisão da minha regra.",
+     "en": "Busy Saturday and again no favorite with my model 5 points above the price. My rule gets reviewed tomorrow.",
+     "es": "Sábado lleno y otra vez ningún favorito con mi modelo 5 puntos sobre el precio. Mañana revisan mi regla."
+    }
+   },
+   "bets": [
+    {
+     "id": 131,
+     "bot": "chico",
+     "stake": 17.34,
+     "payout": 22.23,
+     "p": 0.78,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Grizzlies",
+       "opp": "Bucks",
+       "t": "2026-12-12T22:00:00Z",
+       "p": 0.78
+      }
+     ]
+    }
+   ]
   }
  ]
 }
