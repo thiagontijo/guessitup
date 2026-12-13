@@ -157,6 +157,8 @@ Acumulado (método novo): dicas indicadas 8, certas 4 (50%), 3 canceladas (as tr
   - Dicas reais: 4 de 8 (50%), 3 canceladas na conferência (todas teriam perdido). Treinos: 3 de 7.
   - Você (acompanhando com $100): −$2.322 no mês.
 
+- 13/12 — Pedido do Thiago: "criar mais apostadores... ir aprendendo e automatizando". Criados o Contador (pontos de um time pela conta nova, folga 5+) e o Empate (futebol, dupla chance/empate em jogo parelho). Estreia hoje: Contador Nets mais de 101.5 e Giants mais de 15.5; Empate Milan ou empate e Palace ou empate. Regra de corte: 30 apostas abaixo de −15% sai. Ideia do Thiago a testar: "certeiro" (comprar perto do fim, ganhar pouco e sempre) — a regra "nada ao vivo" segue para dinheiro real; vou testar em retrospecto com a probabilidade ao vivo da ESPN antes de qualquer coisa.
+
 ## Estudo
 - 14/11 — Back-to-back. Em 20 mil jogos, o time no 2º jogo seguido arremessa pior, pega menos rebote ofensivo e joga mais devagar; efeito pequeno (0,5-2%) mas real (Economist Writing Every Day / Aicardi). O efeito maior é no visitante: cerca de 3 pontos por 100 posses a menos no ataque fora de casa com pouco descanso (Grantland, Ezekowitz). Mandante em back-to-back quase não perde. Uso: descontar ~3 pontos do visitante em back-to-back; mandante, ~0-1.
 - 14/11 — Bulls (teste ao vivo, fora da regra): fez 117. A tese do cansaço valeu por um quarto e meio; o mercado (110) acertou mais que eu (104). Virou regra (nada ao vivo; narrativa sozinha não é tese).

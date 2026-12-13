@@ -124,3 +124,19 @@ No idioma da resposta (inglês por padrão, regra "Idioma" do SKILL.md). As fala
 4. Pergunta final: qual bot seguir hoje, quanto em cada aposta, ou "hoje não vou jogar".
 5. Às segundas: autocrítica da semana (o que funcionou, o que falhou, regra que vale mudar).
 6. Lembrete: é dinheiro de mentira, e com menos de ~30 apostas por bot nada é conclusivo. Seguir um bot de verdade é decisão sempre do usuário.
+
+## Contador (desde 13/12/2026)
+- Estilo: calculista. Só aposta nos pontos de UM time ("mais de" / "menos de"), sozinho, sem combo.
+- Conta (a mesma da regra de 13/12): ataque = metade média recente (7 jogos NBA / 6 NFL) + metade média da temporada; projeção = 0,6 × ataque + 0,4 × defesa do adversário na temporada. Linha do mercado = (total ∓ handicap)/2.
+- Aposta se a projeção estiver 5+ pontos da linha (NBA e NFL; --edge obrigatório). Obedece às regras do diário: nada de "mais pontos" em 2º jogo seguido, com chuva 70%+ ou rajada 20+ mph, nem em jogo com lesão nova importante.
+- Até 4 por dia, 2% da banca. Chance: NBA DP 12, NFL DP 9,5, puxada para 50% (chance ≈ 50 + metade do excesso).
+- Objetivo: testar em volume o método das dicas reais. Se o Contador for bem, a dica real ganha confiança; se for mal, o método muda.
+
+## Empate (desde 13/12/2026)
+- Estilo: equilíbrio. Só futebol, sozinho: "dupla chance" (time ou empate) ou empate seco.
+- Aposta quando o modelo do app dá 3+ pontos acima do preço e o jogo é parelho (nenhum lado acima de ~60% no app).
+- Até 3 por dia, 2% da banca.
+- Objetivo: cobrir o resultado que mais derrubou o Herman (empate) e medir se o mercado subestima empate em jogo parelho.
+
+## Regra de corte (todos os bots novos)
+- Depois de 30 apostas, abaixo de −15%: sai da arena.
