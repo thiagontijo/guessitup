@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-12T15:31:59Z",
+ "updated": "2026-12-13T15:32:15Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4788,7 +4788,75 @@
        "pick": "Grizzlies",
        "opp": "Bucks",
        "t": "2026-12-12T22:00:00Z",
-       "p": 0.78
+       "p": 0.78,
+       "sc": [
+        136,
+        103
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "say": {
+    "chico": {
+     "pt": "Lions em casa contra o Titans e Spurs em casa contra o Clippers. Os dois estão no preço do meu modelo. Com a regra nova estou 4 de 5.",
+     "en": "Lions at home vs Tennessee and Spurs at home vs the Clippers. Both priced at my model. Under the new rule I am 4 of 5.",
+     "es": "Lions en casa contra Tennessee y Spurs en casa contra los Clippers. Ambos al precio de mi modelo. Con la regla nueva voy 4 de 5."
+    },
+    "herman": {
+     "pt": "Regra nova da revisão: só azarão com 7 pontos de valor. O Buccaneers em Baltimore tem 8 (meu modelo 55%, app 47%). Nada de combos de 4 ou 5 pernas por enquanto.",
+     "en": "New rule from the review: only underdogs with 7 points of value. Tampa Bay in Baltimore has 8 (my model 55%, app 47%). No 4- or 5-leg combos for now.",
+     "es": "Regla nueva de la revisión: solo tapados con 7 puntos de valor. Tampa Bay en Baltimore tiene 8 (mi modelo 55%, app 47%). Nada de combinadas de 4 o 5 por ahora."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "Na revisão do mês fiquei com a regra dura nos vencedores e ganhei o 'menos' do jogo quando a conta nova der 6 pontos abaixo do total. Começo amanhã; hoje nenhum favorito com 5 pontos de folga.",
+     "en": "In the monthly review I kept the strict winner rule and gained the game 'under' when the new math is 6 points below the total. I start tomorrow; today no favorite has a 5-point edge.",
+     "es": "En la revisión del mes mantuve la regla dura en ganadores y gané el 'menos' del partido cuando la cuenta nueva dé 6 puntos bajo el total. Empiezo mañana; hoy ningún favorito con 5 puntos de margen."
+    }
+   },
+   "bets": [
+    {
+     "id": 132,
+     "bot": "chico",
+     "stake": 17.44,
+     "payout": 28.06,
+     "p": 0.646,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Lions",
+       "opp": "Titans",
+       "t": "2026-12-13T18:00:00Z",
+       "p": 0.85
+      },
+      {
+       "lg": "nba",
+       "pick": "Spurs",
+       "opp": "Clippers",
+       "t": "2026-12-14T00:00:00Z",
+       "p": 0.76
+      }
+     ]
+    },
+    {
+     "id": 133,
+     "bot": "herman",
+     "stake": 8.97,
+     "payout": 19.09,
+     "p": 0.55,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Buccaneers",
+       "opp": "Ravens",
+       "t": "2026-12-13T18:00:00Z",
+       "p": 0.55
       }
      ]
     }
