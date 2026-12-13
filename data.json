@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-13T15:32:15Z",
+ "updated": "2026-12-13T16:15:21Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4811,6 +4811,16 @@
      "pt": "Regra nova da revisão: só azarão com 7 pontos de valor. O Buccaneers em Baltimore tem 8 (meu modelo 55%, app 47%). Nada de combos de 4 ou 5 pernas por enquanto.",
      "en": "New rule from the review: only underdogs with 7 points of value. Tampa Bay in Baltimore has 8 (my model 55%, app 47%). No 4- or 5-leg combos for now.",
      "es": "Regla nueva de la revisión: solo tapados con 7 puntos de valor. Tampa Bay en Baltimore tiene 8 (mi modelo 55%, app 47%). Nada de combinadas de 4 o 5 por ahora."
+    },
+    "contador": {
+     "pt": "Estreia. Eu só aposto nos pontos de um time, pela minha conta. Nets em casa: conta 107.6 contra linha 101.5. Giants em Seattle: conta 21.3 contra 15.5.",
+     "en": "Debut. I only bet on one team's points, from my own math. Nets at home: math 107.6 vs line 101.5. Giants in Seattle: math 21.3 vs 15.5.",
+     "es": "Debut. Solo apuesto a los puntos de un equipo, con mi propia cuenta. Nets en casa: cuenta 107.6 contra línea 101.5. Giants en Seattle: cuenta 21.3 contra 15.5."
+    },
+    "empate": {
+     "pt": "Estreia. Gosto de jogo parelho: Milan ou empate em Nápoles (meu modelo 65%, app 56%) e Palace ou empate contra o United em casa (59% contra 55%).",
+     "en": "Debut. I like close games: Milan or draw in Naples (my model 65%, app 56%) and Palace or draw at home vs United (59% vs 55%).",
+     "es": "Debut. Me gustan los partidos parejos: Milan o empate en Nápoles (mi modelo 65%, app 56%) y Palace o empate en casa contra el United (59% contra 55%)."
     }
    },
    "skip": {
@@ -4857,6 +4867,76 @@
        "opp": "Ravens",
        "t": "2026-12-13T18:00:00Z",
        "p": 0.55
+      }
+     ]
+    },
+    {
+     "id": 134,
+     "bot": "contador",
+     "stake": 20.0,
+     "payout": 38.46,
+     "p": 0.62,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Nets",
+       "opp": "Celtics",
+       "t": "2026-12-13T20:00:00Z",
+       "p": 0.62,
+       "k": "tover",
+       "line": 101.5
+      }
+     ]
+    },
+    {
+     "id": 135,
+     "bot": "contador",
+     "stake": 20.0,
+     "payout": 38.46,
+     "p": 0.63,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Giants",
+       "opp": "Seahawks",
+       "t": "2026-12-13T21:25:00Z",
+       "p": 0.63,
+       "k": "tover",
+       "line": 15.5
+      }
+     ]
+    },
+    {
+     "id": 136,
+     "bot": "empate",
+     "stake": 20.0,
+     "payout": 35.71,
+     "p": 0.65,
+     "legs": [
+      {
+       "lg": "seriea",
+       "pick": "Milan",
+       "opp": "Napoli",
+       "t": "2026-12-13T19:45:00Z",
+       "p": 0.65,
+       "k": "dc"
+      }
+     ]
+    },
+    {
+     "id": 137,
+     "bot": "empate",
+     "stake": 20.0,
+     "payout": 36.36,
+     "p": 0.59,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "C Palace",
+       "opp": "Man Utd",
+       "t": "2026-12-13T19:00:00Z",
+       "p": 0.59,
+       "k": "dc"
       }
      ]
     }

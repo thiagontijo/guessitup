@@ -21,7 +21,8 @@ Leg format:  league|pick|opponent|start time in UTC (ISO)|pre-game chance[|kind]
 Leagues: nba wnba nfl nhl mlb ncaab ncaaw ncaaf epl laliga seriea bundesliga ligue1 ucl uel mls
   brasileirao libertadores ligamx, or a "sport/league" scoreboard path (for example soccer/por.1).
 
-Stake = the bot's share of its current bankroll (Chico 2%, Arnaldo 3%, Herman 1%).
+Stake = the bot's share of its current bankroll (Chico 2%, Arnaldo 3%, Herman 1%, Contador 2%, Empate 2%).
+kind also: tover:118.5 / tunder:118.5 (the pick team's own points) · draw (the game ends level).
 Payout = stake / price, where price is what the app charges as a fraction (0.715 = 71.5%).
 """
 import argparse
@@ -34,10 +35,11 @@ from datetime import datetime, timezone
 
 PATH = os.environ.get("ARENA_DATA") or os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "..", "data.json")
-BOTS = {"chico": (0.02, 5), "arnaldo": (0.03, 6), "herman": (0.01, 5)}   # stake share, max bets a day
+BOTS = {"chico": (0.02, 5), "arnaldo": (0.03, 6), "herman": (0.01, 5),
+        "contador": (0.02, 4), "empate": (0.02, 3)}   # stake share, max bets a day
 LEAGUES = ("nba wnba nfl nhl mlb ncaab ncaaw ncaaf epl laliga seriea bundesliga ligue1 ucl uel mls "
            "brasileirao libertadores ligamx").split()
-KINDS = ("ml", "spread", "over", "under", "dc")
+KINDS = ("ml", "spread", "over", "under", "dc", "tover", "tunder", "draw")
 
 
 def norm(s):
@@ -122,7 +124,7 @@ def parse_leg(s):
         if kind not in KINDS:
             sys.exit(f"Unknown kind '{kind}'.")
         leg["k"] = kind
-        if kind in ("spread", "over", "under"):
+        if kind in ("spread", "over", "under", "tover", "tunder"):
             leg["line"] = float(line)
     return leg
 
@@ -142,6 +144,18 @@ def check(bot, legs, price, edge):
             return "Arnaldo: winner at 60% or more."
         if n > 1 and (n > 3 or not plain or min(ps) < 0.60):
             return "Arnaldo: combos of 2 or 3 legs, each at 60% or more."
+    elif bot == "contador":
+        if n != 1 or kinds[0] not in ("tover", "tunder"):
+            return "Contador: one team-points bet (tover or tunder), no combos."
+        if edge < 5:
+            return "Contador: his own projection must be 5 points or more from the line (--edge)."
+    elif bot == "empate":
+        if n != 1 or not legs[0]["lg"] in ("epl laliga seriea bundesliga ligue1 ucl uel mls brasileirao libertadores ligamx".split()) and "soccer" not in legs[0]["lg"]:
+            return "Empate: one soccer bet only."
+        if kinds[0] not in ("draw", "dc"):
+            return "Empate: draw or double chance only."
+        if ps[0] < price + 0.03:
+            return "Empate: model must be 3 points or more above the price."
     elif bot == "herman":
         if n == 1:
             if not plain or ps[0] <= price + 0.05:
@@ -221,8 +235,10 @@ def cmd_pending(a):
 def leg_result(l, ps, os_):
     k, line = l.get("k", "ml"), l.get("line", 0)
     m = {"ml": ps - os_, "dc": ps - os_ + 0.5, "spread": ps + line - os_,
-         "over": ps + os_ - line, "under": line - ps - os_}[k]
-    return "v" if m == 0 and k in ("spread", "over", "under") else "w" if m > 0 else "l"
+         "over": ps + os_ - line, "under": line - ps - os_,
+         "tover": ps - line, "tunder": line - ps,
+         "draw": 0.5 if ps == os_ else -1}[k]
+    return "v" if m == 0 and k in ("spread", "over", "under", "tover", "tunder") else "w" if m > 0 else "l"
 
 
 def cmd_game(a):

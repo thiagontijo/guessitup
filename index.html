@@ -20,7 +20,7 @@
 @font-face{font-family:"Big Shoulders";src:url(fonts/bsd-800.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
 @property --x{syntax:"<percentage>";inherits:true;initial-value:50%}
 :root{--plane:#0e1330;--surface:#171e45;--surface2:#232d63;--hair:rgba(241,239,230,.13);--chalk:#f1efe6;--ink:#f1efe6;--ink2:#c9cde6;--mute:#8f97c4;
---chico:#3987e5;--arnaldo:#199e70;--herman:#d95926;--you:#9085e9;--good:#0ca30c;--bad:#d03b3b;--who:92px;--val:80px}
+--chico:#3987e5;--arnaldo:#199e70;--herman:#d95926;--contador:#c99a1e;--empate:#d6458f;--you:#9085e9;--good:#0ca30c;--bad:#d03b3b;--who:92px;--val:80px}
 *{box-sizing:border-box;margin:0}
 html{background:var(--plane);-webkit-text-size-adjust:100%}
 body{color:var(--ink);font:400 15px/1.4 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;min-height:100dvh;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
@@ -108,7 +108,7 @@ h1,h2,h3,.num{font-family:"Big Shoulders",ui-rounded,system-ui,sans-serif;font-w
 .hrow .num{font-size:22px}
 .hday{margin-top:24px}
 .hday h3{font-size:20px;margin-bottom:10px}
-.hgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 6px}
 .hgrid div{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;color:var(--mute)}
 .hgrid .num{font-size:18px;color:var(--ink)}
 .foot{margin-top:30px;font-size:13px;color:var(--mute)}
@@ -254,8 +254,8 @@ const $=(s,el=document)=>el.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const LANGS=['pt','en','es'],LOC={pt:'pt-BR',en:'en-US',es:'es-419'};
-const IDS=['chico','arnaldo','herman'];
-const BOTS={chico:{n:'Chico',hex:'#3987e5',rx:13},arnaldo:{n:'Arnaldo',hex:'#199e70',rx:9},herman:{n:'Herman',hex:'#d95926',rx:5}};
+const IDS=['chico','arnaldo','herman','contador','empate'];
+const BOTS={chico:{n:'Chico',hex:'#3987e5',rx:13},arnaldo:{n:'Arnaldo',hex:'#199e70',rx:9},herman:{n:'Herman',hex:'#d95926',rx:5},contador:{n:'Contador',hex:'#c99a1e',rx:11},empate:{n:'Empate',hex:'#d6458f',rx:3}};
 const API='https://site.api.espn.com/apis/site/v2/sports/';
 const SP={nba:{p:'basketball/nba',per:4,len:12,sd:12,u:'q'},wnba:{p:'basketball/wnba',per:4,len:10,sd:11,u:'q'},
 ncaab:{p:'basketball/mens-college-basketball',per:2,len:20,sd:11,u:'h',col:50},ncaaw:{p:'basketball/womens-college-basketball',per:4,len:10,sd:12,u:'q',col:50},
@@ -285,8 +285,8 @@ tabArena:['Arena','Arena','Arena'],tabGames:['Jogos','Games','Partidos'],tabHist
 round:['Rodada {n}','Round {n}','Ronda {n}'],gamesDone:['{a} de {b} jogos encerrados','{a} of {b} games finished','{a} de {b} partidos terminados'],
 start:['largada','start','salida'],pLive:['Ao vivo','Live','En vivo'],pNext:['Próximo {t}','Next {t}','Próximo {t}'],pSoon:['Começando','Starting','Empezando'],
 pDone:['Encerrada','Finished','Terminada'],pDown:['Sem placar','No scores','Sin marcador'],settings:['Ajustes','Settings','Ajustes'],
-s_chico:['Seguro','Safe','Seguro'],s_arnaldo:['Moderado','Moderate','Moderado'],s_herman:['Agressivo','Aggressive','Agresivo'],
-r_chico:['só aposta com 70% ou mais','only bets at 70% or more','solo apuesta con 70% o más'],r_arnaldo:['aceita 60% e combos de até 3','takes 60% and parlays up to 3','acepta 60% y combinadas de hasta 3'],r_herman:['combos longos que pagam 3x ou mais','long parlays that pay 3x or more','combinadas largas que pagan 3x o más'],
+s_chico:['Seguro','Safe','Seguro'],s_arnaldo:['Moderado','Moderate','Moderado'],s_herman:['Agressivo','Aggressive','Agresivo'],s_contador:['Calculista','Calculator','Calculista'],s_empate:['Equilíbrio','Balance','Equilibrio'],
+r_chico:['só aposta com 70% ou mais','only bets at 70% or more','solo apuesta con 70% o más'],r_arnaldo:['aceita 60% e combos de até 3','takes 60% and parlays up to 3','acepta 60% y combinadas de hasta 3'],r_contador:['aposta nos pontos de um time pela própria conta','bets on one team\'s points from his own math','apuesta a los puntos de un equipo con su propia cuenta'],r_empate:['futebol: empate ou dupla chance em jogo parelho','soccer: draw or double chance in close games','fútbol: empate o doble oportunidad en partidos parejos'],r_herman:['combos longos que pagam 3x ou mais','long parlays that pay 3x or more','combinadas largas que pagan 3x o más'],
 bank:['Banca','Bankroll','Banca'],ret:['Retorno','Return','Retorno'],hits:['Acertos','Hits','Aciertos'],today:['Hoje','Today','Hoy'],streak:['Sequência','Streak','Racha'],best:['Maior prêmio','Biggest win','Mayor premio'],
 numbers:['Números dos bots','Bot numbers','Números de los bots'],liveNow:['ao vivo','live','en vivo'],games:['Jogos de hoje','Today\'s games','Partidos de hoy'],
 you:['Você','You','Tú'],youMode:['Só acompanhando, sem dinheiro de verdade','Just watching, no real money','Solo mirando, sin dinero real'],
@@ -322,6 +322,8 @@ hAll:['Desde o começo','All time','Desde el inicio'],dayOf:['Resultado do dia',
 dToday:['{a} hoje','{a} today','{a} hoy'],youSub:['{a} por aposta, só acompanhando','{a} per bet, just watching','{a} por apuesta, solo mirando'],youTot:['{a} no total','{a} total','{a} en total'],tapBot:['Toque num bot para ver as apostas dele.','Tap a bot to see its bets.','Toca un bot para ver sus apuestas.'],fShort:['Dinheiro de mentira, só para acompanhar. Não é casa de apostas. Para maiores de 18.','Play money, just to watch. Not a sportsbook. For adults 18 and over.','Dinero ficticio, solo para mirar. No es una casa de apuestas. Para mayores de 18.'],noGames:['Sem jogos hoje.','No games today.','Sin partidos hoy.']};
 const RX={chico:{pre:['Paciência. Aposta boa é a que não dá susto.','Patience. A good bet is one with no scares.','Paciencia. Una buena apuesta no da sustos.'],good:['Tudo sob controle.','All under control.','Todo bajo control.'],bad:['Calma, ainda tem jogo.','Easy, there is still time.','Calma, todavía hay partido.'],won:['Devagar e sempre.','Slow and steady.','Lento pero seguro.'],lost:['Hoje não deu. Amanhã escolho com mais cuidado.','Not today. I will pick more carefully tomorrow.','Hoy no salió. Mañana elijo con más cuidado.']},
 arnaldo:{pre:['A conta fechou. Agora é esperar.','The math works. Now we wait.','Las cuentas cierran. Ahora a esperar.'],good:['Os números estão do meu lado.','The numbers are on my side.','Los números están de mi lado.'],bad:['É a variância. Acontece.','That is variance. It happens.','Es la varianza. Pasa.'],won:['Como o modelo previu.','As the model predicted.','Como predijo el modelo.'],lost:['Vou rever as contas.','I will check my math.','Voy a revisar las cuentas.']},
+contador:{pre:['A conta está feita. Agora o placar decide.','The math is done. Now the score decides.','La cuenta está hecha. Ahora decide el marcador.'],good:['Os pontos estão vindo como eu contei.','The points are coming as I counted.','Los puntos llegan como conté.'],bad:['O ritmo fugiu da conta.','The pace broke my math.','El ritmo se salió de la cuenta.'],won:['Conta certa.','Math checks out.','Cuenta correcta.'],lost:['Errei a conta. Vou anotar o porquê.','My math was off. I will note why.','Fallé la cuenta. Voy a anotar por qué.']},
+empate:{pre:['Jogo parelho. Gosto assim.','Close game. Just how I like it.','Partido parejo. Así me gusta.'],good:['Ninguém se destaca. Ótimo.','Nobody pulls away. Great.','Nadie se escapa. Excelente.'],bad:['Saiu um gol do lado errado.','A goal on the wrong side.','Un gol del lado equivocado.'],won:['Equilíbrio paga.','Balance pays.','El equilibrio paga.'],lost:['Hoje teve vencedor. Amanhã tem outro jogo.','Someone won today. Another game tomorrow.','Hoy hubo ganador. Mañana hay otro partido.']},
 herman:{pre:['Hoje é dia de prêmio grande!','Today is a big-payout day!','¡Hoy es día de premio grande!'],good:['Segura, que vem coisa boa!','Hold on, this one is coming!','¡Agárrate, que viene lo bueno!'],bad:['Caiu uma perna. Faz parte do show.','One leg down. Part of the show.','Se cayó una. Es parte del show.'],won:['Eu avisei!','Told you!','¡Se los dije!'],lost:['Quem não arrisca não ganha. Amanhã tem mais.','No risk, no reward. More tomorrow.','Quien no arriesga no gana. Mañana hay más.']}};
 let lang='pt',LI=0;
 const t=(k,v)=>{let s=(L[k]||[k,k,k])[LI];if(v)for(const x in v)s=s.split('{'+x+'}').join(v[x]);return s};
@@ -331,7 +333,7 @@ const tr3=o=>o?(o[lang]||o.en||o.pt||o.es||''):'';
 const PKEY='arena.pref.v1',FKEY='arena.fin.v1',DKEY='arena.data.v1';
 const S={mk:{lg:'nba',day:0,data:{},busy:false,open:{}},slip:[],slipAmt:null,mine:null,rs:0,data:null,dataAt:0,live:new Map(),fin:{},conf:{},miss:{},net:'ok',tab:'race',nextAt:0,tm:0,pref:null,busy:false,px:{},sheet:null,deferred:null};
 function ls(k,v){try{if(v===undefined){const x=localStorage.getItem(k);return x?JSON.parse(x):null}localStorage.setItem(k,JSON.stringify(v))}catch(e){}return null}
-const defPref=()=>({amt:20,lang:null,base:100,follow:{chico:true,arnaldo:true,herman:true},since:null,all:false,seen:{},init:false,hintOff:false});
+const defPref=()=>({amt:20,lang:null,base:100,follow:{chico:true,arnaldo:true,herman:true,contador:true,empate:true},since:null,all:false,seen:{},init:false,hintOff:false});
 const save=()=>ls(PKEY,S.pref);
 const MKEY='arena.mine.v1',START=1000;
 function mine(){return S.mine||(S.mine=Object.assign({start:null,bets:[]},ls(MKEY)||{}))}
@@ -358,6 +360,8 @@ const dot=(x,y,r)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+k+'" stroke=
 if(id==='chico')f='<path d="M8.5 14.5q2.5-2.8 5 0M18.5 14.5q2.5-2.8 5 0"/>';
 else if(id==='arnaldo')f='<circle cx="11" cy="14" r="3.4"/><circle cx="21" cy="14" r="3.4"/><path d="M14.4 14h3.2"/>'+dot(11,14,.9)+dot(21,14,.9);
 else if(id==='herman')f='<path d="M8 10.5l5.5 2M24 10.5l-5.5 2"/>'+dot(11.5,15.2,1.4)+dot(20.5,15.2,1.4);
+else if(id==='contador')f='<path d="M9 13.5h5M18 13.5h5M21 9.5l3-3"/>';
+else if(id==='empate')f='<path d="M9 12.5h5M9 15.5h5M18 12.5h5M18 15.5h5"/>';
 else f=dot(11.5,14,1.4)+dot(20.5,14,1.4);
 const shape=id==='you'?'<circle cx="16" cy="16" r="14" fill="'+c+'"/>':'<rect x="2" y="2" width="28" height="28" rx="'+BOTS[id].rx+'" fill="'+c+'"/>';
 return '<svg class="av" viewBox="0 0 32 32" width="'+sz+'" height="'+sz+'" aria-hidden="true">'+shape+'<g fill="none" stroke="'+k+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+f+mouth+'</g></svg>'}
@@ -452,7 +456,7 @@ const scoreHtml=(l,n)=>'<b>'+esc(l.pick)+'</b>'+(hasScore(n)?'<span class="num">
 function foot(){const u=S.data.updated?new Date(S.data.updated).toLocaleString(LOC[lang],{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):'';
 return '<footer class="foot"><details><summary>'+t('howT')+'</summary><ul><li>'+t('how1')+'</li><li>'+t('how2')+'</li><li>'+t('how3')+'</li><li>'+t('how4')+'</li></ul><p>'+t('f2')+'</p><p>'+t('f3')+' <a href="https://github.com/thiagontijo/guessitup" target="_blank" rel="noopener">github.com/thiagontijo/guessitup</a></p>'+(u?'<p>'+t('upd',{t:esc(u)})+'</p>':'')+'</details><p>'+t('fShort')+'</p></footer>'}
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-const RUN=['chico','arnaldo','herman','you'];
+const RUN=['chico','arnaldo','herman','contador','empate','you'];
 const nameOf=id=>id==='you'?t('you'):BOTS[id].n;
 const colorOf=id=>id==='you'?'#9085e9':BOTS[id].hex;
 const baseOf=id=>id==='you'?START:(S.data.bank||1000);
@@ -597,7 +601,7 @@ for(const b of list){const n=betNow(b);if(n.st==='won')s+=b.payout-b.stake;else 
 function podium(){const A=RUN.map(actor),ret=A.map(a=>a.bank/baseOf(a.id)),ord=A.map((a,i)=>i).sort((i,j)=>ret[j]-ret[i]||i-j);
 const cell=(i,r)=>{const a=A[i];return '<div><span class="medal num">'+t('rank',{n:r+1})+'</span>'+avatar(a.id,mood({liveN:0,today:a.bank}),r?40:52)+'<b>'+nameOf(a.id)+'</b><span class="num">'+pct(ret[i])+'</span><small>'+smoney(a.bank)+', '+t('hits')+' '+a.won+'/'+(a.won+a.lost)+'</small><span class="blk" style="height:'+[70,48,32][r]+'px;--c:'+colorOf(a.id)+'"></span></div>'};
 const pod='<div class="pod">'+cell(ord[1],1)+cell(ord[0],0)+cell(ord[2],2)+'</div>';
-const i4=ord[3],a4=A[i4],fourth='<div class="hrow" data-act="run" data-id="'+a4.id+'">'+avatar(a4.id,'flat',26)+'<span>'+t('rank',{n:4})+' '+nameOf(a4.id)+'<small>'+smoney(a4.bank)+', '+t('hits')+' '+a4.won+'/'+(a4.won+a4.lost)+'</small></span><b class="num">'+pct(ret[i4])+'</b></div>';
+const fourth=ord.slice(3).map((i4,r)=>{const a4=A[i4];return '<div class="hrow" data-act="run" data-id="'+a4.id+'">'+avatar(a4.id,'flat',26)+'<span>'+t('rank',{n:r+4})+' '+nameOf(a4.id)+'<small>'+smoney(a4.bank)+', '+t('hits')+' '+a4.won+'/'+(a4.won+a4.lost)+'</small></span><b class="num">'+pct(ret[i4])+'</b></div>'}).join('');
 const ds=[...new Set(days().map(d=>d.date).concat(mine().bets.map(b=>b.date)))].sort().reverse();
 const M=mine(),since=M.start?'<p class="say">'+t('youSince',{d:esc(shortDay(M.start))})+'</p>':'';
 return '<div class="day"><h2>'+t('podT')+'</h2><p>'+t('hAll')+'</p></div>'+pod+fourth+since+ds.map(date=>'<section class="hday"><h3>'+esc(cap(dayLabel(date,true)))+'</h3><div class="hgrid">'+RUN.map(id=>'<div>'+avatar(id,'flat',24)+'<b class="num">'+smoney(dayProfit(date,id))+'</b>'+nameOf(id)+'</div>').join('')+'</div></section>').join('')+foot()}
