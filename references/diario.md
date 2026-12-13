@@ -31,6 +31,8 @@ chance por no máximo 5 pontos. Se não, mudar o método ou parar.
 
 - 07/12 — REGRA (autocrítica): nada de "mais pontos" de um time (nem treino) com previsão de chuva de 70%+ ou rajada de 20+ mph no estádio aberto. Os 2 treinos de "mais pontos" com tempo ruim perderam feio (San Diego St 17 com vento em Boise; Jaguars 9 com chuva em Chicago).
 - 07/12 — REGRA (autocrítica, bots): Chico só aposta se a chance do modelo (combo inteiro) não estiver mais de 2 pontos abaixo do preço do app. Na semana ele pagou 67-74% por combos que o modelo dava 62-70% e fez 2 de 9.
+- 13/12 — REGRA (revisão do 1º mês, contas da NBA e NFL): ataque do time = metade da média recente (7 jogos NBA / 6 NFL) + metade da média da temporada; projeção = 0,6 × ataque + 0,4 × defesa do adversário na temporada. Nos 16 times de 12/12 a conta nova errou em média 11,9 pontos contra 12,5 da antiga; as duas erram muito para os dois lados (não era viés para cima, era ruído). Desvio padrão para a chance: NBA 12 pontos por time (era 11).
+- 13/12 — REGRA (revisão do 1º mês, bots): Herman só aposta azarão sozinho com o modelo 7+ pontos acima do preço (era 5) e para de fazer combos de 4-6 pernas (5 acertos em 34 no mês, −10%). Arnaldo mantém o vencedor com 5 pontos de folga e ganha o "menos" do jogo quando a soma da conta nova ficar 6+ pontos abaixo do total (com a regra de 26/11 de não apostar contra time descansado). Chico mantém a regra de preço de 07/12 (4 de 5 desde então).
 ## Placar das dicas reais (método novo, desde 13/11)
 | Data | Dica | Preço | Minha chance | Valor | Resultado |
 |---|---|---|---|---|---|
@@ -60,13 +62,14 @@ chance por no máximo 5 pontos. Se não, mudar o método ou parar.
 | 09/12 | Sem dica real e sem treino: dia sem NBA e NFL; Champions, NHL (3) e college sem conta própria de pontos com folga | — | — | — | — |
 | 10/12 | Sem dica real: nos 13 jogos da NBA a maior folga limpa foi Bulls MAIS de 106.5 (+5.9); Warriors menos (−6.9) não vale porque o Curry voltou e a média é sem ele; Patriots sem o Drake Maye na quinta à noite (sem 3 jogos de prova com o reserva). Treino: Bulls MAIS de 106.5 pts em Orlando ($2), projeção 112.4 | — | 62% | $2 | PERDEU por meio ponto (Bulls 106; Bulls 106-101 Magic) |
 | 11/12 | Sem dica real e sem treino: só 1 jogo de NBA (Spurs x Celtics, folgas de 2.8 e 3.6) e minha conta de NBA vem errando para cima nos últimos dias | — | — | — | — |
-| 12/12 | Sem dica real: testei as duas contas (antiga: ataque = últimos 7; nova: ataque = metade últimos 7 + metade temporada) e nenhum jogo passou de 8 nas duas. Nuggets menos de 120.5 (antiga −9.4, nova −7.7) descartado: fizeram 120 no mesmo ginásio há poucas semanas e o Jazz perdeu o Jaren Jackson Jr. Treino: Cavaliers MENOS de 117.5 pts contra o Warriors ($2); antiga 108.9, nova 111.5 | — | 60% | $2 | a conferir |
+| 12/12 | Sem dica real: testei as duas contas (antiga: ataque = últimos 7; nova: ataque = metade últimos 7 + metade temporada) e nenhum jogo passou de 8 nas duas. Nuggets menos de 120.5 (antiga −9.4, nova −7.7) descartado: fizeram 120 no mesmo ginásio há poucas semanas e o Jazz perdeu o Jaren Jackson Jr. Treino: Cavaliers MENOS de 117.5 pts contra o Warriors ($2); antiga 108.9, nova 111.5 | — | 60% | $2 | GANHOU (Cavaliers 106; Warriors 116-106) |
+| 13/12 | Sem dica real: nos 13 jogos da NFL, pela conta nova, a maior folga foi Giants MAIS de 15 (+6.3). Treino: Giants MAIS de 15.5 pts em Seattle ($2), projeção 21.3; chuva 56% (abaixo do limite de 70%) | — | 62% | $2 | a conferir |
 | 21/11 | Sem dica real (conta em ajuste após 2 erros no mesmo sentido) | — | — | — | — |
 | 20/11 | Magic MAIS de ~114.5 pts (Team Total) no Brooklyn; projeção 121 (Magic 114.5 nos 6 últimos; Nets sofreu 129, 135, 137 nos 3 últimos) | — | 72% (114.5) | $5 | PERDEU (Magic 113, Nets 111) |
 | 19/11 | Blazers menos de ~119.5 pts (Team Total) em Milwaukee; projeção 116 (Blazers 112 nos 7 últimos, Bucks sofre 119); margem mínima (4 pts) | — | — | — | CANCELADA na conferência das 18h45 (Bucks sem Myles Turner e Kuzma; mercado foi a 121, minha projeção a ~119) |
 | 17/11 | Blazers menos de ~113.5 pts (Team Total) em Minnesota, revanche no 2º jogo seguido; projeção 106 (5 jogos sem Morant: 112 de média; Wolves em casa sofre ~102; ontem 98) | 47% (111.5) | 69% (111.5) | $5 | GANHOU (Blazers 105; projeção 106) |
 
-Acumulado (método novo): dicas indicadas 8, certas 4 (50%), 3 canceladas (as três teriam perdido: Blazers 19/11, Bears 26/11, Warriors 07/12); chance prometida média 68%. Desde a regra de 26/11: 1 de 1. Treinos pela regra de 30/11: 2 de 6.
+Acumulado (método novo): dicas indicadas 8, certas 4 (50%), 3 canceladas (as três teriam perdido: Blazers 19/11, Bears 26/11, Warriors 07/12); chance prometida média 68%. Desde a regra de 26/11: 1 de 1. Treinos pela regra de 30/11: 3 de 7.
 
 ## Lições
 - 12/11 — Método antigo: o modelo usava 50% do preço do mercado, então seguia os sites. As linhas principais
@@ -146,6 +149,14 @@ Acumulado (método novo): dicas indicadas 8, certas 4 (50%), 3 canceladas (as tr
 
 - 11/12 — Sem dica. Celtics 94-84 Spurs: de novo os dois abaixo da minha conta antiga (Spurs 111, Celtics 109.6). Contagem: 8 de 9 times abaixo da conta antiga nas conferências de 08/12 a 11/12, erro médio de uns 10 pontos para cima. A conta antiga está claramente otimista neste momento da temporada. Bots: todos parados.
 
+- 12/12 — Treino Cavaliers MENOS de 117.5 GANHOU: fez 106. Conferi as 16 contas do dia nas duas fórmulas: o erro foi para os dois lados (Grizzlies fez 136 com conta de 108; Nuggets 137 com conta de 111 — o "menos" do Nuggets que eu descartei teria perdido feio; Wizards 90 com conta de 110). A sequência de "conta alta demais" dos dias 08-11/12 era ruído, não viés. Bots: Chico ganhou (Grizzlies 136-103).
+- 13/12 — REVISÃO DO 1º MÊS (10/11 a 12/12, dinheiro de mentira):
+  - Chico 21/35, −13% (banca $872). Melhorou com a regra de preço: 4 de 5 desde 07/12. Mantido.
+  - Herman 5/34, −10% (banca $897). Fim da observação: segue, mas mais duro (valor 7+, sem combos grandes).
+  - Arnaldo 30/62, −20% (banca $799). Parado 14 dias sem perder; ganha o "menos" pela conta nova.
+  - Dicas reais: 4 de 8 (50%), 3 canceladas na conferência (todas teriam perdido). Treinos: 3 de 7.
+  - Você (acompanhando com $100): −$2.322 no mês.
+
 ## Estudo
 - 14/11 — Back-to-back. Em 20 mil jogos, o time no 2º jogo seguido arremessa pior, pega menos rebote ofensivo e joga mais devagar; efeito pequeno (0,5-2%) mas real (Economist Writing Every Day / Aicardi). O efeito maior é no visitante: cerca de 3 pontos por 100 posses a menos no ataque fora de casa com pouco descanso (Grantland, Ezekowitz). Mandante em back-to-back quase não perde. Uso: descontar ~3 pontos do visitante em back-to-back; mandante, ~0-1.
 - 14/11 — Bulls (teste ao vivo, fora da regra): fez 117. A tese do cansaço valeu por um quarto e meio; o mercado (110) acertou mais que eu (104). Virou regra (nada ao vivo; narrativa sozinha não é tese).
@@ -178,3 +189,4 @@ Acumulado (método novo): dicas indicadas 8, certas 4 (50%), 3 canceladas (as tr
 - 10/12 — NFL, QB reserva estreando: em 58 estreias de reserva como titular (2009-2018), os times cobriram 26-31-1 e o total deu 30 overs e 28 unders — sem vantagem clara; mas o placar fica mais longe da linha (19% dos jogos terminam 21+ pontos fora do handicap, contra 12,6% no geral) (TeamRankings). E nem todo reserva piora o ataque (SportsbookReview). O que muda: QB reserva = mais variância, não "menos pontos" automático; sem 3 jogos de prova com o reserva, não indico nada desse time (regra 2). Hoje: Patriots sem o Drake Maye.
 - 11/12 — NBA, amostra curta: os resultados da temporada só ficam tão confiáveis quanto as previsões de pré-temporada por volta do 20º jogo; antes disso, a forma recente engana (ESPN, Kevin Pelton). Os times já têm ~22-25 jogos, mas minha conta usa só os 7 últimos para o ataque — amostra pequena demais. O que muda: na revisão de 13/12, testar a conta com o ataque = metade últimos 7 + metade temporada, e ver se o erro para cima some nos jogos já conferidos.
 - 12/12 — College, Army x Navy e a tendência que o mercado engoliu: o jogo deu "menos" 16 anos seguidos (2006-2021) e os confrontos entre academias militares deram 43-9-1 no "menos" desde 2005 (Yahoo). As casas baixaram o total até 28-32 pontos e a tendência acabou: 2022 deu "mais", 2023 empate na linha, 2024 "mais" (SportsbookReview). O que muda: tendência famosa vira preço; quando todo mundo conhece, não sobra vantagem. Hoje o total está em 38.5. Sem tese.
+- 13/12 — Erro natural da conta de pontos (NBA): nos 16 times conferidos em 12/12, a diferença entre minha conta e o placar foi em média de 12 pontos, para cima ou para baixo, mesmo com a fórmula melhor. Fonte: minha própria conferência (ESPN placares). O que muda: folga de 8 pontos é menos de 1 desvio — por isso a chance real fica perto de 60-65%, nunca 75%+; a tabela de preço máximo segue chance − 8.
