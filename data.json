@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-13T16:15:21Z",
+ "updated": "2026-12-14T15:34:08Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -4843,14 +4843,24 @@
        "pick": "Lions",
        "opp": "Titans",
        "t": "2026-12-13T18:00:00Z",
-       "p": 0.85
+       "p": 0.85,
+       "sc": [
+        31,
+        24
+       ],
+       "r": "w"
       },
       {
        "lg": "nba",
        "pick": "Spurs",
        "opp": "Clippers",
        "t": "2026-12-14T00:00:00Z",
-       "p": 0.76
+       "p": 0.76,
+       "sc": [
+        111,
+        106
+       ],
+       "r": "w"
       }
      ]
     },
@@ -4866,7 +4876,12 @@
        "pick": "Buccaneers",
        "opp": "Ravens",
        "t": "2026-12-13T18:00:00Z",
-       "p": 0.55
+       "p": 0.55,
+       "sc": [
+        33,
+        32
+       ],
+       "r": "w"
       }
      ]
     },
@@ -4884,7 +4899,12 @@
        "t": "2026-12-13T20:00:00Z",
        "p": 0.62,
        "k": "tover",
-       "line": 101.5
+       "line": 101.5,
+       "sc": [
+        105,
+        115
+       ],
+       "r": "w"
       }
      ]
     },
@@ -4902,7 +4922,12 @@
        "t": "2026-12-13T21:25:00Z",
        "p": 0.63,
        "k": "tover",
-       "line": 15.5
+       "line": 15.5,
+       "sc": [
+        10,
+        38
+       ],
+       "r": "l"
       }
      ]
     },
@@ -4919,7 +4944,12 @@
        "opp": "Napoli",
        "t": "2026-12-13T19:45:00Z",
        "p": 0.65,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        1,
+        1
+       ],
+       "r": "w"
       }
      ]
     },
@@ -4936,7 +4966,114 @@
        "opp": "Man Utd",
        "t": "2026-12-13T19:00:00Z",
        "p": 0.59,
+       "k": "dc",
+       "sc": [
+        2,
+        1
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "say": {
+    "herman": {
+     "pt": "Hull em casa contra o Spurs: o mercado dá 24%, minha conta dá 32%. Azarão sozinho, como manda a regra nova.",
+     "en": "Hull at home vs Spurs: market says 24%, my model says 32%. One underdog, as the new rule says.",
+     "es": "Hull en casa ante el Spurs: el mercado da 24%, mi cuenta da 32%. Un solo tapado, como manda la regla nueva."
+    },
+    "empate": {
+     "pt": "Dois jogos parelhos: Hull ou empate e Espanyol ou empate. O mercado subestima o mandante nos dois.",
+     "en": "Two close games: Hull or draw and Espanyol or draw. The market underrates the home side in both.",
+     "es": "Dos partidos parejos: Hull o empate y Espanyol o empate. El mercado subestima al local en los dos."
+    },
+    "contador": {
+     "pt": "Raptors mais de 107.5: minha conta dá 113. Eles jogaram ontem, então é teste: vejo se o cansaço derruba a conta.",
+     "en": "Raptors over 107.5: my count says 113. They played yesterday, so it is a test of fatigue.",
+     "es": "Raptors más de 107.5: mi cuenta da 113. Jugaron ayer, así que pruebo si el cansancio baja la cuenta."
+    }
+   },
+   "skip": {
+    "chico": {
+     "pt": "Os favoritos de 70% hoje (Pistons, Celtics, Mavericks, Lakers) têm desfalque novo: Doncic fora, Duren fora, Brunson, George e Kyrie em dúvida. Passo.",
+     "en": "Today's 70% favorites all have new injuries (Doncic, Duren out; Brunson, George, Kyrie doubtful). I pass.",
+     "es": "Los favoritos de 70% tienen bajas nuevas (Doncic, Duren fuera; Brunson, George, Kyrie en duda). Paso."
+    },
+    "arnaldo": {
+     "pt": "Nenhum vencedor com 5 pontos de folga e nenhum jogo com a soma 6 abaixo do total. Fico parado.",
+     "en": "No winner with a 5-point edge and no game 6 below the total. I stay out.",
+     "es": "Ningún ganador con 5 puntos de ventaja ni partido 6 bajo el total. Me quedo fuera."
+    }
+   },
+   "bets": [
+    {
+     "id": 138,
+     "bot": "herman",
+     "stake": 9.07,
+     "payout": 37.79,
+     "p": 0.32,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Hull",
+       "opp": "Spurs",
+       "t": "2026-12-14T20:00:00Z",
+       "p": 0.32
+      }
+     ]
+    },
+    {
+     "id": 139,
+     "bot": "empate",
+     "stake": 20.64,
+     "payout": 42.12,
+     "p": 0.59,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Hull",
+       "opp": "Spurs",
+       "t": "2026-12-14T20:00:00Z",
+       "p": 0.59,
        "k": "dc"
+      }
+     ]
+    },
+    {
+     "id": 140,
+     "bot": "empate",
+     "stake": 20.64,
+     "payout": 31.75,
+     "p": 0.71,
+     "legs": [
+      {
+       "lg": "laliga",
+       "pick": "Espanyol",
+       "opp": "Celta Vigo",
+       "t": "2026-12-14T20:00:00Z",
+       "p": 0.71,
+       "k": "dc"
+      }
+     ]
+    },
+    {
+     "id": 141,
+     "bot": "contador",
+     "stake": 19.97,
+     "payout": 39.94,
+     "p": 0.62,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Raptors",
+       "opp": "Hornets",
+       "t": "2026-12-15T00:00:00Z",
+       "p": 0.62,
+       "k": "tover",
+       "line": 107.5
       }
      ]
     }
