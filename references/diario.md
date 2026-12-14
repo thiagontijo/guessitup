@@ -36,6 +36,7 @@ chance por no máximo 5 pontos. Se não, mudar o método ou parar.
 - 13/12 — REGRA (revisão do 1º mês, dicas reais): "mais pontos" de um time só vira dica real com folga de 10 pontos (era 8). No mês, "mais pontos" deu 1 de 4 nas dicas reais e 3 de 10 somando os treinos; "menos pontos" deu 3 de 4 nas dicas.
 - 13/12 — REGRA (revisão do 1º mês, chance prometida): a chance que eu escrevo na dica tem teto de 62% (prometi 67% em média e acertei 50%). Preço máximo = chance − 8, então nunca acima de 54.
 - 13/12 — Mantida: conferência 1 h antes em toda dica (3 de 3 cancelamentos teriam perdido).
+- 14/12 — REGRA (NFL horário nobre): em jogo de quinta, domingo ou segunda à noite, "mais pontos" de um time só vira dica com folga de 12; o "menos" ganha 1 ponto de bônus na conta ("menos" 57-28-1 nas segundas desde 2019, Action Network).
 ## Placar das dicas reais (método novo, desde 13/11)
 | Data | Dica | Preço | Minha chance | Valor | Resultado |
 |---|---|---|---|---|---|
