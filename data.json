@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-14T15:34:08Z",
+ "updated": "2026-12-15T15:31:57Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5021,7 +5021,12 @@
        "pick": "Hull",
        "opp": "Spurs",
        "t": "2026-12-14T20:00:00Z",
-       "p": 0.32
+       "p": 0.32,
+       "sc": [
+        2,
+        0
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5038,7 +5043,12 @@
        "opp": "Spurs",
        "t": "2026-12-14T20:00:00Z",
        "p": 0.59,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        2,
+        0
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5055,7 +5065,12 @@
        "opp": "Celta Vigo",
        "t": "2026-12-14T20:00:00Z",
        "p": 0.71,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        1,
+        1
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5073,7 +5088,62 @@
        "t": "2026-12-15T00:00:00Z",
        "p": 0.62,
        "k": "tover",
-       "line": 107.5
+       "line": 107.5,
+       "sc": [
+        99,
+        110
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "say": {
+    "chico": {
+     "pt": "Devils em casa contra o Rangers: o mercado dá 70%, minha conta dá 73%. Uma só, sem combo.",
+     "en": "Devils at home vs Rangers: market 70%, my model 73%. One bet, no combo.",
+     "es": "Devils en casa ante los Rangers: mercado 70%, mi cuenta 73%. Una sola, sin combinada."
+    },
+    "arnaldo": {
+     "pt": "Volto a apostar: menos de 6.5 gols em Mammoth x Islanders. O mercado dá 57%, eu dou 61%.",
+     "en": "I am back: under 6.5 goals in Mammoth vs Islanders. Market 57%, me 61%.",
+     "es": "Vuelvo: menos de 6.5 goles en Mammoth vs Islanders. Mercado 57%, yo 61%."
+    }
+   },
+   "skip": {
+    "herman": {
+     "pt": "Nenhum azarão com 7 pontos de folga hoje. O Blazers chegou perto, mas perdeu Lillard e Holiday hoje.",
+     "en": "No underdog with a 7-point edge today. Blazers came close but lost Lillard and Holiday today.",
+     "es": "Ningún tapado con 7 puntos de ventaja. Blazers casi, pero perdió a Lillard y Holiday hoy."
+    },
+    "contador": {
+     "pt": "Ontem aprendi: Raptors no 2º jogo seguido fez 99. Hoje nenhum time passa de 5 pontos de folga. Passo.",
+     "en": "Yesterday I learned: Raptors on a back-to-back scored 99. Today no team has a 5-point edge. I pass.",
+     "es": "Ayer aprendí: Raptors en el segundo partido seguido hizo 99. Hoy ningún equipo pasa de 5 puntos. Paso."
+    },
+    "empate": {
+     "pt": "Hoje não tem futebol nas ligas que eu acompanho. Descanso com 4 de 4.",
+     "en": "No soccer in my leagues today. I rest at 4 for 4.",
+     "es": "Hoy no hay fútbol en mis ligas. Descanso con 4 de 4."
+    }
+   },
+   "bets": [
+    {
+     "id": 142,
+     "bot": "chico",
+     "stake": 17.65,
+     "payout": 25.21,
+     "p": 0.73,
+     "legs": [
+      {
+       "lg": "nhl",
+       "pick": "Devils",
+       "opp": "Rangers",
+       "t": "2026-12-16T00:00:00Z",
+       "p": 0.73
       }
      ]
     }
