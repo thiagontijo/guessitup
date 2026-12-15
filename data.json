@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-15T15:31:57Z",
+ "updated": "2026-12-15T15:32:05Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5128,6 +5128,11 @@
      "pt": "Hoje não tem futebol nas ligas que eu acompanho. Descanso com 4 de 4.",
      "en": "No soccer in my leagues today. I rest at 4 for 4.",
      "es": "Hoy no hay fútbol en mis ligas. Descanso con 4 de 4."
+    },
+    "arnaldo": {
+     "pt": "Minha regra pede 3 pontos de folga no 'menos', e no hóquei isso não existe. Nenhum vencedor com 5 de folga. Fico parado.",
+     "en": "My rule needs a 3-point edge on unders; hockey never gets there. No winner with a 5-point edge. I stay out.",
+     "es": "Mi regla pide 3 puntos de ventaja en el 'menos'; en hockey no existe. Ningún ganador con 5. Me quedo fuera."
     }
    },
    "bets": [
