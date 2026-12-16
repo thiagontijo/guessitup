@@ -141,4 +141,4 @@ No idioma da resposta (inglês por padrão, regra "Idioma" do SKILL.md). As fala
 ## Regra de corte (todos os bots novos)
 - Depois de 30 apostas, abaixo de −15%: sai da arena.
 
-- 15/12 — Contador: não aposta "mais pontos" de time que jogou ontem (back-to-back).
+- 15/12 — (SUSPENSA no mesmo dia pelo laboratório) Contador: não aposta "mais pontos" de time que jogou ontem. Vale o desconto de 1,5 ponto na conta.

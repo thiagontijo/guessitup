@@ -1,0 +1,19 @@
+# Laboratório (fórmulas e apostas do público)
+
+Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na aba do app. Anotar aqui a data, o período e os números. Fórmula nova entra em FORMULAS; só substitui a atual se errar menos em 2 janelas diferentes.
+
+## 15/12 — NBA 20/11 a 14/12 (155 jogos, 310 times, linha de fechamento da ESPN)
+- Mercado: erro médio 9,0 pontos por time.
+- Fórmulas (erro médio / viés / acerto com folga 3, 5, 8):
+  - antiga (últimos 7): 9,55 / +1,2 / 64 de 128, 26 de 50, 8 de 17
+  - atual (metade 7 + metade temporada): 9,44 / +1,5 / 61 de 117, 22 de 44, 6 de 10
+  - só temporada: 9,40 / +1,8 / 65 de 129, 25 de 44, 5 de 7
+  - defesa recente (atual + defesa dos 7 últimos): 9,43 / +1,3 / 64 de 116, 26 de 46, 6 de 10
+  - aditiva (ataque + defesa − média da liga): 9,76 / +1,8 / 63 de 143, 20 de 57, 6 de 9
+  - aditiva com casa e cansaço: 9,79 / +1,7 / 54 de 126, 23 de 59, 2 de 8
+  - mistura com o mercado (metade cada): 9,33 / +1,1 / quase nunca passa de 3
+- 2º jogo seguido: 38 times, placar 1,4 acima do mercado; "menos" 16 de 38. O cansaço já está no preço (ou além).
+- Apostas do público: "mais" 75 de 155; favorito no handicap 65 de 155; favorito de 8,5+ 18 de 49; favorito vencedor 91 de 155.
+## 15/12 — NBA 28/10 a 19/11 (170 jogos, conferência fora da amostra)
+- Apostas do público: "mais" 84 de 170; favorito no handicap 88 de 170; favorito de 8,5+ 26 de 56; favorito de 4 a 8 33 de 66; favorito vencedor 121 de 170.
+- Somando as duas janelas: azarão de 8,5+ cobriu 61 de 105 (58%). Precisa de 52,4% para pagar a taxa. Teste em andamento.

@@ -37,3 +37,4 @@ E. AGENDAR O PRÓXIMO DIA (obrigatório, mesmo se algo falhar; até 13/01/2027 i
 
 ## Notas que valem por cima do texto acima
 - Desde 13/12 há 5 bots (Contador e Empate também); as regras atuais de cada bot estão em references/bots.md e no diário (Herman: só azarão sozinho com +7; Arnaldo: + "menos" do jogo com a conta 6 abaixo do total).
+- 15/12 — Pedido do Thiago: "continue tentando novas fórmulas, quero você aprendendo toda hora, avalie apostas públicas que ganharam". Passo L (LABORATÓRIO), todo dia depois do A: rodar scripts/lab.js com a janela dos últimos 25 dias, testar pelo menos 1 fórmula nova por dia, anotar em references/laboratorio.md e no item (2) da mensagem; acompanhar o teste do azarão de 8,5+ no handicap (sem dinheiro).
