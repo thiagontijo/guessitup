@@ -258,7 +258,7 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const LANGS=['pt','en','es'],LOC={pt:'pt-BR',en:'en-US',es:'es-419'};
 const IDS=['chico','arnaldo','herman','contador','empate'];
-const BOTS={chico:{n:'Chico',hex:'#3987e5',rx:13},arnaldo:{n:'Arnaldo',hex:'#199e70',rx:9},herman:{n:'Herman',hex:'#d95926',rx:5},contador:{n:'Contador',hex:'#c99a1e',rx:11},empate:{n:'Empate',hex:'#d6458f',rx:3}};
+const BOTS={chico:{n:'Chico',hex:'#3987e5',rx:13},arnaldo:{n:'Arnaldo',hex:'#199e70',rx:9},herman:{n:'Herman',hex:'#d95926',rx:5},contador:{n:'Contador',hex:'#c99a1e',rx:11},empate:{n:'Tiro Certo',hex:'#d6458f',rx:3}};
 const API='https://site.api.espn.com/apis/site/v2/sports/';
 const SP={nba:{p:'basketball/nba',per:4,len:12,sd:12,u:'q'},wnba:{p:'basketball/wnba',per:4,len:10,sd:11,u:'q'},
 ncaab:{p:'basketball/mens-college-basketball',per:2,len:20,sd:11,u:'h',col:50},ncaaw:{p:'basketball/womens-college-basketball',per:4,len:10,sd:12,u:'q',col:50},
