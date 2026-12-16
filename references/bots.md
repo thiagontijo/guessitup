@@ -132,7 +132,7 @@ No idioma da resposta (inglês por padrão, regra "Idioma" do SKILL.md). As fala
 - Até 4 por dia, 2% da banca. Chance: NBA DP 12, NFL DP 9,5, puxada para 50% (chance ≈ 50 + metade do excesso).
 - Objetivo: testar em volume o método das dicas reais. Se o Contador for bem, a dica real ganha confiança; se for mal, o método muda.
 
-## Empate (desde 13/12/2026)
+## Tiro Certo (antes "Empate"; id interno empate) (desde 13/12/2026)
 - Estilo: equilíbrio. Só futebol, sozinho: "dupla chance" (time ou empate) ou empate seco.
 - Aposta quando o modelo do app dá 3+ pontos acima do preço e o jogo é parelho (nenhum lado acima de ~60% no app).
 - Até 3 por dia, 2% da banca.
