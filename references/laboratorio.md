@@ -17,3 +17,13 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 ## 15/12 — NBA 28/10 a 19/11 (170 jogos, conferência fora da amostra)
 - Apostas do público: "mais" 84 de 170; favorito no handicap 88 de 170; favorito de 8,5+ 26 de 56; favorito de 4 a 8 33 de 66; favorito vencedor 121 de 170.
 - Somando as duas janelas: azarão de 8,5+ cobriu 61 de 105 (58%). Precisa de 52,4% para pagar a taxa. Teste em andamento.
+
+## 16/12 — NBA 21/11 a 15/12 (148 jogos, 296 times)
+- Mercado: erro 8,93.
+- atual: 9,33 / viés +1,4 / folga 5: 22 de 45
+- atual − 1,5 (regra de 15/12): **9,23** / viés −0,1 / folga 3: 55 de 107; folga 5: **22 de 36**; folga 8: 5 de 8 — a melhor
+- nova "ataque × defesa ÷ média da liga": 9,80 / +1,1 — pior; descartada
+- mistura com o mercado: 9,04, mas quase nunca dá folga
+- 2º jogo seguido: 38 times, +1,4 acima do mercado (igual a ontem)
+- Público: "mais" 73 de 148; favorito no handicap 64 de 148; favorito 8,5+ 18 de 47 (azarão 29 de 47); favorito vencedor 87 de 148
+- Teste azarão 8,5+ de hoje (sem dinheiro): Wizards +11.5 em Boston, Kings +13.5 em OKC, Bucks +14.5 em Houston — conferir amanhã.

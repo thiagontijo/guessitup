@@ -3,7 +3,7 @@
 // com a linha de fechamento da ESPN (summary.pickcenter), e mede as apostas "do público"
 // (favorito no handicap, favorito grande, "mais" do jogo, favorito vencedor).
 // Uso: definir FROM e TO (AAAA-MM-DD) na 1ª linha e colar o arquivo inteiro.
-const FROM='2026-11-20', TO='2026-12-14';
+const FROM='2026-11-21', TO='2026-12-15';
 const B='https://site.api.espn.com/apis/site/v2/sports/basketball/nba/';
 const av=x=>x.length?x.reduce((s,v)=>s+v,0)/x.length:NaN;
 const days=[];for(let d=new Date(FROM+'T12:00:00Z');d<=new Date(TO+'T12:00:00Z');d=new Date(d.getTime()+864e5))days.push(d.toISOString().slice(0,10).replace(/-/g,''));
@@ -26,6 +26,8 @@ const FORMULAS={
  season:(me,op)=>0.6*me.pf+0.4*op.pa,
  def7:(me,op)=>0.6*(0.5*me.r7+0.5*me.pf)+0.4*(0.5*op.r7a+0.5*op.pa),
  add:(me,op,mkt,home,lg)=>me.pf+op.pa-lg,
+ mult:(me,op,mkt,home,lg)=>(0.5*me.r7+0.5*me.pf)*op.pa/lg, // 16/12: ataque × (defesa do adversário ÷ média da liga)
+ mult_m15:(me,op,mkt,home,lg)=>(0.5*me.r7+0.5*me.pf)*op.pa/lg-1.5,
  mix:(me,op,mkt)=>0.5*mkt+0.5*(0.6*(0.5*me.r7+0.5*me.pf)+0.4*op.pa),
 };
 const rows=[];
