@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-16T03:18:30Z",
+ "updated": "2026-12-16T15:32:43Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5154,6 +5154,58 @@
         3
        ],
        "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "say": {
+    "contador": {
+     "pt": "Thunder menos de 119.5 contra o Kings: minha conta (já com o desconto de 1,5) dá 113.7. Hartenstein ficou fora do último jogo.",
+     "en": "Thunder under 119.5 vs Kings: my count (with the 1.5 discount) says 113.7. Hartenstein missed the last game.",
+     "es": "Thunder menos de 119.5 ante los Kings: mi cuenta (con el descuento de 1,5) da 113.7. Hartenstein no jugó el último partido."
+    }
+   },
+   "skip": {
+    "chico": {
+     "pt": "Os favoritos de 70% hoje têm dúvida nova: Celtics (White e Pritchard), Thunder (Hartenstein), Rockets (Sengun). Passo.",
+     "en": "Today's 70% favorites all have new doubts (White, Pritchard, Hartenstein, Sengun). I pass.",
+     "es": "Los favoritos de 70% tienen dudas nuevas (White, Pritchard, Hartenstein, Sengun). Paso."
+    },
+    "arnaldo": {
+     "pt": "Achei o meu 'menos': Jazz x Bulls, conta 8 pontos abaixo do total. Mas o Darryn Peterson se machucou ontem e a regra manda evitar jogo com lesão nova. Fico de fora.",
+     "en": "I found my under (Jazz-Bulls, 8 below the total), but Peterson got hurt yesterday and the rule says avoid new injuries. I stay out.",
+     "es": "Encontré mi 'menos' (Jazz-Bulls, 8 bajo el total), pero Peterson se lesionó ayer y la regla manda evitarlo. Me quedo fuera."
+    },
+    "herman": {
+     "pt": "O azarão mais perto foi o Islanders: +6 pontos de folga. Minha regra pede 7. Passo.",
+     "en": "Closest underdog was the Islanders at +6. My rule needs 7. I pass.",
+     "es": "El tapado más cercano fue Islanders con +6. Mi regla pide 7. Paso."
+    },
+    "empate": {
+     "pt": "Hoje só tem copa (Copa da Liga, Copa do Rei, Copa da Itália), e elas não estão no app. Sigo com 4 de 4.",
+     "en": "Only cup games today and they are not in the app. Still 4 for 4.",
+     "es": "Hoy solo hay copas y no están en la app. Sigo 4 de 4."
+    }
+   },
+   "bets": [
+    {
+     "id": 143,
+     "bot": "contador",
+     "stake": 19.57,
+     "payout": 39.14,
+     "p": 0.62,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Thunder",
+       "opp": "Kings",
+       "t": "2026-12-17T01:00:00Z",
+       "p": 0.62,
+       "k": "tunder",
+       "line": 119.5
       }
      ]
     }
