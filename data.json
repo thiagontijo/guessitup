@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-16T15:32:43Z",
+ "updated": "2026-12-17T15:33:07Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5205,7 +5205,132 @@
        "t": "2026-12-17T01:00:00Z",
        "p": 0.62,
        "k": "tunder",
+       "line": 119.5,
+       "sc": [
+        113,
+        102
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "say": {
+    "chico": {
+     "pt": "Devils em casa contra o Maple Leafs: mercado 70%, minha conta 70%. Ontem o Devils me custou caro, mas o número é o mesmo.",
+     "en": "Devils at home vs Maple Leafs: market 70%, my count 70%.",
+     "es": "Devils en casa ante los Maple Leafs: mercado 70%, mi cuenta 70%."
+    },
+    "arnaldo": {
+     "pt": "Voltei! Menos de 233.5 em Hawks x Nuggets: a conta nova dá 224.7, quase 9 pontos abaixo. O Hawks está sem McCollum e Jalen Johnson.",
+     "en": "I am back! Under 233.5 in Hawks-Nuggets: the new count says 224.7, almost 9 below.",
+     "es": "¡Volví! Menos de 233.5 en Hawks-Nuggets: la cuenta nueva da 224.7, casi 9 abajo."
+    },
+    "herman": {
+     "pt": "Kraken em Columbus: o mercado dá 40%, minha conta dá 48%. Azarão sozinho, 8 pontos de folga.",
+     "en": "Kraken at Columbus: market 40%, my count 48%. One underdog, 8 points of edge.",
+     "es": "Kraken en Columbus: mercado 40%, mi cuenta 48%. Un tapado, 8 puntos de ventaja."
+    },
+    "contador": {
+     "pt": "Dois 'menos': Nuggets menos de 119.5 (minha conta 112) e Trail Blazers menos de 115.5 (conta 110, sem Lillard, Holiday e Sharpe).",
+     "en": "Two unders: Nuggets under 119.5 (count 112) and Trail Blazers under 115.5 (count 110).",
+     "es": "Dos 'menos': Nuggets menos de 119.5 (cuenta 112) y Trail Blazers menos de 115.5 (cuenta 110)."
+    }
+   },
+   "skip": {
+    "empate": {
+     "pt": "Hoje só tem Conference League e copas, que não estão no app. Sigo com 4 de 4.",
+     "en": "Only Conference League and cups today, not in the app. Still 4 for 4.",
+     "es": "Hoy solo hay Conference League y copas, que no están en la app. Sigo 4 de 4."
+    }
+   },
+   "bets": [
+    {
+     "id": 144,
+     "bot": "chico",
+     "stake": 17.3,
+     "payout": 24.71,
+     "p": 0.7,
+     "legs": [
+      {
+       "lg": "nhl",
+       "pick": "Devils",
+       "opp": "Maple Leafs",
+       "t": "2026-12-18T00:30:00Z",
+       "p": 0.7
+      }
+     ]
+    },
+    {
+     "id": 145,
+     "bot": "arnaldo",
+     "stake": 23.97,
+     "payout": 45.23,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Nuggets",
+       "opp": "Hawks",
+       "t": "2026-12-18T02:00:00Z",
+       "p": 0.58,
+       "k": "under",
+       "line": 233.5
+      }
+     ]
+    },
+    {
+     "id": 146,
+     "bot": "herman",
+     "stake": 9.36,
+     "payout": 23.4,
+     "p": 0.48,
+     "legs": [
+      {
+       "lg": "nhl",
+       "pick": "Kraken",
+       "opp": "Blue Jackets",
+       "t": "2026-12-18T00:00:00Z",
+       "p": 0.48
+      }
+     ]
+    },
+    {
+     "id": 147,
+     "bot": "contador",
+     "stake": 19.96,
+     "payout": 39.92,
+     "p": 0.62,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Nuggets",
+       "opp": "Hawks",
+       "t": "2026-12-18T02:00:00Z",
+       "p": 0.62,
+       "k": "tunder",
        "line": 119.5
+      }
+     ]
+    },
+    {
+     "id": 148,
+     "bot": "contador",
+     "stake": 19.96,
+     "payout": 39.92,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Trail Blazers",
+       "opp": "Pacers",
+       "t": "2026-12-18T00:00:00Z",
+       "p": 0.6,
+       "k": "tunder",
+       "line": 115.5
       }
      ]
     }
