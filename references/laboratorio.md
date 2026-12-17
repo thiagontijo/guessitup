@@ -27,3 +27,8 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 - 2º jogo seguido: 38 times, +1,4 acima do mercado (igual a ontem)
 - Público: "mais" 73 de 148; favorito no handicap 64 de 148; favorito 8,5+ 18 de 47 (azarão 29 de 47); favorito vencedor 87 de 148
 - Teste azarão 8,5+ de hoje (sem dinheiro): Wizards +11.5 em Boston, Kings +13.5 em OKC, Bucks +14.5 em Houston — conferir amanhã.
+
+## 17/12 — NBA 22/11 a 16/12 (155 jogos, 310 times)
+- Mercado: 8,72. Atual: 9,06 (viés +1,0). Atual −1,5: **9,03** (viés −0,5; folga 5: 23 de 38). Casa/fora −1,5 (nova): 9,14 — não melhora. Meio a meio (atual e casa/fora): 9,03, empata; fica a atual por ser mais simples. Mistura com mercado: 8,80, quase sem folga.
+- Favorito de 8,5+ no handicap: 17 de 47 (azarão 30 de 47, 64%).
+- Teste azarão 8,5+ de 16/12: Wizards +11.5 (perdeu por 5), Kings +13.5 (por 11), Bucks +14.5 (por 11): 3 de 3. Hoje não há linha de 8,5+ na NBA.
