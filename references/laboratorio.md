@@ -32,3 +32,7 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 - Mercado: 8,72. Atual: 9,06 (viés +1,0). Atual −1,5: **9,03** (viés −0,5; folga 5: 23 de 38). Casa/fora −1,5 (nova): 9,14 — não melhora. Meio a meio (atual e casa/fora): 9,03, empata; fica a atual por ser mais simples. Mistura com mercado: 8,80, quase sem folga.
 - Favorito de 8,5+ no handicap: 17 de 47 (azarão 30 de 47, 64%).
 - Teste azarão 8,5+ de 16/12: Wizards +11.5 (perdeu por 5), Kings +13.5 (por 11), Bucks +14.5 (por 11): 3 de 3. Hoje não há linha de 8,5+ na NBA.
+
+## 18/12 — NBA 23/11 a 17/12 (151 jogos)
+- Mercado 8,55. Atual −1,5: 8,81 (folga 5: 25 de 39; folga 8: 6 de 9). Últimos 10 −1,5: 8,78 (folga 5: 28 de 41). Últimos 5 −1,5: 8,78 (26 de 48). Peso 55/45 −1,5: 8,77 (24 de 39). Empate técnico; sem troca. Ficar de olho nos "últimos 10" (melhor acerto com folga 5) por mais uma janela.
+- Favorito 8,5+: 17 de 45 (azarão 28 de 45). Hoje: Celtics −12.5 (Jazz), Heat −11.5 (Clippers), Spurs −12.5 (Bulls), Pelicans −8.5 (Kings) — conferir amanhã.
