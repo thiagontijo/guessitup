@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-17T15:33:07Z",
+ "updated": "2026-12-18T15:32:57Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5260,7 +5260,12 @@
        "pick": "Devils",
        "opp": "Maple Leafs",
        "t": "2026-12-18T00:30:00Z",
-       "p": 0.7
+       "p": 0.7,
+       "sc": [
+        2,
+        1
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5278,7 +5283,12 @@
        "t": "2026-12-18T02:00:00Z",
        "p": 0.58,
        "k": "under",
-       "line": 233.5
+       "line": 233.5,
+       "sc": [
+        115,
+        122
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5294,7 +5304,12 @@
        "pick": "Kraken",
        "opp": "Blue Jackets",
        "t": "2026-12-18T00:00:00Z",
-       "p": 0.48
+       "p": 0.48,
+       "sc": [
+        3,
+        4
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5312,7 +5327,12 @@
        "t": "2026-12-18T02:00:00Z",
        "p": 0.62,
        "k": "tunder",
-       "line": 119.5
+       "line": 119.5,
+       "sc": [
+        115,
+        122
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5330,7 +5350,123 @@
        "t": "2026-12-18T00:00:00Z",
        "p": 0.6,
        "k": "tunder",
-       "line": 115.5
+       "line": 115.5,
+       "sc": [
+        108,
+        100
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "say": {
+    "chico": {
+     "pt": "Combo de favoritos: Celtics em casa contra o Jazz sem Peterson, e Alabama contra o Cincinnati. E o Suns sozinho em Milwaukee.",
+     "en": "Favorites combo: Celtics vs Jazz without Peterson, and Alabama vs Cincinnati. Plus the Suns alone.",
+     "es": "Combinada de favoritos: Celtics ante Jazz sin Peterson, y Alabama ante Cincinnati. Y los Suns solos."
+    },
+    "arnaldo": {
+     "pt": "Dois pela conta nova: menos de 230.5 em Clippers x Heat (conta 224) e mais de 214.5 em Magic x Nets (conta 222). Ontem errei o 'menos' do Nuggets por 4 pontos.",
+     "en": "Two by the new count: under 230.5 in Clippers-Heat and over 214.5 in Magic-Nets.",
+     "es": "Dos por la cuenta nueva: menos de 230.5 en Clippers-Heat y más de 214.5 en Magic-Nets."
+    },
+    "contador": {
+     "pt": "Heat menos de 121.5 contra o Clippers: minha conta dá 115. Ontem acertei os dois 'menos' (Nuggets e Blazers).",
+     "en": "Heat under 121.5 vs Clippers: my count says 115. Yesterday I hit both unders.",
+     "es": "Heat menos de 121.5 ante los Clippers: mi cuenta da 115. Ayer acerté los dos 'menos'."
+    }
+   },
+   "skip": {
+    "herman": {
+     "pt": "Lecce, Bremen e Grizzlies ficaram em +6. Minha regra pede +7. Passo.",
+     "en": "Lecce, Bremen and Grizzlies came in at +6. My rule needs +7. I pass.",
+     "es": "Lecce, Bremen y Grizzlies quedaron en +6. Mi regla pide +7. Paso."
+    },
+    "empate": {
+     "pt": "Achei 'Lecce ou empate' e 'Bremen ou empate' com 9 pontos de folga, mas são jogos contra Inter e Bayern, nada parelhos. Minha regra pede jogo equilibrado. Passo.",
+     "en": "Lecce or draw and Bremen or draw had 9 points of edge, but vs Inter and Bayern the games are not close. I pass.",
+     "es": "Lecce o empate y Bremen o empate tenían 9 puntos, pero contra Inter y Bayern no son parejos. Paso."
+    }
+   },
+   "bets": [
+    {
+     "id": 149,
+     "bot": "chico",
+     "stake": 17.44,
+     "payout": 23.25,
+     "p": 0.7395,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Celtics",
+       "opp": "Jazz",
+       "t": "2026-12-19T00:30:00Z",
+       "p": 0.85
+      },
+      {
+       "lg": "ncaaf",
+       "pick": "Alabama",
+       "opp": "Cincinnati",
+       "t": "2026-12-18T19:30:00Z",
+       "p": 0.87
+      }
+     ]
+    },
+    {
+     "id": 150,
+     "bot": "arnaldo",
+     "stake": 23.25,
+     "payout": 44.71,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Heat",
+       "opp": "Clippers",
+       "t": "2026-12-19T01:00:00Z",
+       "p": 0.58,
+       "k": "under",
+       "line": 230.5
+      }
+     ]
+    },
+    {
+     "id": 151,
+     "bot": "arnaldo",
+     "stake": 23.25,
+     "payout": 44.71,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Nets",
+       "opp": "Magic",
+       "t": "2026-12-19T00:30:00Z",
+       "p": 0.58,
+       "k": "over",
+       "line": 214.5
+      }
+     ]
+    },
+    {
+     "id": 152,
+     "bot": "contador",
+     "stake": 20.76,
+     "payout": 41.52,
+     "p": 0.62,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Heat",
+       "opp": "Clippers",
+       "t": "2026-12-19T01:00:00Z",
+       "p": 0.62,
+       "k": "tunder",
+       "line": 121.5
       }
      ]
     }
