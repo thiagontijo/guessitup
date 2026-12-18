@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-18T15:32:57Z",
+ "updated": "2026-12-18T15:33:03Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5365,9 +5365,9 @@
    "date": "2026-12-18",
    "say": {
     "chico": {
-     "pt": "Combo de favoritos: Celtics em casa contra o Jazz sem Peterson, e Alabama contra o Cincinnati. E o Suns sozinho em Milwaukee.",
-     "en": "Favorites combo: Celtics vs Jazz without Peterson, and Alabama vs Cincinnati. Plus the Suns alone.",
-     "es": "Combinada de favoritos: Celtics ante Jazz sin Peterson, y Alabama ante Cincinnati. Y los Suns solos."
+     "pt": "Combo de favoritos: Celtics em casa contra o Jazz sem Peterson, e Alabama contra o Cincinnati.",
+     "en": "Favorites combo: Celtics vs Jazz without Peterson, and Alabama vs Cincinnati.",
+     "es": "Combinada de favoritos: Celtics ante Jazz sin Peterson, y Alabama ante Cincinnati."
     },
     "arnaldo": {
      "pt": "Dois pela conta nova: menos de 230.5 em Clippers x Heat (conta 224) e mais de 214.5 em Magic x Nets (conta 222). Ontem errei o 'menos' do Nuggets por 4 pontos.",
