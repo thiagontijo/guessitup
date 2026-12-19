@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-18T15:33:03Z",
+ "updated": "2026-12-19T15:33:11Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5405,14 +5405,24 @@
        "pick": "Celtics",
        "opp": "Jazz",
        "t": "2026-12-19T00:30:00Z",
-       "p": 0.85
+       "p": 0.85,
+       "sc": [
+        144,
+        129
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaaf",
        "pick": "Alabama",
        "opp": "Cincinnati",
        "t": "2026-12-18T19:30:00Z",
-       "p": 0.87
+       "p": 0.87,
+       "sc": [
+        37,
+        27
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5430,7 +5440,12 @@
        "t": "2026-12-19T01:00:00Z",
        "p": 0.58,
        "k": "under",
-       "line": 230.5
+       "line": 230.5,
+       "sc": [
+        117,
+        106
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5448,7 +5463,12 @@
        "t": "2026-12-19T00:30:00Z",
        "p": 0.58,
        "k": "over",
-       "line": 214.5
+       "line": 214.5,
+       "sc": [
+        97,
+        101
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5466,7 +5486,171 @@
        "t": "2026-12-19T01:00:00Z",
        "p": 0.62,
        "k": "tunder",
-       "line": 121.5
+       "line": 121.5,
+       "sc": [
+        117,
+        106
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "say": {
+    "chico": {
+     "pt": "Combo do playoff universitário: Miami em casa contra o Texas Tech (favorito de 7,5, o perfil que vem ganhando) e South Dakota State em casa.",
+     "en": "College playoff combo: Miami at home vs Texas Tech and South Dakota State at home.",
+     "es": "Combinada del playoff universitario: Miami en casa ante Texas Tech y South Dakota State en casa."
+    },
+    "herman": {
+     "pt": "Lakers em Denver: o mercado dá 37%, minha conta dá 45%. O Lakers fez 131 no último jogo.",
+     "en": "Lakers at Denver: market 37%, my count 45%.",
+     "es": "Lakers en Denver: mercado 37%, mi cuenta 45%."
+    },
+    "arnaldo": {
+     "pt": "Menos de 56.5 em Bears x Bills: minha conta dá 51, faz frio em Buffalo (31°F) e tem 43% de chance de neve ou chuva. Sábado à noite, horário nobre.",
+     "en": "Under 56.5 in Bears-Bills: my count 51, cold in Buffalo with 43% chance of snow.",
+     "es": "Menos de 56.5 en Bears-Bills: mi cuenta 51, frío en Buffalo y 43% de nieve."
+    },
+    "contador": {
+     "pt": "Nuggets menos de 119.5 contra o Lakers: minha conta dá 112.5. Já acertei 3 'menos' seguidos.",
+     "en": "Nuggets under 119.5 vs Lakers: my count 112.5.",
+     "es": "Nuggets menos de 119.5 ante Lakers: mi cuenta 112.5."
+    },
+    "empate": {
+     "pt": "Três jogos parelhos: Spurs ou empate em Liverpool, Dortmund ou empate em Leipzig e Milan ou empate contra o Como.",
+     "en": "Three close games: Spurs or draw, Dortmund or draw, Milan or draw.",
+     "es": "Tres partidos parejos: Spurs o empate, Dortmund o empate, Milan o empate."
+    }
+   },
+   "skip": {},
+   "bets": [
+    {
+     "id": 153,
+     "bot": "chico",
+     "stake": 17.56,
+     "payout": 28.32,
+     "p": 0.5913,
+     "legs": [
+      {
+       "lg": "ncaaf",
+       "pick": "Miami",
+       "opp": "Texas Tech",
+       "t": "2026-12-20T00:30:00Z",
+       "p": 0.73
+      },
+      {
+       "lg": "ncaaf",
+       "pick": "S Dakota St",
+       "opp": "South Dakota",
+       "t": "2026-12-19T21:00:00Z",
+       "p": 0.81
+      }
+     ]
+    },
+    {
+     "id": 154,
+     "bot": "herman",
+     "stake": 9.27,
+     "payout": 25.05,
+     "p": 0.45,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Lakers",
+       "opp": "Nuggets",
+       "t": "2026-12-20T02:00:00Z",
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "id": 155,
+     "bot": "arnaldo",
+     "stake": 23.2,
+     "payout": 45.49,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Bills",
+       "opp": "Bears",
+       "t": "2026-12-20T01:20:00Z",
+       "p": 0.58,
+       "k": "under",
+       "line": 56.5
+      }
+     ]
+    },
+    {
+     "id": 156,
+     "bot": "contador",
+     "stake": 21.17,
+     "payout": 42.34,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Nuggets",
+       "opp": "Lakers",
+       "t": "2026-12-20T02:00:00Z",
+       "p": 0.6,
+       "k": "tunder",
+       "line": 119.5
+      }
+     ]
+    },
+    {
+     "id": 157,
+     "bot": "empate",
+     "stake": 21.29,
+     "payout": 42.58,
+     "p": 0.56,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Spurs",
+       "opp": "Liverpool",
+       "t": "2026-12-19T17:30:00Z",
+       "p": 0.56,
+       "k": "dc"
+      }
+     ]
+    },
+    {
+     "id": 158,
+     "bot": "empate",
+     "stake": 21.29,
+     "payout": 43.45,
+     "p": 0.54,
+     "legs": [
+      {
+       "lg": "bundesliga",
+       "pick": "Dortmund",
+       "opp": "RB Leipzig",
+       "t": "2026-12-19T17:30:00Z",
+       "p": 0.54,
+       "k": "dc"
+      }
+     ]
+    },
+    {
+     "id": 159,
+     "bot": "empate",
+     "stake": 21.29,
+     "payout": 33.27,
+     "p": 0.68,
+     "legs": [
+      {
+       "lg": "seriea",
+       "pick": "Milan",
+       "opp": "Como",
+       "t": "2026-12-19T17:00:00Z",
+       "p": 0.68,
+       "k": "dc"
       }
      ]
     }
