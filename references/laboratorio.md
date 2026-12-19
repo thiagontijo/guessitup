@@ -36,3 +36,9 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 ## 18/12 — NBA 23/11 a 17/12 (151 jogos)
 - Mercado 8,55. Atual −1,5: 8,81 (folga 5: 25 de 39; folga 8: 6 de 9). Últimos 10 −1,5: 8,78 (folga 5: 28 de 41). Últimos 5 −1,5: 8,78 (26 de 48). Peso 55/45 −1,5: 8,77 (24 de 39). Empate técnico; sem troca. Ficar de olho nos "últimos 10" (melhor acerto com folga 5) por mais uma janela.
 - Favorito 8,5+: 17 de 45 (azarão 28 de 45). Hoje: Celtics −12.5 (Jazz), Heat −11.5 (Clippers), Spurs −12.5 (Bulls), Pelicans −8.5 (Kings) — conferir amanhã.
+
+## 19/12 — NBA 24/11 a 18/12 (153 jogos) + janela separada 8/11 a 23/11 (119 jogos)
+- Dezembro: mercado 8,60; atual −1,5: 8,80 (folga 5: 27 de 41); últimos 10 −1,5: 8,76 (29 de 42); últimos 10 com defesa dos 10 −1,5 (nova): 8,79 (34 de 52).
+- Novembro (sem sobreposição): mercado 9,18; atual −1,5: 9,83, viés −1,8, folga 5: **13 de 31**; últimos 10: 9,78 (13 de 31); defesa dos 10: 9,81 (14 de 31).
+- Conclusão: a "vantagem" com folga 5 não se repete fora de dezembro. O desconto de 1,5 só serviu porque dezembro teve menos pontos que novembro. Nenhuma fórmula bate o mercado de forma estável. Próximo teste: corrigir pela média da liga dos últimos 14 dias em vez de um desconto fixo.
+- Azarão 8,5+ em 18/12: 3 de 4. Hoje: só Bulls +6.5 (não entra). Janela de dezembro: favorito 8,5+ cobriu 16 de 44.
