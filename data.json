@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-19T15:33:11Z",
+ "updated": "2026-12-20T15:32:41Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5540,14 +5540,24 @@
        "pick": "Miami",
        "opp": "Texas Tech",
        "t": "2026-12-20T00:30:00Z",
-       "p": 0.73
+       "p": 0.73,
+       "sc": [
+        35,
+        33
+       ],
+       "r": "w"
       },
       {
        "lg": "ncaaf",
        "pick": "S Dakota St",
        "opp": "South Dakota",
        "t": "2026-12-19T21:00:00Z",
-       "p": 0.81
+       "p": 0.81,
+       "sc": [
+        38,
+        14
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5563,7 +5573,12 @@
        "pick": "Lakers",
        "opp": "Nuggets",
        "t": "2026-12-20T02:00:00Z",
-       "p": 0.45
+       "p": 0.45,
+       "sc": [
+        114,
+        106
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5581,7 +5596,12 @@
        "t": "2026-12-20T01:20:00Z",
        "p": 0.58,
        "k": "under",
-       "line": 56.5
+       "line": 56.5,
+       "sc": [
+        34,
+        28
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5599,7 +5619,12 @@
        "t": "2026-12-20T02:00:00Z",
        "p": 0.6,
        "k": "tunder",
-       "line": 119.5
+       "line": 119.5,
+       "sc": [
+        106,
+        114
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5616,7 +5641,12 @@
        "opp": "Liverpool",
        "t": "2026-12-19T17:30:00Z",
        "p": 0.56,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        1,
+        2
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5633,7 +5663,12 @@
        "opp": "RB Leipzig",
        "t": "2026-12-19T17:30:00Z",
        "p": 0.54,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        0,
+        2
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5650,6 +5685,193 @@
        "opp": "Como",
        "t": "2026-12-19T17:00:00Z",
        "p": 0.68,
+       "k": "dc",
+       "sc": [
+        1,
+        1
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "say": {
+    "chico": {
+     "pt": "Dois combos de favoritos: Commanders + Broncos na NFL, e Celtics + Heat na NBA.",
+     "en": "Two favorites combos: Commanders + Broncos, and Celtics + Heat.",
+     "es": "Dos combinadas de favoritos: Commanders + Broncos, y Celtics + Heat."
+    },
+    "herman": {
+     "pt": "Dois azarões com 7+ de folga: Lions em Minnesota no domingo à noite (38% contra 45%) e Kraken no Colorado (28% contra 36%). Ontem acertei o Lakers.",
+     "en": "Two underdogs with 7+ edge: Lions at Minnesota and Kraken at Colorado.",
+     "es": "Dos tapados con 7+ de ventaja: Lions en Minnesota y Kraken en Colorado."
+    },
+    "arnaldo": {
+     "pt": "NFL: menos de 56.5 em Bengals x Panthers (conta 52.5) e mais de 40.5 em Jaguars x Texans (conta 46.7). Pulei o 'menos' de Jazz x Cavaliers: o Jazz sem Peterson levou 131 e 144.",
+     "en": "NFL: under 56.5 Bengals-Panthers and over 40.5 Jaguars-Texans. I skipped Jazz-Cavs: without Peterson the Jazz allowed 131 and 144.",
+     "es": "NFL: menos de 56.5 Bengals-Panthers y más de 40.5 Jaguars-Texans. Salté Jazz-Cavs."
+    },
+    "contador": {
+     "pt": "Jaguars mais de 18.5 em Houston: minha conta dá 25. Pulei Cavaliers e Heat 'menos' porque os adversários perderam titulares.",
+     "en": "Jaguars over 18.5 at Houston: my count says 25.",
+     "es": "Jaguars más de 18.5 en Houston: mi cuenta da 25."
+    },
+    "empate": {
+     "pt": "Atalanta ou empate contra o Napoli: mercado 65%, minha conta 69%. Ontem: Milan empatou (ganhei), Spurs e Dortmund perderam.",
+     "en": "Atalanta or draw vs Napoli: market 65%, my count 69%.",
+     "es": "Atalanta o empate ante Napoli: mercado 65%, mi cuenta 69%."
+    }
+   },
+   "skip": {},
+   "bets": [
+    {
+     "id": 160,
+     "bot": "chico",
+     "stake": 17.78,
+     "payout": 32.33,
+     "p": 0.555,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Commanders",
+       "opp": "Falcons",
+       "t": "2026-12-20T18:00:00Z",
+       "p": 0.75
+      },
+      {
+       "lg": "nfl",
+       "pick": "Broncos",
+       "opp": "Raiders",
+       "t": "2026-12-20T21:25:00Z",
+       "p": 0.74
+      }
+     ]
+    },
+    {
+     "id": 161,
+     "bot": "chico",
+     "stake": 17.78,
+     "payout": 27.35,
+     "p": 0.629,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Celtics",
+       "opp": "Pistons",
+       "t": "2026-12-21T01:00:00Z",
+       "p": 0.74
+      },
+      {
+       "lg": "nba",
+       "pick": "Heat",
+       "opp": "Kings",
+       "t": "2026-12-20T23:00:00Z",
+       "p": 0.85
+      }
+     ]
+    },
+    {
+     "id": 162,
+     "bot": "herman",
+     "stake": 9.43,
+     "payout": 24.82,
+     "p": 0.45,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Lions",
+       "opp": "Vikings",
+       "t": "2026-12-21T01:20:00Z",
+       "p": 0.45
+      }
+     ]
+    },
+    {
+     "id": 163,
+     "bot": "herman",
+     "stake": 9.43,
+     "payout": 33.68,
+     "p": 0.36,
+     "legs": [
+      {
+       "lg": "nhl",
+       "pick": "Kraken",
+       "opp": "Avalanche",
+       "t": "2026-12-21T01:00:00Z",
+       "p": 0.36
+      }
+     ]
+    },
+    {
+     "id": 164,
+     "bot": "arnaldo",
+     "stake": 22.5,
+     "payout": 44.12,
+     "p": 0.57,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Panthers",
+       "opp": "Bengals",
+       "t": "2026-12-20T18:00:00Z",
+       "p": 0.57,
+       "k": "under",
+       "line": 56.5
+      }
+     ]
+    },
+    {
+     "id": 165,
+     "bot": "arnaldo",
+     "stake": 22.5,
+     "payout": 45.0,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Texans",
+       "opp": "Jaguars",
+       "t": "2026-12-20T18:00:00Z",
+       "p": 0.58,
+       "k": "over",
+       "line": 40.5
+      }
+     ]
+    },
+    {
+     "id": 166,
+     "bot": "contador",
+     "stake": 21.6,
+     "payout": 43.2,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nfl",
+       "pick": "Jaguars",
+       "opp": "Texans",
+       "t": "2026-12-20T18:00:00Z",
+       "p": 0.6,
+       "k": "tover",
+       "line": 18.5
+      }
+     ]
+    },
+    {
+     "id": 167,
+     "bot": "empate",
+     "stake": 20.68,
+     "payout": 31.82,
+     "p": 0.69,
+     "legs": [
+      {
+       "lg": "seriea",
+       "pick": "Atalanta",
+       "opp": "Napoli",
+       "t": "2026-12-20T19:45:00Z",
+       "p": 0.69,
        "k": "dc"
       }
      ]
