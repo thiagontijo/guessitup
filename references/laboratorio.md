@@ -42,3 +42,6 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 - Novembro (sem sobreposição): mercado 9,18; atual −1,5: 9,83, viés −1,8, folga 5: **13 de 31**; últimos 10: 9,78 (13 de 31); defesa dos 10: 9,81 (14 de 31).
 - Conclusão: a "vantagem" com folga 5 não se repete fora de dezembro. O desconto de 1,5 só serviu porque dezembro teve menos pontos que novembro. Nenhuma fórmula bate o mercado de forma estável. Próximo teste: corrigir pela média da liga dos últimos 14 dias em vez de um desconto fixo.
 - Azarão 8,5+ em 18/12: 3 de 4. Hoje: só Bulls +6.5 (não entra). Janela de dezembro: favorito 8,5+ cobriu 16 de 44.
+
+## 21/12 — Teste do azarão 8,5+ (sem dinheiro)
+- 16/12: 3 de 3; 18/12: 3 de 4; 20/12: 2 de 3 (Kings +13.5 sim, Pistons +8.5 sim, Pelicans +10.5 não). Total desde 16/12: 8 de 10. Hoje: Kings +12.5 (Magic), Bucks +15.5 (Spurs), Pacers +9.5 (Lakers), Clippers +9.5 (Nuggets), Suns +8.5 (Wolves), Patriots +10.5 (Chiefs, NFL).
