@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-20T15:32:41Z",
+ "updated": "2026-12-21T15:32:22Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5739,14 +5739,24 @@
        "pick": "Commanders",
        "opp": "Falcons",
        "t": "2026-12-20T18:00:00Z",
-       "p": 0.75
+       "p": 0.75,
+       "sc": [
+        21,
+        22
+       ],
+       "r": "l"
       },
       {
        "lg": "nfl",
        "pick": "Broncos",
        "opp": "Raiders",
        "t": "2026-12-20T21:25:00Z",
-       "p": 0.74
+       "p": 0.74,
+       "sc": [
+        31,
+        30
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5762,14 +5772,24 @@
        "pick": "Celtics",
        "opp": "Pistons",
        "t": "2026-12-21T01:00:00Z",
-       "p": 0.74
+       "p": 0.74,
+       "sc": [
+        118,
+        115
+       ],
+       "r": "w"
       },
       {
        "lg": "nba",
        "pick": "Heat",
        "opp": "Kings",
        "t": "2026-12-20T23:00:00Z",
-       "p": 0.85
+       "p": 0.85,
+       "sc": [
+        119,
+        107
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5785,7 +5805,12 @@
        "pick": "Lions",
        "opp": "Vikings",
        "t": "2026-12-21T01:20:00Z",
-       "p": 0.45
+       "p": 0.45,
+       "sc": [
+        27,
+        24
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5801,7 +5826,12 @@
        "pick": "Kraken",
        "opp": "Avalanche",
        "t": "2026-12-21T01:00:00Z",
-       "p": 0.36
+       "p": 0.36,
+       "sc": [
+        4,
+        5
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5819,7 +5849,12 @@
        "t": "2026-12-20T18:00:00Z",
        "p": 0.57,
        "k": "under",
-       "line": 56.5
+       "line": 56.5,
+       "sc": [
+        45,
+        20
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5837,7 +5872,12 @@
        "t": "2026-12-20T18:00:00Z",
        "p": 0.58,
        "k": "over",
-       "line": 40.5
+       "line": 40.5,
+       "sc": [
+        10,
+        16
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5855,7 +5895,12 @@
        "t": "2026-12-20T18:00:00Z",
        "p": 0.6,
        "k": "tover",
-       "line": 18.5
+       "line": 18.5,
+       "sc": [
+        16,
+        10
+       ],
+       "r": "l"
       }
      ]
     },
@@ -5872,6 +5917,154 @@
        "opp": "Napoli",
        "t": "2026-12-20T19:45:00Z",
        "p": 0.69,
+       "k": "dc",
+       "sc": [
+        2,
+        2
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "say": {
+    "chico": {
+     "pt": "Combo Heat + Spurs em casa. Ontem errei por 1 ponto (Falcons 22-21 Commanders) e acertei Celtics + Heat.",
+     "en": "Heat + Spurs combo at home.",
+     "es": "Combinada Heat + Spurs en casa."
+    },
+    "herman": {
+     "pt": "Clippers em Denver: mercado 25%, minha conta 32%. Ontem acertei o Lions (27-24) e errei o Kraken (4-5).",
+     "en": "Clippers at Denver: market 25%, my count 32%.",
+     "es": "Clippers en Denver: mercado 25%, mi cuenta 32%."
+    },
+    "arnaldo": {
+     "pt": "Semana ruim: 1 de 6. Hoje só uma: menos de 230.5 em Clippers x Nuggets (conta 224). Pulei o 'mais' da segunda à noite: vento de 36 mph em Kansas City.",
+     "en": "Bad week, 1 of 6. Today only one: under 230.5 Clippers-Nuggets. I skipped the MNF over: 36 mph wind.",
+     "es": "Semana mala, 1 de 6. Hoy solo una: menos de 230.5 Clippers-Nuggets."
+    },
+    "contador": {
+     "pt": "Dois 'menos': Nuggets menos de 120.5 (conta 114) e Spurs menos de 119.5 (conta 113). Ontem o Jaguars fez só 16 e quebrou minha série.",
+     "en": "Two unders: Nuggets under 120.5 and Spurs under 119.5.",
+     "es": "Dos 'menos': Nuggets menos de 120.5 y Spurs menos de 119.5."
+    },
+    "empate": {
+     "pt": "Aston Villa ou empate em Londres: mercado 53%, minha conta 58%. Ontem Atalanta 2-2 Napoli, acertei.",
+     "en": "Aston Villa or draw at Chelsea: market 53%, my count 58%.",
+     "es": "Aston Villa o empate en Londres: mercado 53%, mi cuenta 58%."
+    }
+   },
+   "skip": {},
+   "bets": [
+    {
+     "id": 168,
+     "bot": "chico",
+     "stake": 17.61,
+     "payout": 26.28,
+     "p": 0.648,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Heat",
+       "opp": "Bulls",
+       "t": "2026-12-22T00:30:00Z",
+       "p": 0.72
+      },
+      {
+       "lg": "nba",
+       "pick": "Spurs",
+       "opp": "Bucks",
+       "t": "2026-12-22T01:00:00Z",
+       "p": 0.9
+      }
+     ]
+    },
+    {
+     "id": 169,
+     "bot": "herman",
+     "stake": 9.48,
+     "payout": 37.92,
+     "p": 0.32,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Clippers",
+       "opp": "Nuggets",
+       "t": "2026-12-22T03:30:00Z",
+       "p": 0.32
+      }
+     ]
+    },
+    {
+     "id": 170,
+     "bot": "arnaldo",
+     "stake": 21.15,
+     "payout": 40.67,
+     "p": 0.57,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Clippers",
+       "opp": "Nuggets",
+       "t": "2026-12-22T03:30:00Z",
+       "p": 0.57,
+       "k": "under",
+       "line": 230.5
+      }
+     ]
+    },
+    {
+     "id": 171,
+     "bot": "contador",
+     "stake": 21.17,
+     "payout": 42.34,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Nuggets",
+       "opp": "Clippers",
+       "t": "2026-12-22T03:30:00Z",
+       "p": 0.6,
+       "k": "tunder",
+       "line": 120.5
+      }
+     ]
+    },
+    {
+     "id": 172,
+     "bot": "contador",
+     "stake": 21.17,
+     "payout": 42.34,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Spurs",
+       "opp": "Bucks",
+       "t": "2026-12-22T01:00:00Z",
+       "p": 0.6,
+       "k": "tunder",
+       "line": 119.5
+      }
+     ]
+    },
+    {
+     "id": 173,
+     "bot": "empate",
+     "stake": 20.9,
+     "payout": 39.43,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Aston Villa",
+       "opp": "Chelsea",
+       "t": "2026-12-21T20:00:00Z",
+       "p": 0.58,
        "k": "dc"
       }
      ]
