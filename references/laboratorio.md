@@ -45,3 +45,11 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 
 ## 21/12 — Teste do azarão 8,5+ (sem dinheiro)
 - 16/12: 3 de 3; 18/12: 3 de 4; 20/12: 2 de 3 (Kings +13.5 sim, Pistons +8.5 sim, Pelicans +10.5 não). Total desde 16/12: 8 de 10. Hoje: Kings +12.5 (Magic), Bucks +15.5 (Spurs), Pacers +9.5 (Lakers), Clippers +9.5 (Nuggets), Suns +8.5 (Wolves), Patriots +10.5 (Chiefs, NFL).
+
+## 22/12 — Fórmula nova: correção pela média da liga dos últimos 14 dias (lg14)
+- Ideia: trocar o desconto fixo de 1,5 por (média da liga nos últimos 14 dias − média da temporada). Testada em 2 janelas separadas.
+- 08/11-23/11 (238 times): mercado 9,18; atual com desconto (cur_m15) 9,83, viés −1,80; lg14 9,86, viés −0,38; lg14 pela metade 9,83, viés −0,34. Folga 5: cur_m15 13/31, lg14 11/29.
+- 24/11-21/12 (354 times): mercado 8,61; cur_m15 8,74, viés −0,32; lg14 8,85, viés +0,08; folga 5: cur_m15 33/48, lg14 24/49.
+- Conclusão: a lg14 tira o viés nas duas janelas (bom), mas não erra menos e não cria vantagem; não substitui a atual (regra: precisa errar menos em 2 janelas). O mercado segue melhor que tudo.
+- Achado que se repete nas 2 janelas: favorito de 8,5+ no handicap cobriu só 17 de 47 (36%) em novembro e 21 de 56 (38%) em dezembro. É o único padrão que apareceu igual em duas janelas separadas. Continua como teste sem dinheiro (12 de 16 desde 16/12); não vira dica real (regra: nada de handicap principal).
+- Teste do azarão 8,5+ em 21/12: 4 de 6. Hoje (22/12): nenhum jogo de NBA com linha de 8,5+.
