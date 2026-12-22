@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-21T15:32:22Z",
+ "updated": "2026-12-22T15:33:15Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -5971,14 +5971,24 @@
        "pick": "Heat",
        "opp": "Bulls",
        "t": "2026-12-22T00:30:00Z",
-       "p": 0.72
+       "p": 0.72,
+       "sc": [
+        128,
+        122
+       ],
+       "r": "w"
       },
       {
        "lg": "nba",
        "pick": "Spurs",
        "opp": "Bucks",
        "t": "2026-12-22T01:00:00Z",
-       "p": 0.9
+       "p": 0.9,
+       "sc": [
+        118,
+        103
+       ],
+       "r": "w"
       }
      ]
     },
@@ -5994,7 +6004,12 @@
        "pick": "Clippers",
        "opp": "Nuggets",
        "t": "2026-12-22T03:30:00Z",
-       "p": 0.32
+       "p": 0.32,
+       "sc": [
+        88,
+        126
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6012,7 +6027,12 @@
        "t": "2026-12-22T03:30:00Z",
        "p": 0.57,
        "k": "under",
-       "line": 230.5
+       "line": 230.5,
+       "sc": [
+        88,
+        126
+       ],
+       "r": "w"
       }
      ]
     },
@@ -6030,7 +6050,12 @@
        "t": "2026-12-22T03:30:00Z",
        "p": 0.6,
        "k": "tunder",
-       "line": 120.5
+       "line": 120.5,
+       "sc": [
+        126,
+        88
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6048,7 +6073,12 @@
        "t": "2026-12-22T01:00:00Z",
        "p": 0.6,
        "k": "tunder",
-       "line": 119.5
+       "line": 119.5,
+       "sc": [
+        118,
+        103
+       ],
+       "r": "w"
       }
      ]
     },
@@ -6065,11 +6095,48 @@
        "opp": "Chelsea",
        "t": "2026-12-21T20:00:00Z",
        "p": 0.58,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        2,
+        0
+       ],
+       "r": "w"
       }
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "say": {},
+   "skip": {
+    "chico": {
+     "pt": "Nenhum favorito chega a 70% no preço que o app cobra: Lightning, Stars, Washington e Georgia Southern estão 4 a 9 pontos caros na minha conta. Hoje fico de fora.",
+     "en": "No favorite reaches 70% at the app price: Lightning, Stars, Washington and Georgia Southern are 4 to 9 points too expensive. I sit out today.",
+     "es": "Ningún favorito llega al 70% al precio de la app: Lightning, Stars, Washington y Georgia Southern están 4 a 9 puntos caros. Hoy me quedo fuera."
+    },
+    "arnaldo": {
+     "pt": "Só 3 jogos de NBA e todos com desfalque novo (Curry em dúvida, Kyrie fora, Barnes fora, Duren fora). Nenhum vencedor com 5 pontos de folga. Passo.",
+     "en": "Only 3 NBA games and all have new injuries. No winner with a 5-point edge. I pass.",
+     "es": "Solo 3 partidos de NBA y todos con bajas nuevas. Ningún ganador con 5 puntos de ventaja. Paso."
+    },
+    "herman": {
+     "pt": "Blues em Tampa estava no limite (40% na conta, 33% no preço), mas o goleiro Vasilevskiy virou dúvida ontem. Lesão nova: fico fora.",
+     "en": "Blues at Tampa was at the limit, but goalie Vasilevskiy became questionable yesterday. New injury: I stay out.",
+     "es": "Blues en Tampa estaba en el límite, pero el portero Vasilevskiy quedó en duda ayer. Lesión nueva: me quedo fuera."
+    },
+    "contador": {
+     "pt": "Minha conta ficou a 1 ponto do mercado nos 6 times da NBA e os 3 jogos têm lesão nova. Sem folga de 5, sem aposta.",
+     "en": "My count is within 1 point of the market on all 6 NBA teams, and all 3 games have new injuries. No 5-point edge, no bet.",
+     "es": "Mi cuenta quedó a 1 punto del mercado en los 6 equipos y los 3 partidos tienen lesiones nuevas. Sin ventaja de 5, no apuesto."
+    },
+    "empate": {
+     "pt": "Hoje não tem jogo de liga no app: só copas (Inter x Lazio, Copa da Liga inglesa). Sem jogo parelho para mim.",
+     "en": "No league games in the app today, only cups. Nothing for me.",
+     "es": "Hoy no hay partidos de liga en la app, solo copas. Nada para mí."
+    }
+   },
+   "bets": []
   }
  ]
 }
