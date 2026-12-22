@@ -28,13 +28,16 @@ const FORMULAS={
  add:(me,op,mkt,home,lg)=>me.pf+op.pa-lg,
  mult:(me,op,mkt,home,lg)=>(0.5*me.r7+0.5*me.pf)*op.pa/lg, // 16/12: ataque × (defesa do adversário ÷ média da liga)
  mult_m15:(me,op,mkt,home,lg)=>(0.5*me.r7+0.5*me.pf)*op.pa/lg-1.5,
+ lg14:(me,op,mkt,home,lg,lg14)=>0.6*(0.5*me.r7+0.5*me.pf)+0.4*op.pa+(lg14-lg), // 22/12: corrige pela média da liga dos últimos 14 dias
+ lg14h:(me,op,mkt,home,lg,lg14)=>0.6*(0.5*me.r7+0.5*me.pf)+0.4*op.pa+0.5*(lg14-lg),
  mix:(me,op,mkt)=>0.5*mkt+0.5*(0.6*(0.5*me.r7+0.5*me.pf)+0.4*op.pa),
 };
 const rows=[];
 for(const g of games){if(g.tot==null||g.spread==null)continue;const h=st(g.h,g.date),a=st(g.a,g.date);if(!h||!a)continue;
  const lg=av(Object.values(S).flat().filter(x=>x.d<g.date).map(x=>x.f));
+ const lg14=av(Object.values(S).flat().filter(x=>x.d<g.date&&new Date(g.date)-new Date(x.d)<14*864e5).map(x=>x.f));
  for(const home of [true,false]){const me=home?h:a,op=home?a:h;const mkt=home?(g.tot-g.spread)/2:(g.tot+g.spread)/2;
-  const F={};for(const k in FORMULAS)F[k]=FORMULAS[k](me,op,mkt,home,lg);
+  const F={};for(const k in FORMULAS)F[k]=FORMULAS[k](me,op,mkt,home,lg,lg14);
   rows.push({mkt,act:home?g.hs:g.as,F,b2b:me.b2b,ob2b:op.b2b})}}
 const out={periodo:FROM+' a '+TO,jogos:games.length,times:rows.length,erro_medio_mercado:av(rows.map(r=>Math.abs(r.act-r.mkt))).toFixed(2)};
 for(const k in FORMULAS){const res={erro_medio:av(rows.map(r=>Math.abs(r.act-r.F[k]))).toFixed(2),vies:av(rows.map(r=>r.F[k]-r.act)).toFixed(2)};
