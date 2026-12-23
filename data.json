@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-22T15:33:15Z",
+ "updated": "2026-12-23T15:32:23Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -6137,6 +6137,126 @@
     }
    },
    "bets": []
+  },
+  {
+   "date": "2026-12-23",
+   "say": {
+    "chico": {
+     "pt": "Timberwolves em Milwaukee, contra um Bucks cheio de desfalques. Paga pouco, mas é o único favorito que não está caro hoje.",
+     "en": "Timberwolves at Milwaukee, against a Bucks team with many players out. Small payout, but the only favorite that is not too expensive today.",
+     "es": "Timberwolves en Milwaukee, contra unos Bucks con muchas bajas. Paga poco, pero es el único favorito que no está caro hoy."
+    },
+    "arnaldo": {
+     "pt": "Menos de 227.5 em Cavaliers x Wizards: minha soma dá 221, seis pontos abaixo.",
+     "en": "Under 227.5 in Cavaliers at Wizards: my sum is 221, six points below.",
+     "es": "Menos de 227.5 en Cavaliers x Wizards: mi suma da 221, seis puntos abajo."
+    },
+    "herman": {
+     "pt": "Wizards em casa: o mercado dá 29%, minha conta dá 36%. Pequeno, mas é valor.",
+     "en": "Wizards at home: market 29%, my count 36%. Small, but it is value.",
+     "es": "Wizards en casa: el mercado da 29%, mi cuenta 36%. Poco, pero es valor."
+    },
+    "contador": {
+     "pt": "Dois menos: Cavaliers abaixo de 117.5 (conta 112) e Pelicans abaixo de 114.5 (conta 109).",
+     "en": "Two unders: Cavaliers below 117.5 (count 112) and Pelicans below 114.5 (count 109).",
+     "es": "Dos menos: Cavaliers bajo 117.5 (cuenta 112) y Pelicans bajo 114.5 (cuenta 109)."
+    }
+   },
+   "skip": {
+    "empate": {
+     "pt": "Hoje não tem jogo de liga no app, só campeonatos estaduais e ligas fora do app. Fico de fora.",
+     "en": "No league games in the app today. I sit out.",
+     "es": "Hoy no hay partidos de liga en la app. Me quedo fuera."
+    }
+   },
+   "bets": [
+    {
+     "id": 174,
+     "bot": "chico",
+     "stake": 17.78,
+     "payout": 22.23,
+     "p": 0.78,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Timberwolves",
+       "opp": "Bucks",
+       "t": "2026-12-24T01:00:00Z",
+       "p": 0.78
+      }
+     ]
+    },
+    {
+     "id": 175,
+     "bot": "arnaldo",
+     "stake": 21.74,
+     "payout": 41.81,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Cavaliers",
+       "opp": "Wizards",
+       "t": "2026-12-24T00:00:00Z",
+       "p": 0.58,
+       "k": "under",
+       "line": 227.5
+      }
+     ]
+    },
+    {
+     "id": 176,
+     "bot": "herman",
+     "stake": 9.39,
+     "payout": 32.38,
+     "p": 0.36,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Wizards",
+       "opp": "Cavaliers",
+       "t": "2026-12-24T00:00:00Z",
+       "p": 0.36
+      }
+     ]
+    },
+    {
+     "id": 177,
+     "bot": "contador",
+     "stake": 21.17,
+     "payout": 42.34,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Cavaliers",
+       "opp": "Wizards",
+       "t": "2026-12-24T00:00:00Z",
+       "p": 0.6,
+       "k": "tunder",
+       "line": 117.5
+      }
+     ]
+    },
+    {
+     "id": 178,
+     "bot": "contador",
+     "stake": 21.17,
+     "payout": 42.34,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Pelicans",
+       "opp": "Thunder",
+       "t": "2026-12-24T01:00:00Z",
+       "p": 0.6,
+       "k": "tunder",
+       "line": 114.5
+      }
+     ]
+    }
+   ]
   }
  ]
 }
