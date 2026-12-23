@@ -53,3 +53,8 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 - Conclusão: a lg14 tira o viés nas duas janelas (bom), mas não erra menos e não cria vantagem; não substitui a atual (regra: precisa errar menos em 2 janelas). O mercado segue melhor que tudo.
 - Achado que se repete nas 2 janelas: favorito de 8,5+ no handicap cobriu só 17 de 47 (36%) em novembro e 21 de 56 (38%) em dezembro. É o único padrão que apareceu igual em duas janelas separadas. Continua como teste sem dinheiro (12 de 16 desde 16/12); não vira dica real (regra: nada de handicap principal).
 - Teste do azarão 8,5+ em 21/12: 4 de 6. Hoje (22/12): nenhum jogo de NBA com linha de 8,5+.
+
+## 23/12 — Teste do azarão 8,5+ (sem dinheiro)
+- 22/12: nenhum jogo de NBA com 8,5+. Total desde 16/12: 12 de 16.
+- Hoje: Blazers +10.5 (Celtics), Nets +11.5 (Spurs), Bulls +8.5 (Heat), Bucks +9.5 (Timberwolves).
+- Sem fórmula nova hoje (ontem a lg14 foi testada e não substituiu a atual).
