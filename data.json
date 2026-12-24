@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-23T15:32:23Z",
+ "updated": "2026-12-24T15:32:36Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -6182,7 +6182,12 @@
        "pick": "Timberwolves",
        "opp": "Bucks",
        "t": "2026-12-24T01:00:00Z",
-       "p": 0.78
+       "p": 0.78,
+       "sc": [
+        104,
+        96
+       ],
+       "r": "w"
       }
      ]
     },
@@ -6200,7 +6205,12 @@
        "t": "2026-12-24T00:00:00Z",
        "p": 0.58,
        "k": "under",
-       "line": 227.5
+       "line": 227.5,
+       "sc": [
+        125,
+        112
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6216,7 +6226,12 @@
        "pick": "Wizards",
        "opp": "Cavaliers",
        "t": "2026-12-24T00:00:00Z",
-       "p": 0.36
+       "p": 0.36,
+       "sc": [
+        112,
+        125
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6234,7 +6249,12 @@
        "t": "2026-12-24T00:00:00Z",
        "p": 0.6,
        "k": "tunder",
-       "line": 117.5
+       "line": 117.5,
+       "sc": [
+        125,
+        112
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6252,11 +6272,48 @@
        "t": "2026-12-24T01:00:00Z",
        "p": 0.6,
        "k": "tunder",
-       "line": 114.5
+       "line": 114.5,
+       "sc": [
+        98,
+        108
+       ],
+       "r": "w"
       }
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "say": {},
+   "skip": {
+    "chico": {
+     "pt": "Texans é o único favorito de 70%, mas o Eagles troca de quarterback (McKee no lugar do Milton, machucado) e o Barkley não treinou. Lesão nova: fico fora.",
+     "en": "Texans is the only 70% favorite, but the Eagles change quarterback and Barkley did not practice. New injury: I stay out.",
+     "es": "Texans es el único favorito de 70%, pero los Eagles cambian de quarterback y Barkley no entrenó. Lesión nueva: me quedo fuera."
+    },
+    "arnaldo": {
+     "pt": "Só um jogo de NFL, com 78% de chuva e rajada de 30 mph em Filadélfia. Eu não aposto com vento.",
+     "en": "Only one NFL game, with 78% rain and 30 mph gusts. I do not bet with wind.",
+     "es": "Solo un partido de NFL, con 78% de lluvia y rachas de 30 mph. No apuesto con viento."
+    },
+    "herman": {
+     "pt": "Nenhum azarão com 7 pontos de valor hoje. Passo.",
+     "en": "No underdog with 7 points of value today. I pass.",
+     "es": "Ningún underdog con 7 puntos de valor hoy. Paso."
+    },
+    "contador": {
+     "pt": "A conta pede 'mais' do Eagles (20 contra 14.5), mas é quarterback reserva e chuva com vento. A regra do tempo barra.",
+     "en": "My count wants Eagles over (20 vs 14.5), but it is a backup quarterback with rain and wind. The weather rule blocks it.",
+     "es": "Mi cuenta pide 'más' de los Eagles (20 contra 14.5), pero es quarterback suplente con lluvia y viento. La regla del clima lo bloquea."
+    },
+    "empate": {
+     "pt": "Véspera de Natal sem futebol no app. Volto depois do feriado.",
+     "en": "Christmas Eve with no soccer in the app. I return after the holiday.",
+     "es": "Nochebuena sin fútbol en la app. Vuelvo después de la fiesta."
+    }
+   },
+   "bets": []
   }
  ]
 }
