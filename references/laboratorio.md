@@ -58,3 +58,7 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 - 22/12: nenhum jogo de NBA com 8,5+. Total desde 16/12: 12 de 16.
 - Hoje: Blazers +10.5 (Celtics), Nets +11.5 (Spurs), Bulls +8.5 (Heat), Bucks +9.5 (Timberwolves).
 - Sem fórmula nova hoje (ontem a lg14 foi testada e não substituiu a atual).
+
+## 24/12 — Teste do azarão 8,5+ (sem dinheiro)
+- 23/12: 4 de 4 (Blazers +10.5, Nets +11.5, Bucks +9.5, Bulls +8.5). Total desde 16/12: 16 de 20 (80%). Junto com as janelas de nov/dez (favorito 8,5+ cobriu 36-38%), é o padrão mais estável que achei. Continua sem dinheiro até 13/01; no fim da fase, decidir se vira regra de bot (não de dica real).
+- Hoje: sem NBA.
