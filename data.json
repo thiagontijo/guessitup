@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-24T15:32:36Z",
+ "updated": "2026-12-25T15:32:30Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -6314,6 +6314,56 @@
     }
    },
    "bets": []
+  },
+  {
+   "date": "2026-12-25",
+   "say": {
+    "chico": {
+     "pt": "Celtics em casa no Natal contra o Heat. É o único favorito de 70% que a minha conta não acha caro.",
+     "en": "Celtics at home on Christmas against the Heat. The only 70% favorite my count does not find expensive.",
+     "es": "Celtics en casa en Navidad contra el Heat. El único favorito de 70% que mi cuenta no ve caro."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "O 'menos' de Nuggets x Warriors daria pela minha soma (6 abaixo), mas DeRozan está fora e Curry em dúvida. Lesão nova: passo.",
+     "en": "The Nuggets-Warriors under fits my sum (6 below), but DeRozan is out and Curry is doubtful. New injury: I pass.",
+     "es": "El 'menos' de Nuggets x Warriors encaja en mi suma, pero DeRozan está fuera y Curry en duda. Lesión nueva: paso."
+    },
+    "herman": {
+     "pt": "Nenhum azarão com 7 pontos de valor no Natal.",
+     "en": "No underdog with 7 points of value on Christmas.",
+     "es": "Ningún underdog con 7 puntos de valor en Navidad."
+    },
+    "contador": {
+     "pt": "A maior folga é Lakers 'mais' (+4.5), mas o Doncic está fora; minha conta não sabe disso. Sem folga limpa de 5.",
+     "en": "The biggest edge is Lakers over (+4.5), but Doncic is out and my count does not know. No clean 5-point edge.",
+     "es": "La mayor ventaja es Lakers 'más' (+4.5), pero Doncic está fuera. Sin ventaja limpia de 5."
+    },
+    "empate": {
+     "pt": "Natal sem futebol no app. Amanhã tem Boxing Day.",
+     "en": "Christmas with no soccer in the app. Boxing Day is tomorrow.",
+     "es": "Navidad sin fútbol en la app. Mañana es Boxing Day."
+    }
+   },
+   "bets": [
+    {
+     "id": 179,
+     "bot": "chico",
+     "stake": 17.87,
+     "payout": 25.53,
+     "p": 0.72,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Celtics",
+       "opp": "Heat",
+       "t": "2026-12-25T19:30:00Z",
+       "p": 0.72
+      }
+     ]
+    }
+   ]
   }
  ]
 }
