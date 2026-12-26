@@ -65,3 +65,7 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 
 ## 25/12
 - Azarão 8,5+: nenhum jogo hoje com linha de 8,5+. Total segue 16 de 20.
+
+## 26/12 — Teste do azarão 8,5+ (sem dinheiro)
+- 25/12: nenhum jogo de 8,5+. Total desde 16/12: 16 de 20.
+- Hoje: Clippers +8.5 (Grizzlies, NBA) e Colts +9.5 (Bengals, NFL — fora da conta da NBA, anotado à parte).
