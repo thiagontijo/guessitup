@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-25T15:32:30Z",
+ "updated": "2026-12-26T15:32:45Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -6359,7 +6359,79 @@
        "pick": "Celtics",
        "opp": "Heat",
        "t": "2026-12-25T19:30:00Z",
-       "p": 0.72
+       "p": 0.72,
+       "sc": [
+        131,
+        85
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "say": {
+    "herman": {
+     "pt": "Hull em casa contra o Liverpool no Boxing Day: o mercado dá 17%, minha conta dá 30%. Paga mais de 5 vezes.",
+     "en": "Hull at home against Liverpool on Boxing Day: market 17%, my count 30%. Pays more than 5 times.",
+     "es": "Hull en casa contra el Liverpool en Boxing Day: el mercado da 17%, mi cuenta 30%. Paga más de 5 veces."
+    },
+    "empate": {
+     "pt": "Newcastle ou empate contra o City em casa: jogo parelho, mercado 53%, minha conta 58%.",
+     "en": "Newcastle or draw against City at home: close game, market 53%, my count 58%.",
+     "es": "Newcastle o empate contra el City en casa: partido parejo, mercado 53%, mi cuenta 58%."
+    }
+   },
+   "skip": {
+    "chico": {
+     "pt": "Grizzlies, Hurricanes, Bengals e Vikings estão 4 a 13 pontos caros na minha conta. Hoje fico de fora.",
+     "en": "Grizzlies, Hurricanes, Bengals and Vikings are 4 to 13 points too expensive. I sit out today.",
+     "es": "Grizzlies, Hurricanes, Bengals y Vikings están 4 a 13 puntos caros. Hoy me quedo fuera."
+    },
+    "arnaldo": {
+     "pt": "O 'menos' de Pacers x Jazz bate na minha soma (7 abaixo), mas Markkanen e Nurkic viraram dúvida. E na NFL o Burrow está machucado nas costelas. Passo.",
+     "en": "The Pacers-Jazz under fits my sum, but Markkanen and Nurkic are doubtful, and Burrow has a rib injury. I pass.",
+     "es": "El 'menos' de Pacers x Jazz encaja en mi suma, pero Markkanen y Nurkic están en duda, y Burrow tiene lesión en las costillas. Paso."
+    },
+    "contador": {
+     "pt": "A maior folga é Bengals menos de 32.5 (−7), mas o Burrow treinou limitado e o Colts perdeu um titular da defesa. Lesão nova dos dois lados: passo.",
+     "en": "The biggest edge is Bengals under 32.5 (−7), but Burrow practiced limited and the Colts lost a defensive starter. I pass.",
+     "es": "La mayor ventaja es Bengals menos de 32.5 (−7), pero Burrow entrenó limitado y los Colts perdieron un titular. Paso."
+    }
+   },
+   "bets": [
+    {
+     "id": 180,
+     "bot": "herman",
+     "stake": 9.3,
+     "payout": 54.71,
+     "p": 0.3,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Hull",
+       "opp": "Liverpool",
+       "t": "2026-12-26T17:30:00Z",
+       "p": 0.3
+      }
+     ]
+    },
+    {
+     "id": 181,
+     "bot": "empate",
+     "stake": 21.27,
+     "payout": 40.13,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Newcastle",
+       "opp": "Man City",
+       "t": "2026-12-26T20:00:00Z",
+       "p": 0.58,
+       "k": "dc"
       }
      ]
     }
