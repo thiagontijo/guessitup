@@ -69,3 +69,7 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 ## 26/12 — Teste do azarão 8,5+ (sem dinheiro)
 - 25/12: nenhum jogo de 8,5+. Total desde 16/12: 16 de 20.
 - Hoje: Clippers +8.5 (Grizzlies, NBA) e Colts +9.5 (Bengals, NFL — fora da conta da NBA, anotado à parte).
+
+## 27/12 — Teste do azarão 8,5+ (sem dinheiro)
+- 26/12: 0 de 2 (Clippers +8.5 perdeu por 22; Colts +9.5 perdeu por 18). Total desde 16/12: 16 de 22 (73%).
+- Hoje: Thunder +16.5 (sem SGA), Wizards +11.5, Hornets +9.5, Nets +11.5, Bucks +8.5, Pacers +10.5, Clippers +9.5.
