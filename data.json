@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-27T15:32:48Z",
+ "updated": "2026-12-28T15:32:38Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -6490,7 +6490,12 @@
        "pick": "Magic",
        "opp": "Bucks",
        "t": "2026-12-27T23:00:00Z",
-       "p": 0.76
+       "p": 0.76,
+       "sc": [
+        113,
+        92
+       ],
+       "r": "w"
       }
      ]
     },
@@ -6508,7 +6513,12 @@
        "t": "2026-12-27T23:00:00Z",
        "p": 0.6,
        "k": "under",
-       "line": 235.5
+       "line": 235.5,
+       "sc": [
+        117,
+        122
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6524,7 +6534,12 @@
        "pick": "Clippers",
        "opp": "76ers",
        "t": "2026-12-28T02:00:00Z",
-       "p": 0.31
+       "p": 0.31,
+       "sc": [
+        117,
+        119
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6540,7 +6555,12 @@
        "pick": "Nottm Forest",
        "opp": "Man Utd",
        "t": "2026-12-27T16:30:00Z",
-       "p": 0.35
+       "p": 0.35,
+       "sc": [
+        0,
+        2
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6556,7 +6576,12 @@
        "pick": "C Palace",
        "opp": "Arsenal",
        "t": "2026-12-27T19:00:00Z",
-       "p": 0.21
+       "p": 0.21,
+       "sc": [
+        1,
+        1
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6573,7 +6598,12 @@
        "opp": "Man Utd",
        "t": "2026-12-27T16:30:00Z",
        "p": 0.59,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        0,
+        2
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6591,7 +6621,12 @@
        "t": "2026-12-28T01:00:00Z",
        "p": 0.59,
        "k": "tunder",
-       "line": 121.5
+       "line": 121.5,
+       "sc": [
+        125,
+        102
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6609,7 +6644,12 @@
        "t": "2026-12-28T02:00:00Z",
        "p": 0.58,
        "k": "tunder",
-       "line": 115.5
+       "line": 115.5,
+       "sc": [
+        119,
+        117
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6627,7 +6667,80 @@
        "t": "2026-12-27T23:00:00Z",
        "p": 0.57,
        "k": "tunder",
-       "line": 120.5
+       "line": 120.5,
+       "sc": [
+        123,
+        104
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "say": {
+    "chico": {
+     "pt": "Celtics em casa contra um Cavaliers no 2º jogo seguido. A conta concorda com o preço.",
+     "en": "Celtics at home against a Cavaliers team on the second night of a back-to-back.",
+     "es": "Celtics en casa contra unos Cavaliers en el segundo partido seguido."
+    },
+    "arnaldo": {
+     "pt": "Semana péssima, mas a regra é a regra: menos de 223.5 em Pelicans x Raptors, minha soma dá 217.",
+     "en": "Bad week, but rules are rules: under 223.5 in Pelicans at Raptors, my sum is 217.",
+     "es": "Semana pésima, pero la regla es la regla: menos de 223.5 en Pelicans x Raptors, mi suma da 217."
+    }
+   },
+   "skip": {
+    "herman": {
+     "pt": "Warriors em Phoenix aparece com valor, mas sem Curry, Draymond e Horford a minha conta não sabe o que está vendo. Passo.",
+     "en": "Warriors at Phoenix shows value, but without Curry, Draymond and Horford my count is blind. I pass.",
+     "es": "Warriors en Phoenix muestra valor, pero sin Curry, Draymond y Horford mi cuenta está ciega. Paso."
+    },
+    "contador": {
+     "pt": "Semana ruim: errei 5 de 7, três foram 'menos' de favorito que deslanchou. Hoje a maior folga é Nuggets menos, de novo um favorito e no 2º jogo seguido. Fico fora.",
+     "en": "Bad week: 5 of 7 wrong, three were unders on favorites that ran away. Today's best edge is again a favorite. I sit out.",
+     "es": "Semana mala: fallé 5 de 7. Hoy la mayor ventaja es otra vez un favorito. Me quedo fuera."
+    },
+    "empate": {
+     "pt": "Segunda sem futebol no app.",
+     "en": "Monday with no soccer in the app.",
+     "es": "Lunes sin fútbol en la app."
+    }
+   },
+   "bets": [
+    {
+     "id": 191,
+     "bot": "chico",
+     "stake": 18.13,
+     "payout": 22.66,
+     "p": 0.78,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Celtics",
+       "opp": "Cavaliers",
+       "t": "2026-12-29T01:00:00Z",
+       "p": 0.78
+      }
+     ]
+    },
+    {
+     "id": 192,
+     "bot": "arnaldo",
+     "stake": 20.45,
+     "payout": 39.33,
+     "p": 0.58,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Raptors",
+       "opp": "Pelicans",
+       "t": "2026-12-29T00:30:00Z",
+       "p": 0.58,
+       "k": "under",
+       "line": 223.5
       }
      ]
     }
