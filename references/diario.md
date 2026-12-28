@@ -7,6 +7,8 @@ Critério no fim (13/01): com 40+ dicas reais, seguir se o lucro for positivo e 
 chance por no máximo 5 pontos. Se não, mudar o método ou parar.
 
 ## Regras atuais (12/11, revisadas 14/11 e 15/11)
+- 28/12 (provisória até o laboratório testar): o Contador e o treino não fazem "menos" de time favorito por 8+ pontos. Motivo: quatro "menos" de favorito grande, quatro derrotas (Nuggets 126 em 21/12, Cavaliers 125 em 23/12, Cavaliers 123 e Nuggets 125 em 27/12). O risco estava anotado em 22/12 e eu fiz mesmo assim.
+- 28/12: Herman no futebol só com o modelo 10+ pontos acima do preço (o modelo de futebol do app exagera time recém-promovido).
 - 15/11 (Thiago: "errou muito, aprenda e evolua"). Regras mais duras até a calibração se provar:
   1. Margem mínima sobe para 8 pontos: só indicar se o preço estiver em até (minha chance − 8). SUBSTITUI o "−6" do roteiro.
   2. Projeção "sem o jogador X" precisa de pelo menos 3 jogos recentes sem ele (Warriors tinha 1 jogo e perdeu).
