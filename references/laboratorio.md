@@ -73,3 +73,7 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 ## 27/12 — Teste do azarão 8,5+ (sem dinheiro)
 - 26/12: 0 de 2 (Clippers +8.5 perdeu por 22; Colts +9.5 perdeu por 18). Total desde 16/12: 16 de 22 (73%).
 - Hoje: Thunder +16.5 (sem SGA), Wizards +11.5, Hornets +9.5, Nets +11.5, Bucks +8.5, Pacers +10.5, Clippers +9.5.
+
+## 28/12 — Teste do azarão 8,5+ (sem dinheiro)
+- 27/12: 4 de 7 (Thunder +16.5 ganhou sem SGA, Hornets +9.5 ganhou, Nets +11.5 perdeu por 9, Clippers +9.5 perdeu por 2; Wizards, Bucks e Pacers não cobriram). Total desde 16/12: 20 de 29 (69%).
+- A fazer: testar no laboratório o "menos" de time por tamanho do favoritismo (até 4,5; 5-7,5; 8+), nas duas janelas.
