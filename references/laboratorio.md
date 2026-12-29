@@ -77,3 +77,7 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 ## 28/12 — Teste do azarão 8,5+ (sem dinheiro)
 - 27/12: 4 de 7 (Thunder +16.5 ganhou sem SGA, Hornets +9.5 ganhou, Nets +11.5 perdeu por 9, Clippers +9.5 perdeu por 2; Wizards, Bucks e Pacers não cobriram). Total desde 16/12: 20 de 29 (69%).
 - A fazer: testar no laboratório o "menos" de time por tamanho do favoritismo (até 4,5; 5-7,5; 8+), nas duas janelas.
+
+## 29/12 — Teste do azarão grande (sem dinheiro)
+- 28/12: 1 de 2. NBA desde 16/12: 21 de 31 (68%).
+- Hoje NBA: Bucks +12.5, Nets +8.5, Kings +9.5. College (teste à parte, linha 35+): LIU +40.5 em Florida.
