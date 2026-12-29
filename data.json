@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-28T15:32:38Z",
+ "updated": "2026-12-29T15:32:54Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -6722,7 +6722,12 @@
        "pick": "Celtics",
        "opp": "Cavaliers",
        "t": "2026-12-29T01:00:00Z",
-       "p": 0.78
+       "p": 0.78,
+       "sc": [
+        134,
+        120
+       ],
+       "r": "w"
       }
      ]
     },
@@ -6740,7 +6745,122 @@
        "t": "2026-12-29T00:30:00Z",
        "p": 0.58,
        "k": "under",
-       "line": 223.5
+       "line": 223.5,
+       "sc": [
+        108,
+        95
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "say": {
+    "chico": {
+     "pt": "Combo Pacers + Thunder: os dois em casa, os dois com a conta concordando com o preço.",
+     "en": "Combo Pacers + Thunder: both at home, both priced fairly by my count.",
+     "es": "Combo Pacers + Thunder: los dos en casa, los dos con precio justo."
+    },
+    "arnaldo": {
+     "pt": "Ontem voltei a acertar (203 pontos). Hoje: menos de 228.5 em 76ers x Kings, minha soma dá 220.",
+     "en": "Back to winning yesterday. Today: under 228.5 in 76ers at Kings, my sum is 220.",
+     "es": "Ayer volví a acertar. Hoy: menos de 228.5 en 76ers x Kings, mi suma da 220."
+    },
+    "contador": {
+     "pt": "Desta vez é um 'mais', e não de favorito: Magic acima de 101.5 em Charlotte, conta 108.",
+     "en": "This time an over, and not on a favorite: Magic over 101.5 at Charlotte, count 108.",
+     "es": "Esta vez un 'más', y no de favorito: Magic sobre 101.5 en Charlotte, cuenta 108."
+    },
+    "empate": {
+     "pt": "Brighton ou empate no campo do Spurs: mercado 70%, minha conta 75%.",
+     "en": "Brighton or draw at Spurs: market 70%, my count 75%.",
+     "es": "Brighton o empate en casa del Spurs: mercado 70%, mi cuenta 75%."
+    }
+   },
+   "skip": {
+    "herman": {
+     "pt": "O Hull aparece com 9 pontos de valor, mas no futebol agora eu só aposto com 10, e o modelo exagera time que acabou de subir. Passo.",
+     "en": "Hull shows 9 points of value, but in soccer I now need 10. I pass.",
+     "es": "El Hull muestra 9 puntos de valor, pero en fútbol ahora necesito 10. Paso."
+    }
+   },
+   "bets": [
+    {
+     "id": 193,
+     "bot": "chico",
+     "stake": 18.23,
+     "payout": 29.03,
+     "p": 0.6205,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Pacers",
+       "opp": "Clippers",
+       "t": "2026-12-30T00:00:00Z",
+       "p": 0.73
+      },
+      {
+       "lg": "nba",
+       "pick": "Thunder",
+       "opp": "Bucks",
+       "t": "2026-12-30T01:00:00Z",
+       "p": 0.85
+      }
+     ]
+    },
+    {
+     "id": 194,
+     "bot": "arnaldo",
+     "stake": 21.02,
+     "payout": 40.42,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Kings",
+       "opp": "76ers",
+       "t": "2026-12-30T03:00:00Z",
+       "p": 0.6,
+       "k": "under",
+       "line": 228.5
+      }
+     ]
+    },
+    {
+     "id": 195,
+     "bot": "contador",
+     "stake": 19.9,
+     "payout": 39.8,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Magic",
+       "opp": "Hornets",
+       "t": "2026-12-30T00:00:00Z",
+       "p": 0.6,
+       "k": "tover",
+       "line": 101.5
+      }
+     ]
+    },
+    {
+     "id": 196,
+     "bot": "empate",
+     "stake": 20.43,
+     "payout": 29.19,
+     "p": 0.75,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Brighton",
+       "opp": "Spurs",
+       "t": "2026-12-29T19:30:00Z",
+       "p": 0.75,
+       "k": "dc"
       }
      ]
     }
