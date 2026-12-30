@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-29T15:32:54Z",
+ "updated": "2026-12-30T15:32:15Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -6800,14 +6800,24 @@
        "pick": "Pacers",
        "opp": "Clippers",
        "t": "2026-12-30T00:00:00Z",
-       "p": 0.73
+       "p": 0.73,
+       "sc": [
+        120,
+        118
+       ],
+       "r": "w"
       },
       {
        "lg": "nba",
        "pick": "Thunder",
        "opp": "Bucks",
        "t": "2026-12-30T01:00:00Z",
-       "p": 0.85
+       "p": 0.85,
+       "sc": [
+        116,
+        104
+       ],
+       "r": "w"
       }
      ]
     },
@@ -6825,7 +6835,12 @@
        "t": "2026-12-30T03:00:00Z",
        "p": 0.6,
        "k": "under",
-       "line": 228.5
+       "line": 228.5,
+       "sc": [
+        85,
+        128
+       ],
+       "r": "w"
       }
      ]
     },
@@ -6843,7 +6858,12 @@
        "t": "2026-12-30T00:00:00Z",
        "p": 0.6,
        "k": "tover",
-       "line": 101.5
+       "line": 101.5,
+       "sc": [
+        79,
+        102
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6860,6 +6880,79 @@
        "opp": "Spurs",
        "t": "2026-12-29T19:30:00Z",
        "p": 0.75,
+       "k": "dc",
+       "sc": [
+        1,
+        1
+       ],
+       "r": "w"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "say": {
+    "empate": {
+     "pt": "Dois jogos parelhos: Palace ou empate em casa contra o Bournemouth (59% na conta) e Aston Villa ou empate contra o Liverpool (67%).",
+     "en": "Two close games: Palace or draw vs Bournemouth and Villa or draw vs Liverpool.",
+     "es": "Dos partidos parejos: Palace o empate contra el Bournemouth y Villa o empate contra el Liverpool."
+    }
+   },
+   "skip": {
+    "chico": {
+     "pt": "Pistons é o único favorito com preço justo, mas perdeu John Collins agora. Lesão nova: fico fora.",
+     "en": "Pistons is the only fairly priced favorite, but just lost John Collins. I stay out.",
+     "es": "Pistons es el único favorito con precio justo, pero acaba de perder a John Collins. Me quedo fuera."
+    },
+    "arnaldo": {
+     "pt": "O 'menos' de Knicks x Jazz bate na soma (6 abaixo), mas o Jazz perdeu o Nurkic. Passo.",
+     "en": "Knicks-Jazz under fits my sum, but Utah lost Nurkic. I pass.",
+     "es": "El 'menos' de Knicks x Jazz encaja, pero el Jazz perdió a Nurkic. Paso."
+    },
+    "herman": {
+     "pt": "No futebol os azarões ficaram abaixo de 10 pontos de valor, e nos bowls o modelo não vê quem desistiu. Passo.",
+     "en": "Soccer underdogs below 10 points of value; bowls have opt-outs. I pass.",
+     "es": "Los underdogs de fútbol quedaron por debajo de 10 puntos; los bowls tienen bajas. Paso."
+    },
+    "contador": {
+     "pt": "As duas folgas de 5 (Knicks e Raptors 'menos') são contra adversários que perderam titular agora. A regra barra.",
+     "en": "Both 5-point edges are against opponents that just lost a starter. The rule blocks them.",
+     "es": "Las dos ventajas de 5 son contra rivales que acaban de perder un titular. La regla las bloquea."
+    }
+   },
+   "bets": [
+    {
+     "id": 197,
+     "bot": "empate",
+     "stake": 20.61,
+     "payout": 39.63,
+     "p": 0.59,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "C Palace",
+       "opp": "Bournemouth",
+       "t": "2026-12-30T19:30:00Z",
+       "p": 0.59,
+       "k": "dc"
+      }
+     ]
+    },
+    {
+     "id": 198,
+     "bot": "empate",
+     "stake": 20.61,
+     "payout": 32.71,
+     "p": 0.67,
+     "legs": [
+      {
+       "lg": "epl",
+       "pick": "Aston Villa",
+       "opp": "Liverpool",
+       "t": "2026-12-30T20:15:00Z",
+       "p": 0.67,
        "k": "dc"
       }
      ]
