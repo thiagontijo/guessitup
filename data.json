@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-30T15:32:15Z",
+ "updated": "2026-12-31T15:32:27Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -6936,7 +6936,12 @@
        "opp": "Bournemouth",
        "t": "2026-12-30T19:30:00Z",
        "p": 0.59,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        0,
+        2
+       ],
+       "r": "l"
       }
      ]
     },
@@ -6953,7 +6958,80 @@
        "opp": "Liverpool",
        "t": "2026-12-30T20:15:00Z",
        "p": 0.67,
-       "k": "dc"
+       "k": "dc",
+       "sc": [
+        2,
+        5
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "say": {
+    "chico": {
+     "pt": "Hawks em casa contra um Bucks sem Kuzma e Rollins. Conta e preço iguais em 81%.",
+     "en": "Hawks at home vs a Bucks team without Kuzma and Rollins. Count and price agree at 81%.",
+     "es": "Hawks en casa contra unos Bucks sin Kuzma y Rollins. Cuenta y precio en 81%."
+    },
+    "arnaldo": {
+     "pt": "Menos de 229.5 em Bucks x Hawks: minha soma dá 220, e o Bucks chega desfalcado.",
+     "en": "Under 229.5 in Bucks at Hawks: my sum is 220, and the Bucks are short-handed.",
+     "es": "Menos de 229.5 en Bucks x Hawks: mi suma da 220."
+    }
+   },
+   "skip": {
+    "herman": {
+     "pt": "Os azarões com valor estão em bowl ou com lesão nova. Último dia do ano sem aposta.",
+     "en": "The value underdogs are in bowls or have new injuries. I pass.",
+     "es": "Los underdogs con valor están en bowls o con lesión nueva. Paso."
+    },
+    "contador": {
+     "pt": "A maior folga é Hornets 'mais' (+8), mas é o Hornets sem Knueppel, Coby White e Grant Williams. Foi exatamente o erro do Magic anteontem. Passo.",
+     "en": "Best edge is Hornets over (+8), but without Knueppel, White and Williams. Same mistake as the Magic. I pass.",
+     "es": "La mayor ventaja es Hornets 'más', pero sin Knueppel, White y Williams. Paso."
+    },
+    "empate": {
+     "pt": "Sem futebol no app no último dia do ano.",
+     "en": "No soccer in the app today.",
+     "es": "Sin fútbol en la app hoy."
+    }
+   },
+   "bets": [
+    {
+     "id": 199,
+     "bot": "chico",
+     "stake": 18.44,
+     "payout": 22.77,
+     "p": 0.81,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Hawks",
+       "opp": "Bucks",
+       "t": "2026-12-31T20:00:00Z",
+       "p": 0.81
+      }
+     ]
+    },
+    {
+     "id": 200,
+     "bot": "arnaldo",
+     "stake": 21.6,
+     "payout": 41.54,
+     "p": 0.6,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Hawks",
+       "opp": "Bucks",
+       "t": "2026-12-31T20:00:00Z",
+       "p": 0.6,
+       "k": "under",
+       "line": 229.5
       }
      ]
     }
