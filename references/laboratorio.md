@@ -85,3 +85,7 @@ Como rodar: abrir scripts/lab.js, ajustar FROM/TO, colar no javascript_tool na a
 ## 30/12 — Teste do azarão grande (sem dinheiro)
 - 29/12: 1 de 3 (Bucks +12.5 cobriu; Nets +8.5 e Kings +9.5 não). NBA desde 16/12: 22 de 34 (65%) — caindo para perto de 50% + margem; decisão em 13/01.
 - Hoje: Pelicans +9.5, Bulls +12.5, Wizards +7.5 (fora), Warriors +7.5 (fora).
+
+## 31/12 — Teste do azarão grande (sem dinheiro)
+- 30/12: 0 de 2. NBA desde 16/12: 22 de 36 (61%).
+- Hoje: Hornets +9.5, Bucks +10.5, Clippers +11.5, Pelicans +10.5 (NBA); Ravens +11.5 (NFL, à parte).
