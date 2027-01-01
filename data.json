@@ -1,7 +1,7 @@
 {
  "v": 1,
  "bank": 1000,
- "updated": "2026-12-31T15:32:27Z",
+ "updated": "2027-01-01T15:33:01Z",
  "days": [
   {
    "date": "2026-11-10",
@@ -7013,7 +7013,12 @@
        "pick": "Hawks",
        "opp": "Bucks",
        "t": "2026-12-31T20:00:00Z",
-       "p": 0.81
+       "p": 0.81,
+       "sc": [
+        128,
+        111
+       ],
+       "r": "w"
       }
      ]
     },
@@ -7031,7 +7036,62 @@
        "t": "2026-12-31T20:00:00Z",
        "p": 0.6,
        "k": "under",
-       "line": 229.5
+       "line": 229.5,
+       "sc": [
+        128,
+        111
+       ],
+       "r": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "say": {
+    "chico": {
+     "pt": "Pistons sem Cade já venceram 4 de 5. O Magic joga o segundo dia seguido, sem Banchero e Wagner.",
+     "en": "The Pistons won 4 of 5 without Cade. Orlando plays a second day in a row, without Banchero and Wagner.",
+     "es": "Los Pistons ganaron 4 de 5 sin Cade. Orlando juega el segundo día seguido, sin Banchero ni Wagner."
+    }
+   },
+   "skip": {
+    "arnaldo": {
+     "pt": "Minha soma em Bucks x 76ers fica só 3 pontos abaixo da linha. Preciso de 6. Passo.",
+     "en": "My sum for Bucks x 76ers is only 3 points under the line. I need 6. I pass.",
+     "es": "Mi suma en Bucks x 76ers queda solo 3 puntos bajo la línea. Necesito 6. Paso."
+    },
+    "herman": {
+     "pt": "O azarão com valor é o Mavericks, mas Flagg e Gafford estão em dúvida desde ontem. Passo.",
+     "en": "The value underdog is Dallas, but Flagg and Gafford are doubtful since yesterday. I pass.",
+     "es": "El underdog con valor es Dallas, pero Flagg y Gafford están en duda desde ayer. Paso."
+    },
+    "contador": {
+     "pt": "Nenhum total de time tem 5 pontos de folga sem lesão nova no meio.",
+     "en": "No team total has a 5-point edge without a new injury in the way.",
+     "es": "Ningún total de equipo tiene 5 puntos de margen sin una lesión nueva de por medio."
+    },
+    "empate": {
+     "pt": "Só o Leeds x Everton no futebol, e o preço do Leeds ou empate está certo.",
+     "en": "Only Leeds x Everton in soccer, and the price of Leeds or draw is fair.",
+     "es": "Solo Leeds x Everton en fútbol, y el precio de Leeds o empate es justo."
+    }
+   },
+   "bets": [
+    {
+     "id": 201,
+     "bot": "chico",
+     "stake": 18.53,
+     "payout": 25.38,
+     "p": 0.71,
+     "legs": [
+      {
+       "lg": "nba",
+       "pick": "Pistons",
+       "opp": "Magic",
+       "t": "2027-01-02T00:30:00Z",
+       "p": 0.71
       }
      ]
     }
